@@ -1,0 +1,36 @@
+## How to configure
+
+`git-branchless` is configured using `git config`.
+
+Example: run `git config branchless.mainBranch foo` to set the main branch to `foo` for the current repository.
+
+Example: run `git config --global branchless.mainBranch bar` to TODO
+
+## Core
+
+`branchless.mainBranch` (string, default `master`): Denotes the "main" branch for the repository. Defaults to `master`.
+
+* Example: Github uses `main` as the main branch name for new repositories. To configure `git-branchless` to handle this, you can run
+
+```
+git config branchless.mainBranch main
+```
+
+* Example: if you don't want to have a remote-tracking `master` branch in your repository at all, and base your work directly off of the remote repository's master branch, you can run
+
+```
+git config branchless.mainBranch origin/master
+git branch -d master
+```
+
+## Smartlog
+
+`branchless.commitMetadata.branches` (bool, default `true`): In the smartlog, for each commit, render the list of local branches which point to it.
+
+`branchless.commitMetadata.differentialRevision` (bool, default `true`): In the smartlog, for each commit, if it appears to be linked to a Phabricator Differential revision, render it (such as `D12345`).
+
+`branchless.commitMetadata.relativeTime` (bool, default `true`): In the smartlog, for each commit, display approximately how long ago it was committed (such as `1d ago`).
+
+## Restack
+
+`branchless.restack.warnAbandoned` (bool, default `true`): After rewriting operations (rebases, amends, cherry-picks, etc.), warn if a child commit was abandoned. A commit is considered abandoned if it is visible but its parent commit has been rewritten.
