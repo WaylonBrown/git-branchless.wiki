@@ -14,13 +14,13 @@ Type: string. Default: `master`.
 
 Denotes the "main" branch for the repository.
 
-* Example: Github uses `main` as the main branch name for new repositories. To configure `git-branchless` to handle this, you can run
+Example: Github uses `main` as the main branch name for new repositories. To configure `git-branchless` to handle this, you can run
 
 ```
 git config branchless.mainBranch main
 ```
 
-* Example: if you don't want to have a remote-tracking `master` branch in your repository at all, and base your work directly off of the remote repository's master branch, you can run
+Example: if you don't want to have a remote-tracking `master` branch in your repository at all, and base your work directly off of the remote repository's `master` branch, you can run
 
 ```
 git config branchless.mainBranch origin/master
