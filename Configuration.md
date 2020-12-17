@@ -10,7 +10,7 @@ Example: run `git config --global branchless.mainBranch bar` to TODO
 
 ### `branchless.mainBranch`
 
-Type: string. Default: `master`.
+Type: string. Default: `master`. [Learn more...](https://github.com/arxanas/git-branchless/wiki/Concepts#main-branch)
 
 Denotes the "main" branch for the repository.
 
