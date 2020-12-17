@@ -13,3 +13,7 @@ In Git, once a commit is not accessible via a branch, it's difficult to return t
 In `git-branchless`, all commits you've recently worked on are visible in the smartlog (`git sl`), regardless of whether a branch points to those commits. In that sense, branches are no longer strictly necessary (other than the main branch): you can access all of your work without making them. On the other hand, commits made by others aren't visible by default in the smartlog, under the assumption that they're not relevant to your current work.
 
 TODO: explain more about what causes commits to be hidden/visible.
+
+## Garbage collection
+
+TODO: explain about the impact of garbage collection.
