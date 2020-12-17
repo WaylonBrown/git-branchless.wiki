@@ -8,9 +8,11 @@ Example: run `git config --global branchless.mainBranch bar` to TODO
 
 ## Core
 
-### `branchless.mainBranch` (string, default `master`)
+### `branchless.mainBranch`
 
-Denotes the "main" branch for the repository. Defaults to `master`.
+Type: string. Default: `master`.
+
+Denotes the "main" branch for the repository.
 
 * Example: Github uses `main` as the main branch name for new repositories. To configure `git-branchless` to handle this, you can run
 
@@ -27,20 +29,28 @@ git branch -d master
 
 ## Smartlog
 
-### `branchless.commitMetadata.branches` (bool, default `true`):
+### `branchless.commitMetadata.branches`
+
+Type: bool. Default: `true`.
 
 In the smartlog, for each commit, render the list of local branches which point to it.
 
-### `branchless.commitMetadata.differentialRevision` (bool, default `true`)
+### `branchless.commitMetadata.differentialRevision`
+
+Type: bool. Default: `true`.
 
 In the smartlog, for each commit, if it appears to be linked to a Phabricator Differential revision, render it (such as `D12345`).
 
-### `branchless.commitMetadata.relativeTime` (bool, default `true`)
+### `branchless.commitMetadata.relativeTime`
+
+Type: bool. Default: `true`.
 
 In the smartlog, for each commit, display approximately how long ago it was committed (such as `1d ago`).
 
 ## Restack
 
-### `branchless.restack.warnAbandoned` (bool, default `true`)
+### `branchless.restack.warnAbandoned`
+
+Type: bool. Default: `true`.
 
 After rewrite operations (rebases, amends, cherry-picks, etc.), warn if a child commit was abandoned. A commit is considered abandoned if it is visible but its parent commit has been rewritten. It can then be fixed up with `git restack`.
