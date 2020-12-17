@@ -3,7 +3,7 @@
 * Requires Python 3.6 or later.
   * macOS: `brew install python3`.
 * Tested to work with Git 2.24 or later. However, full functionality requires Git 2.29 or later (in particular, `git undo`).
-  * macOS: Git should already be available on your machine; however, you can install a later version with `brew install git`.
+  * macOS: A reasonably recent version of Git should already be available on your machine. However, you can install a later version with `brew install git`.
 
 ## Installation
 
