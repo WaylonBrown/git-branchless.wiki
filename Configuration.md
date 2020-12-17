@@ -10,9 +10,9 @@ Example: run `git config --global branchless.mainBranch bar` to TODO
 
 ### `branchless.mainBranch`
 
-Type: string. Default: `master`. [Learn more...](https://github.com/arxanas/git-branchless/wiki/Concepts#main-branch)
+Type: string. Default: `master`.
 
-Denotes the "main" branch for the repository.
+Denotes the "main" branch for the repository. [Learn more...](https://github.com/arxanas/git-branchless/wiki/Concepts#main-branch)
 
 Example: Github uses `main` as the main branch name for new repositories. To configure `git-branchless` to handle this, you can run
 
