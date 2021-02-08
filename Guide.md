@@ -29,7 +29,7 @@ To change a commit, you can check out to the commit and run `git commit --amend`
 
 You can move a commit or sequence of commits from one location to another using `git rebase`.
 
-You can delete, reorder, and combine commits using `git rebase -i`. This is an important part of the branchless workflow, so you should familiarize yourself with it. See https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History for more deletes.
+You can delete, reorder, and combine commits using `git rebase -i`. This is an important part of the branchless workflow, so you should familiarize yourself with it. See https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History for more details.
 
 If you ever make a mistake, just run `git undo` to undo it (see below).
 
