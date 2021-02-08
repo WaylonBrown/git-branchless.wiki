@@ -15,11 +15,13 @@ To configure the name of main branch, see [Configuration](https://github.com/arx
 
 In Git, once a commit is not accessible via a branch, it's difficult to return to. For example, if you make a commit to `branch1`, then check out `branch2` and delete `branch1`, then you may need to look up on Stack Overflow how to get your commit back. (In practice, these commits are usually available through `git reflog`, but the interface is not ergonomic.)
 
-In `git-branchless`, all commits you've recently worked on are visible in the smartlog (`git sl`), regardless of whether a branch points to those commits. In that sense, branches are no longer strictly necessary (other than the main branch): you can access all of your work without making them. On the other hand, commits made by other people aren't visible by default in the smartlog, under the assumption that they're not relevant to your current work.
+In `git-branchless`, all commits you've recently worked on are visible in the smartlog (`git sl`), regardless of whether a branch points to those commits. In that sense, branches are no longer strictly necessary, other than the main branch: you can access all of your work without making any more branches.
 
-When you make a commit, it's marked as visible. It's later marked as hidden when you do run `git hide` to explicitly hide it. It can also be automatically hidden when it's "rewritten" into another commit. Normally, this behaviors intuitively, and you don't need to worry about it.
+When you make a commit, it's marked as visible. It's later marked as hidden when you do run `git hide` to explicitly hide it.
 
-Here are some examples of rewrite operations:
+Certain commands can also automatically "rewrite" a commit. Since Git commits are immutable, this creates a new commit, rather than updating the existing one. Such an operation causes the original commit to become hidden and the new one to become visible. Normally, this behaves intuitively, and you don't need to worry about it.
+
+Here are some examples of rewrite operations, which will automatically hide old versions of commits:
 
 * `git commit --amend`: rewrites the current commit.
 * `git rebase`: rewrites a sequence of commits, by moving it one place to another.
@@ -29,7 +31,9 @@ Here are some examples of rewrite operations:
 
 A set of commits based on top of one another is referred to as a "stack".
 
-Sometimes, when you do a rewrite operation (such as `git commit --amend`), the current commit is updated, but descendant commits are not. In these cases, `git branchless` will warn you that the operation abandoned some number of commits or branches. You can run `git restack` to fix up your repo in such cases.
+Sometimes, when you do a rewrite operation (such as `git commit --amend`), the current commit is updated, but descendant commits are not moved to be based off of the updated current commit.
+
+In these cases, `git branchless` will warn you that the operation abandoned some number of commits or branches. You can run `git restack` to fix up your repo in such cases.
 
 `git restack` is idempotent. It's safe to run multiple times. (A restack operation may require that you resolve merge conflicts. After you're done, you may have to run `git restack` again to continue the restack operation.)
 
@@ -39,7 +43,7 @@ Sometimes, git will warn you that you've entered "detached HEAD" mode. [You can 
 
 One way to enter detached HEAD mode is to checkout a commit directly by commit hash, instead of by branch name.
 
-There's nothing to worry about in this case. If you want to exit detached HEAD mode, either create a new branch attached to the current commit, or check out to another branch.
+There's nothing to worry about in this case. If you want to exit detached HEAD mode, check out a branch.
 
 ## Orphaned commits
 
@@ -53,4 +57,6 @@ Ordinarily, Git garbage collects all orphaned commits and deletes them after a p
 
 In the branchless workflow, this behavior is suppressed. Orphaned commits are not allowed to be garbage collected by Git unless they are also hidden (see "Visibility"). That is to say, Git won't garbage collect commits as long as they're still visible in the smartlog, even if they don't have a branch attached to them.
 
-This should work intuitively, so you shouldn't need to worry about it.
+To emphasize, git-branchless only ever causes *fewer* commits to be garbage-collected than normal.
+
+The practical impact is that old hidden commits may be garbage-collected by Git after some time. 
