@@ -1,19 +1,18 @@
 ## Requirements
 
-* Requires Python 3.6 or later.
-  * macOS: `brew install python3`.
-* Tested to work with Git 2.24 or later. However, full functionality requires Git 2.29 or later (in particular, `git undo`).
-  * macOS: A reasonably recent version of Git should already be available on your machine. However, you can install a later version with `brew install git`.
+Make sure Rust is installed on your system. You can install it from https://rustup.rs/.
+
+`git-branchless` has been tested to work with Git 2.24 or later. However, full functionality requires Git 2.29 or later (in particular, for `git undo`).
 
 ## Installation
 
-Currently, `git-branchless` is distributed from the source repository. You can install or upgrade it with
+Install `git-branchless` with Cargo:
 
 ```
-$ pip3 install git+https://github.com/arxanas/git-branchless
+$ cargo install git-branchless
 ```
 
-Each Git repository needs to be opted into `git-branchless`. To do so, go to the repository and then run `git branchless init`. The output should look like this:
+Each Git repository needs to be opted into `git-branchless`. To do so, go to the repository and then run `git branchless init`. The output should look similar to this:
 
 ```
 $ cd my/git/repo
@@ -40,8 +39,8 @@ To confirm that it works, run `git sl`. It should produce output like this:
 
 ## Uninstallation
 
-To remove, run
+To remove, uninstall with Cargo:
 
 ```
-$ pip3 uninstall branchless
+$ cargo uninstall git-branchless
 ```
