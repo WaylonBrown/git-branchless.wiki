@@ -2,9 +2,9 @@
 
 `git-branchless` is configured using `git config`.
 
-Example: run `git config branchless.mainBranch foo` to set the main branch to `foo` for the current repository.
+_Example_: run `git config branchless.mainBranch foo` to set the main branch to `foo` for the current repository.
 
-Example: run `git config --global branchless.mainBranch bar` to TODO
+_Example_: run `git config --global branchless.mainBranch bar` to set the main branch to `bar` for all repositories on your machine. (You must still run `git branchless init` in each repository individually.)
 
 ## Core
 
@@ -14,13 +14,13 @@ Type: string. Default: `master`.
 
 Denotes the "main" branch for the repository. [Learn more...](https://github.com/arxanas/git-branchless/wiki/Concepts#main-branch)
 
-Example: Github uses `main` as the main branch name for new repositories. To configure `git-branchless` to handle this, you can run
+_Example_: Github uses `main` as the main branch name for new repositories. To configure `git-branchless` to handle this, you can run
 
 ```
 git config branchless.mainBranch main
 ```
 
-Example: if you don't want to have a remote-tracking `master` branch in your repository at all, and base your work directly off of the remote repository's `master` branch, you can run
+_Example_: if you don't want to have a remote-tracking `master` branch in your repository at all, and base your work directly off of the remote repository's `master` branch, you can run
 
 ```
 git config branchless.mainBranch origin/master
@@ -48,6 +48,12 @@ Type: bool. Default: `true`.
 In the smartlog, for each commit, display approximately how long ago it was committed (such as `1d ago`).
 
 ## Restack
+
+### `branchless.restack.preserveTimestamps`
+
+Type: bool. Default: `false`.
+
+Running `git restack` normally sets the "committed" timestamp for any restacked commits to the current time. Setting this to `true` causes `git restack` to instead set their committed timestamp to their original "authored" timestamp.
 
 ### `branchless.restack.warnAbandoned`
 
