@@ -1,18 +1,16 @@
-## Requirements
+# Installation
 
-Make sure Rust is installed on your system. You can install it from https://rustup.rs/.
+**Step 1**. Make sure Rust is installed on your system. You can install it from https://rustup.rs/.
 
 `git-branchless` has been tested to work with Git 2.24 or later. However, full functionality requires Git 2.29 or later (in particular, for `git undo`).
 
-## Installation
-
-Install `git-branchless` with Cargo:
+**Step 2**. Install `git-branchless` with Cargo:
 
 ```
 $ cargo install git-branchless
 ```
 
-Each Git repository needs to be opted into `git-branchless`. To do so, go to the repository and then run `git branchless init`. The output should look similar to this:
+**Step 3**. Each Git repository needs to be opted into `git-branchless`. To do so, go to the repository and then run `git branchless init`. The output should look similar to this:
 
 ```
 $ cd my/git/repo
@@ -30,14 +28,14 @@ Installing alias (non-global): git restack
 Installing alias (non-global): git undo
 ```
 
-To confirm that it works, run `git sl`. It should produce output like this:
+**Confirm installation**: `git-branchless` should now be set up for your repository. To confirm that it works, run `git sl`. It should produce output like this:
 
 ```
 ⋮
 ◆ b2c57ae3 9m (master) docs: add README.md
 ```
 
-## Uninstallation
+# Uninstallation
 
 To remove, uninstall with Cargo:
 
