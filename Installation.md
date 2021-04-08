@@ -12,7 +12,7 @@ The following versions of Git have been tested with `git-branchless`. Most funct
 
 # Installation
 
-**Step 1**. Make sure Rust is installed on your system. You can install it from https://rustup.rs/.
+**Step 1**. Make sure Rust is installed on your system. You can install it from https://rustup.rs.
 
 **Step 2**. Install `git-branchless` with Cargo:
 
@@ -44,6 +44,29 @@ Installing alias (non-global): git undo
 ⋮
 ◆ b2c57ae3 9m (master) docs: add README.md
 ```
+
+## Next steps
+
+To learn more about using `git-branchless`, visit the [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial). Or check the workflow guides in the sidebar to learn more about a specific operation.
+
+## Troubleshooting
+
+Q: Running `git branchless init` produces an error message:
+
+```
+$ git branchless init
+git: 'branchless' is not a git command. See 'git --help'.
+```
+
+A: Ensure that `git-branchless` is on your `PATH`. Since it was installed with `cargo`, you should see an entry for `.cargo/bin` on your `PATH`. For example:
+
+```
+$ echo "$PATH"
+/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/Users/wkhan/.local/bin:/Users/wkhan/.cargo/bin
+```
+
+If it's not present, try re-installing Rust from https://rustup.rs.
+
 
 # Uninstallation
 
