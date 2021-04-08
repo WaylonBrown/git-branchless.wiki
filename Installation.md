@@ -10,6 +10,8 @@ The following versions of Git have been tested with `git-branchless`. Most funct
 | 2.30 | ✅ | ✅ | |
 | 2.31 | ✅ | ❌ | See [this bug report](https://lore.kernel.org/git/CAKjfCeDdSRk5QwyYduvbQvz0zC9FCZ3+5bseeOmZBOULxZ0D7w@mail.gmail.com/). |
 
+You can check your installed version of Git by running `git version`.
+
 # Installation
 
 **Step 1**. Make sure Rust is installed on your system. You can install it from https://rustup.rs.
