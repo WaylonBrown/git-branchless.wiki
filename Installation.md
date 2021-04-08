@@ -1,8 +1,18 @@
+# Compatibility
+
+The following versions of Git have been tested with `git-branchless`. Most functionality works with any version of Git, but the `git undo` command in particular requires Git's experimental `reference-transaction` hook.
+
+| Git version | Compatible? | Supports undo? | Notes |
+| :---: | :---: | :---: | --- |
+| 2.24 | ✅ | ❌ | |
+| 2.25 | ✅ | ❌ | |
+| 2.29 | ✅ | ✅ | First version with `git undo` support. |
+| 2.30 | ✅ | ✅ | |
+| 2.31 | ✅ | ❌ | See [this bug report](https://lore.kernel.org/git/CAKjfCeDdSRk5QwyYduvbQvz0zC9FCZ3+5bseeOmZBOULxZ0D7w@mail.gmail.com/). |
+
 # Installation
 
 **Step 1**. Make sure Rust is installed on your system. You can install it from https://rustup.rs/.
-
-`git-branchless` has been tested to work with Git 2.24 or later. However, full functionality requires Git 2.29 or later (in particular, for `git undo`).
 
 **Step 2**. Install `git-branchless` with Cargo:
 
