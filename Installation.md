@@ -8,7 +8,7 @@ The following versions of Git have been tested with `git-branchless`. Most funct
 | 2.25 | ✅ | ❌ | |
 | 2.29 | ✅ | ✅ | First version with `git undo` support. |
 | 2.30 | ✅ | ✅ | |
-| 2.31 | ✅ | ❌ | See [this bug report](https://lore.kernel.org/git/CAKjfCeDdSRk5QwyYduvbQvz0zC9FCZ3+5bseeOmZBOULxZ0D7w@mail.gmail.com/). |
+| 2.31 | ✅ | ❌ | Due to upstream Git bug. Tracked in [#7](https://github.com/arxanas/git-branchless/issues/7). |
 
 You can check your installed version of Git by running `git version`.
 
