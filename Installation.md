@@ -6,6 +6,7 @@ The following versions of Git have been tested with `git-branchless`. Most funct
 | :---: | :---: | :---: | --- |
 | 2.24 | ✅ | ❌ | |
 | 2.25 | ✅ | ❌ | |
+| 2.28 | ❌ |    | Bug related to `reference-transaction` support.<br />No intention to fix at this time; upgrade your Git version.<br />File an issue if you really need Git v2.28. |
 | 2.29 | ✅ | ✅ | First version with `git undo` support. |
 | 2.30 | ✅ | ✅ | |
 | 2.31 | ✅ | ✅ | See [#7](https://github.com/arxanas/git-branchless/issues/7). |
