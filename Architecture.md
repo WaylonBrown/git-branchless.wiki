@@ -26,6 +26,7 @@ So why don't we use reflogs? Unfortunately, they have a number of shortcomings:
 * For rewrite events, it's particularly difficult to figure out what the "old" version of the commit was. This information is directly exposed in the `post-rewrite` hook.
 * It's difficult to insert our own synthetic events into the reflog. Either due to a bug in `libgit2`/`pygit2`, or possibly due to a fundamental shortcoming in Git, I was unable to insert an entry for a reference which had a message but left the reference pointing to the same object as before.
 * Reflogs only exist for references which currently exist. Branches may be created and deleted. Once they're deleted, the reflog is also deleted!
+  * Usually, we use the reflog for `HEAD` to undo work. Sometimes the reflog for `HEAD` isn't touched, such as creating and deleting a branch pointing to a non-HEAD commit. In these cases, the historical reference information is entirely unrecoverable using reflogs.
   * This means the user has to rely on [unergonomic solutions to restore a deleted branch](https://confluence.atlassian.com/bbkb/how-to-restore-a-deleted-branch-765757540.html).
   * In contrast, our `git undo` command can restore deleted branches — only because we don't delete event logs for deleted references.
 * Logically-related events in the same reflog aren't obviously grouped.
