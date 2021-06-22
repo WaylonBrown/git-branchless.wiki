@@ -37,7 +37,7 @@ So why don't we use reflogs? Unfortunately, they have a number of shortcomings:
 
 ## Related work
 
-The reader might also be interested in [`jujube`](https://github.com/martinvonz/jj), an experimental Git-compatible VCS which also has an "operation log".
+The reader might also be interested in [`Jujutsu`](https://github.com/martinvonz/jj), an experimental Git-compatible VCS which also has an "operation log".
 
 I'm not aware of other source control systems which also use a general-purpose event log. Please update this section if you know of another one.
 
