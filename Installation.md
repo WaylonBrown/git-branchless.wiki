@@ -23,6 +23,8 @@ You can check your installed version of Git by running `git version`.
 $ cargo install git-branchless
 ```
 
+If you would prefer to install the latest development version, you can instead run `cargo install --git https://github.com/arxanas/git-branchless`.
+
 **Step 3**. Each Git repository needs to be opted into `git-branchless`. To do so, go to the repository and then run `git branchless init`. The output should look similar to this:
 
 ```
