@@ -8,7 +8,7 @@ _Example_: run `git config --global branchless.mainBranch bar` to set the main b
 
 ## Core
 
-### `branchless.mainBranch`
+### `branchless.core.mainBranch`
 
 Type: string. Default: `master`.
 
