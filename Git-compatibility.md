@@ -17,6 +17,20 @@ The following versions of Git have been tested with `git-branchless`. Most funct
 
 Upgrading Git depends on your operating system. Below are instructions for a few popular operating systems.
 
+## Windows (Git for Windows)
+
+Manual Download: [Git for Windows](https://gitforwindows.org/)
+
+Using [Chocolatey](https://chocolatey.org/) (as Admin!):
+```
+choco upgrade git
+```
+
+Using [WinGet](https://docs.microsoft.com/en-us/windows/package-manager/winget/):
+```
+winget upgrade git
+```
+
 ## Windows (Windows Subsystem for Linux)
 
 ```
