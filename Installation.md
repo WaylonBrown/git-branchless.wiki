@@ -1,23 +1,11 @@
-# Compatibility
+# Prerequisites
 
-The following versions of Git have been tested with `git-branchless`. Most functionality works with any version of Git, but the `git undo` command in particular requires Git's experimental `reference-transaction` hook.
-
-| Git version | Compatible? | Supports undo? | Notes |
-| :---: | :---: | :---: | --- |
-| 2.24 | ✅ | ❌ | |
-| 2.25 | ✅ | ❌ | |
-| 2.28 | ❌ |    | Bug related to `reference-transaction` support.<br />No intention to fix at this time; upgrade your Git version.<br />File an issue if you really need Git v2.28. |
-| 2.29 | ✅ | ✅ | First version with `git undo` support. |
-| 2.30 | ✅ | ✅ | |
-| 2.31 | ✅ | ✅ | See [#7](https://github.com/arxanas/git-branchless/issues/7). |
-
-You can check your installed version of Git by running `git version`.
+* **Git**: Make sure you have Git installed on your system, preferably v2.29 or above. You can run `git version` in a terminal to confirm. See more information at [Git compatibility](https://github.com/arxanas/git-bracnhless/wiki/Git-compatibility).
+* **Rust**: Make sure you have Rust installed on your system. You can run `rustup info` in a terminal to confirm. If not present, you can install it from https://rustup.rs.
 
 # Installation
 
-**Step 1**. Make sure Rust is installed on your system. You can install it from https://rustup.rs.
-
-**Step 2**. Install `git-branchless` with Cargo:
+**Step 1 of 2**. Install `git-branchless` with Cargo:
 
 ```
 $ cargo install git-branchless
@@ -25,7 +13,7 @@ $ cargo install git-branchless
 
 If you would prefer to install the latest development version, you can instead run `cargo install --git https://github.com/arxanas/git-branchless`.
 
-**Step 3**. Each Git repository needs to be opted into `git-branchless`. To do so, go to the repository and then run `git branchless init`. The output should look similar to this:
+**Step 2 of 2**. Each Git repository needs to be opted into `git-branchless`. To do so, go to the repository and then run `git branchless init`. The output should look similar to this:
 
 ```
 $ cd my/git/repo
@@ -50,11 +38,11 @@ Installing alias (non-global): git undo
 ◆ b2c57ae3 9m (master) docs: add README.md
 ```
 
-## Next steps
+# Next steps
 
 To learn more about using `git-branchless`, visit the [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial). Or check the workflow guides in the sidebar to learn more about a specific operation.
 
-## Troubleshooting
+# Troubleshooting
 
 Q: Running `git branchless init` produces an error message:
 
@@ -71,12 +59,3 @@ $ echo "$PATH"
 ```
 
 If it's not present, try re-installing Rust from https://rustup.rs.
-
-
-# Uninstallation
-
-To remove, uninstall with Cargo:
-
-```
-$ cargo uninstall git-branchless
-```
