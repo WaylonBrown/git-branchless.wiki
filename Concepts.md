@@ -45,18 +45,12 @@ One way to enter detached HEAD mode is to checkout a commit directly by commit h
 
 There's nothing to worry about in this case. If you want to exit detached HEAD mode, check out a branch.
 
-## Orphaned commits
-
-An "orphaned" or "abandoned" commit is a commit that is not accessible by a branch. When you're in detached HEAD mode, and you make a commit, Git may warn you that the commit you've just created is orphaned.
-
-Just like detached HEAD mode, this is unusual for a regular Git workflow, but is no cause for concern in the branchless workflow. You can always see all commits that you're working on with `git sl`.
-
 ## Garbage collection
 
 Ordinarily, Git garbage collects all orphaned commits and deletes them after a period of time, under the assumption that you're not using them anymore, and they're just taking up space.
 
 In the branchless workflow, this behavior is suppressed. Orphaned commits are not allowed to be garbage collected by Git unless they are also hidden (see "Visibility"). That is to say, Git won't garbage collect commits as long as they're still visible in the smartlog, even if they don't have a branch attached to them.
 
-To emphasize, git-branchless only ever causes *fewer* commits to be garbage-collected than normal.
+To emphasize, `git-branchless` only ever causes *fewer* commits to be garbage-collected than normal.
 
-The practical impact is that old hidden commits may be garbage-collected by Git after some time. 
+The practical impact is that old hidden commits may be garbage-collected by Git after some time. You won't be able to access them, even with `git undo`.
