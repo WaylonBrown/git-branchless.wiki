@@ -1,4 +1,5 @@
 * User guide
+  * [Welcome](https://g~ithub.com/arxanas/git-branchless/wiki)
   * [Installation](https://github.com/arxanas/git-branchless/wiki/Installation)
   * [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial)
   * [Concepts](https://github.com/arxanas/git-branchless/wiki/Concepts)
