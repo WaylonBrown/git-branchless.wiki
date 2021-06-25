@@ -33,17 +33,9 @@ A set of commits based on top of one another is referred to as a "stack".
 
 Sometimes, when you do a rewrite operation (such as `git commit --amend`), the current commit is updated, but descendant commits are not moved to be based off of the updated current commit.
 
-In these cases, `git branchless` will warn you that the operation abandoned some number of commits or branches. You can run `git restack` to fix up your repo in such cases.
+In these cases, `git-branchless` will warn you that the operation abandoned some number of commits or branches. You can run `git restack` to fix up your repo in such cases.
 
 `git restack` is idempotent. It's safe to run multiple times. (A restack operation may require that you resolve merge conflicts. After you're done, you may have to run `git restack` again to continue the restack operation.)
-
-## Detached HEAD mode
-
-Sometimes, git will warn you that you've entered "detached HEAD" mode. [You can learn more here](https://www.git-tower.com/learn/git/faq/detached-head-when-checkout-commit/). Entering detached HEAD mode is unusual for normal Git workflows, but is quite common for the branchless workflow.
-
-One way to enter detached HEAD mode is to checkout a commit directly by commit hash, instead of by branch name.
-
-There's nothing to worry about in this case. If you want to exit detached HEAD mode, check out a branch.
 
 ## Garbage collection
 
