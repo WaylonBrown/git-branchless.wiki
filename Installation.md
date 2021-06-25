@@ -1,7 +1,7 @@
 # Prerequisites
 
-* **Git**: Make sure you have Git installed on your system, preferably v2.29 or above. You can run `git version` in a terminal to confirm. See more information at [Git compatibility](https://github.com/arxanas/git-bracnhless/wiki/Git-compatibility).
-* **Rust**: Make sure you have Rust installed on your system. You can run `rustup info` in a terminal to confirm. If not present, you can install it from https://rustup.rs.
+* **Git**: See [Git compatibility](https://github.com/arxanas/git-bracnhless/wiki/Git-compatibility).
+* **Rust**: Install from https://rustup.rs. You can check your current Rust version, if any, by running `rustup info`.
 
 # Installation
 
