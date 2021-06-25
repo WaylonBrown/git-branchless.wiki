@@ -15,4 +15,28 @@ The following versions of Git have been tested with `git-branchless`. Most funct
 
 # Upgrading your version of Git
 
-TODO
+Upgrading Git depends on your operating system. Below are instructions for a few popular operating systems.
+
+## Windows (Windows Subsystem for Linux)
+
+```
+sudo add-apt-repository 'deb http://ppa.launchpad.net/git-core/ppa/ubuntu groovy main'
+sudo apt update
+sudo apt install git
+```
+
+
+## macOS (Homebrew)
+
+```
+brew install git  # If you don't have Git installed via Homebrew already.
+brew upgrade git  # If you do.
+```
+
+## Linux (Debian derivatives, including Ubuntu)
+
+```
+sudo add-apt-repository ppa:git-core/ppa
+sudo apt update
+sudo apt install git
+```
