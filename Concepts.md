@@ -1,7 +1,4 @@
-With `git-branchless`, most concepts are the same as with regular Git. The main things to understand are...
-
-* When commits are visible or hidden to you in the smartlog.
-* What warnings Git will give you about abandoning commits, which you can ignore.
+With `git-branchless`, most concepts are the same as with regular Git. The main thing to understand is when commits are visible or hidden to you in the smartlog.
 
 ## Main branch
 
