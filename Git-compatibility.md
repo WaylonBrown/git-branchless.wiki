@@ -1,0 +1,18 @@
+# Compatible Git versions
+
+The following versions of Git have been tested with `git-branchless`. Most functionality works with any version of Git, but the `git undo` command in particular requires Git's experimental `reference-transaction` hook.
+
+| Git version | Compatible? | Supports undo? | Notes |
+| :---: | :---: | :---: | --- |
+| 2.24 | ✅ | ❌ | |
+| 2.25 | ✅ | ❌ | |
+| 2.28 | ❌ |    | Bug related to `reference-transaction` support.<br />No intention to fix at this time; upgrade your Git version.<br />File an issue if you really need Git v2.28. |
+| 2.29 | ✅ | ✅ | First version with `git undo` support. |
+| 2.30 | ✅ | ✅ | |
+| 2.31 | ✅ | ✅ | See [#7](https://github.com/arxanas/git-branchless/issues/7). |
+
+You can check your installed version of Git by running `git version`.
+
+# Upgrading your version of Git
+
+TODO
