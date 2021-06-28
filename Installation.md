@@ -5,7 +5,7 @@
 
 # Installation
 
-**Step 1 of 2**. Install `git-branchless` with Cargo:
+**Step 1 of 3**. Install `git-branchless` with Cargo:
 
 ```
 $ cargo install git-branchless
@@ -13,7 +13,7 @@ $ cargo install git-branchless
 
 If you would prefer to install the latest development version, you can instead run `cargo install --git https://github.com/arxanas/git-branchless`.
 
-**Step 2 of 2**. Each Git repository needs to be opted into `git-branchless`. To do so, go to the repository and then run `git branchless init`. The output should look similar to this:
+**Step 2 of 3**. Each Git repository needs to be opted into `git-branchless`. To do so, go to the repository and then run `git branchless init`. The output should look similar to this:
 
 ```
 $ cd my/git/repo
@@ -38,9 +38,17 @@ Installing alias (non-global): git undo
 ◆ b2c57ae3 9m (master) docs: add README.md
 ```
 
+**Step 3 of 3** (recommended, but not required): Add an alias from `git` to `git-branchless wrap` to your shell resource file. For example:
+
+```
+$ echo >> ~/.bashrc "alias git='git-branchless wrap'"
+```
+
+This will improve the `git undo` experience considerably, as it will be able to group more logically-related events.
+
 # Next steps
 
-To learn more about using `git-branchless`, visit the [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial). Or check the workflow guides in the sidebar to learn more about a specific operation.
+To learn more about using `git-branchless`, visit the [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial). Or feel free to [start a discussion](https://github.com/arxanas/git-branchless/discussions).
 
 # Troubleshooting
 
