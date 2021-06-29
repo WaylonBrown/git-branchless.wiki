@@ -6,6 +6,7 @@ The following versions of Git have been tested with `git-branchless`:
 
 | Git version | Compatible? | Supports undo? | Notes |
 | :---: | :---: | :---: | --- |
+| previous | | | Untested, but may still work. |
 | 2.24 | ✅ | ❌ | |
 | 2.25 | ✅ | ❌ | |
 | 2.26 | ✅ | ❌ | |
