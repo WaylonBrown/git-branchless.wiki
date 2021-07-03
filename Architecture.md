@@ -14,7 +14,9 @@ At present, on startup, `git-branchless` loads all events into memory, and then 
 
 ## Checkpoints
 
-To avoid performance problems when the event log is long, it should be possible to add "checkpoints" to the event log. A checkpoint would be a synthetic event that contains a copy of the repository state. Rather than replay all events in the event log, we can find the most recent checkpoint, load the repository state, and replay events only from that point. In this way, we can arbitrarily bound the number of events that need to be read and replayed in the worst case.
+Not yet implemented: To avoid performance problems when the event log is long, it should be possible to add "checkpoints" to the event log. A checkpoint would be a synthetic event that contains a copy of the repository state. Rather than replay all events in the event log, we can find the most recent checkpoint, load the repository state, and replay events only from that point. In this way, we can arbitrarily bound the number of events that need to be read and replayed in the worst case.
+
+So far, I haven't hit performance problems with a few thousand local events, so I haven't prioritized this.
 
 ## Comparison with the reflog
 
@@ -23,7 +25,7 @@ Git has a concept called "reference logs", or "reflogs" for short. A reflog is a
 So why don't we use reflogs? Unfortunately, they have a number of shortcomings:
 
 * They don't store structured data. We have to guess what the event is doing based on the message.
-* For rewrite events, it's particularly difficult to figure out what the "old" version of the commit was. This information is directly exposed in the `post-rewrite` hook.
+* For rewrite events, it's particularly difficult to figure out what the "old" version of the commit was. On the other hand, this information is directly exposed in the `post-rewrite` hook, if we wish to record it ourselves.
 * It's difficult to insert our own synthetic events into the reflog. Either due to a bug in `libgit2`/`pygit2`, or possibly due to a fundamental shortcoming in Git, I was unable to insert an entry for a reference which had a message but left the reference pointing to the same object as before.
 * Reflogs only exist for references which currently exist. Branches may be created and deleted. Once they're deleted, the reflog is also deleted!
   * Usually, we use the reflog for `HEAD` to undo work. Sometimes the reflog for `HEAD` isn't touched, such as creating and deleting a branch pointing to a non-HEAD commit. In these cases, the historical reference information is entirely unrecoverable using reflogs.
@@ -43,9 +45,9 @@ I'm not aware of other source control systems which also use a general-purpose e
 
 # Commit evolution
 
-`git-branchless` implements a clean-room version of [Mercurial's Changeset Evolution](https://www.mercurial-scm.org/wiki/ChangesetEvolution) feature.
+`git-branchless` implements a basic version of [Mercurial's Changeset Evolution](https://www.mercurial-scm.org/wiki/ChangesetEvolution) feature.
 
-When a commit is amended or rebased, the result is an entirely new Git object, which has no direct relation to the old one. By leveraging the event log and the `post-rewrite` hook, we can record these relationships.
+Normally, when a commit is amended or rebased, the result is an entirely new Git object, which has no direct relation to the old one. By leveraging the event log and the `post-rewrite` hook, we can record these relationships.
 
 These are the important situations:
 
