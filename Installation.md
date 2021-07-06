@@ -1,6 +1,6 @@
 # Prerequisites
 
-* **Git**: See [Git compatibility](https://github.com/arxanas/git-bracnhless/wiki/Git-compatibility).
+* **Git**: See [Git compatibility](https://github.com/arxanas/git-branchless/wiki/Git-compatibility).
 * **Rust**: Install from https://rustup.rs. You can check your current Rust version, if any, by running `rustup info`.
 
 # Installation
