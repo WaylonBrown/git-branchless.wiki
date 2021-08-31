@@ -16,7 +16,7 @@ The following versions of Git have been tested with `git-branchless`:
 | 2.30 | ✅ | ✅ | |
 | 2.31 | ✅ | ✅ | Git v2.31+ are supported in `git-branchless` v0.3.2 or later. |
 | 2.32 | ✅ | ✅ |  |
-| master | | | See latest test run:<br />[![Linux (Git master)](https://github.com/arxanas/git-branchless/actions/workflows/linux-git-master.yml/badge.svg)](https://github.com/arxanas/git-branchless/actions/workflows/linux-git-master.yml) |
+| master | | | See latest test run:<br />[![Linux (Git master)](https://github.com/arxanas/git-branchless/actions/workflows/linux-git-devel.yml/badge.svg)](https://github.com/arxanas/git-branchless/actions/workflows/linux-git-devel.yml) |
 
 # Upgrading your version of Git
 
