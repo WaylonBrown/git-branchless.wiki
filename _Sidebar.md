@@ -7,6 +7,7 @@
   * [Concepts](https://github.com/arxanas/git-branchless/wiki/Concepts)
   * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
 * Developer guide
+  * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
   * [Runbook](https://github.com/arxanas/git-branchless/wiki/Runbook)
   * [Coding](https://github.com/arxanas/git-branchless/wiki/Coding)
   * [Architecture](https://github.com/arxanas/git-branchless/wiki/Architecture)
