@@ -12,6 +12,14 @@ This page is intended for `git-branchless` developers or curious users. The main
 
 At present, on startup, `git-branchless` loads all events into memory, and then replays them to determine the current state of the repository (see [`EventReplayer`](https://docs.rs/git-branchless/latest/branchless/eventlog/struct.EventReplayer.html)). This could be slow if the user has done many operations and the event log is long.
 
+## Undo implementation
+
+The undo feature is implemented by taking recent events from the event log and then applying their inverses. For example, if a commit A was rewritten to B, then the inverse operation is to rewrite B to A.
+
+This might not be the best implementation, since some inverses don't make sense. For example, if the user rewrites a draft commit A into its upstream version contained in the main branch, should the inverse really rewrite a main branch commit into a draft commit? That results in the case of main branch commits being obsolete.
+
+It might be best to introduce a dedicated "undo" event type, rather than attempt to invert previous events.
+
 ## Checkpoints
 
 Not yet implemented: To avoid performance problems when the event log is long, it should be possible to add "checkpoints" to the event log. A checkpoint would be a synthetic event that contains a copy of the repository state. Rather than replay all events in the event log, we can find the most recent checkpoint, load the repository state, and replay events only from that point. In this way, we can arbitrarily bound the number of events that need to be read and replayed in the worst case.
@@ -56,3 +64,10 @@ These are the important situations:
 * One commit is rewritten into many commits (e.g. a `split` operation): a `git split` command is not implemented at the time of this writing, so there is no corresponding sequence of `RewriteEvent`s.
 
 Recording these events allows us to update the smartlog with the latest version of the commit, as well as undo these operations in a principled manner.
+
+# Segmented changelog
+
+As of https://github.com/arxanas/git-branchless/commit/f6c540fea8392223d604c4994b081b603b3df850, the commit graph is based on Eden SCM's segmented changelog data structure. See the thread at https://github.com/quark-zju/gitrevset/issues/1 for more details. Some resources:
+
+* Slides: https://github.com/facebookexperimental/eden/blob/master/eden/scm/slides/201904-segmented-changelog/segmented-changelog.pdf
+* Benchmark data: https://github.com/facebookexperimental/eden/commit/e12b6c81debfe6087d7347087f3eada7e1ea5ee2
