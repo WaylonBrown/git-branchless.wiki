@@ -91,6 +91,7 @@ The project wraps Git operations into its own `git` module, rather than use the 
   * We may want to back some operations with the `git` executable rather than via `git2`.
   * We may want to integrate with e.g. [Watchman](https://facebook.github.io/watchman/) in the future.
 * To improve API correctness.
+  * The `Oid` type is split into `MaybeZeroOid` and `NonZeroOid`.
   * The `git2` library returns a `git2::Error` for cases such as an object not being found. Our wrapper detects those cases and instead returns an `Option`.
 * To improve API performance.
   * The `git2` library works with `Index`es, which scale with the size of the repository, rather than the size of the change to the repository. This makes some operations very slow, such as cherry-picking changes. The project offers alternative implementations which don't use `Index`es.
