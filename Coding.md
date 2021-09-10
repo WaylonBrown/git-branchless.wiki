@@ -82,6 +82,15 @@ The project also uses the similar [`anyhow`](https://docs.rs/anyhow/1.0.43/anyho
 
 When specific error values need to be consumed by the rest of the program, rather than reported to the user, the project uses the standard library `Result` instead (or in addition). If necessary, the [`thiserror`](https://docs.rs/thiserror/1.0.29/thiserror/) library could also be used to compose these kinds of errors.
 
+# Compile times
+
+To keep compile times down, heed the advice in [Fast Rust Builds](https://matklad.github.io/2021/09/04/fast-rust-builds.html). In particular, you'll see some examples of reducing monomorphization in the codebase:
+
+* `eyre::ErrContext::wrap_err` is called in preference to `eyre::ErrContext::wrap_err_with`. The latter takes a function as its argument, which is slower to process by the compiler, and slightly increases code size.
+  * If the containing function is marked with `#[instrument]`, then its parameter values will be printed in the span-trace, so they don't need to be duplicated in the `wrap_err`/`wrap_err_with` message. Thus, `wrap_err_with` is only useful when there are other values which should be included in the error message, such as local variables.
+* Functions which take `Into<Foo>` or `AsRef<Foo>` immediately defer to a function which is specialized to take `Foo`/`&Foo`.
+  * This also makes it easier to include the parameter values with `#[instrument]`, as `Into<Foo>`/`AsRef<Foo>` won't be `Debug`, but `Foo` often is.
+
 # The `git` module
 
 The project wraps Git operations into its own `git` module, rather than use the types from e.g. `git2` directly. This is for a few reasons:
