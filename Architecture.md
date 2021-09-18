@@ -55,6 +55,8 @@ I'm not aware of other source control systems which also use a general-purpose e
 
 `git-branchless` implements a basic version of [Mercurial's Changeset Evolution](https://www.mercurial-scm.org/wiki/ChangesetEvolution) feature.
 
+For the implementation details, there's a good technical document here: https://www.mercurial-scm.org/doc/evolution/concepts.html
+
 Normally, when a commit is amended or rebased, the result is an entirely new Git object, which has no direct relation to the old one. By leveraging the event log and the `post-rewrite` hook, we can record these relationships.
 
 These are the important situations:
