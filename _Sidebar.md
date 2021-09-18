@@ -8,6 +8,6 @@
   * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
 * Developer guide
   * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
+  * [Architecture](https://github.com/arxanas/git-branchless/wiki/Architecture)
   * [Runbook](https://github.com/arxanas/git-branchless/wiki/Runbook)
   * [Coding](https://github.com/arxanas/git-branchless/wiki/Coding)
-  * [Architecture](https://github.com/arxanas/git-branchless/wiki/Architecture)
