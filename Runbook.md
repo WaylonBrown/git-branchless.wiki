@@ -20,6 +20,44 @@ Some builds only run later, for performance reasons:
 * The macOS build does not run on pull requests since it takes a while to provision a machine (see https://github.com/arxanas/git-branchless/pull/24#discussion_r657571213).
 * The latest Git master build does not run on pull requests since the executable may not be cached.
 
+# Profiling
+
+## With `tracing`
+
+`git-branchless` uses the `tracing` library for profiling. Only functions which are annotated with `#[instrument]` and explicitly-created `span!`s are captured in the traces. [Learn more...](https://github.com/arxanas/git-branchless/wiki/Coding#span-traces)
+
+You can produce a profile by running a `git-branchless` command by setting certain environment variables:
+
+* `RUST_PROFILE=1` to produce a profile with an automatically-generated name.
+* `RUST_PROFILE=foo.json` to produce a profile written to `foo.json-*` (see below).
+* `RUST_PROFILE_INCLUDE_ARGS=1` to include argument values in the function call traces.
+
+For example:
+
+```
+$ RUST_PROFILE=foo.json cargo run -C /path/to/repo smartlog
+...
+$ git status
+HEAD detached at f08491d
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        foo.json-0
+```
+
+Since `git-branchless` sometimes invokes itself in a subprocess (via Git hook), the nesting level is tracked internally, and you may see files of the form `foo.json-0`, `foo.json-1`, etc.
+
+The produced profiles can be imported into [chrome://tracing](chrome://tracing) (on Google Chrome) or https://ui.perfetto.dev/ (all browsers).
+
+## With `cargo-flamegraph`
+
+You can use [cargo flamegraph](https://github.com/flamegraph-rs/flamegraph) to produce flamegraphs using a system profiler (`perf` on Linux or `dtrace` elsewhere). This is a relatively polished and low-configuration setup. In particular, it can be useful if you want to examine performance using a sampling rather than tracing method:
+
+* **Pro**: In principle, it should have less runtime overhead.
+* **Pro**: You can check the performance of function calls which aren't annotated for `tracing`, such as calls into the `libgit2` (a C library).
+* **Con**: Not all function calls will be tracked, as they're merely sampled.
+
+Note for macOS users: System Integrity Protection may require that you run `cargo flamegraph` as `root`, i.e. with `sudo`. Otherwise, `dtrace` may fail to attach to the process.
+
 # Supported Git versions
 
 See the compatibility matrix at https://github.com/arxanas/git-branchless/wiki/Git-compatibility. For now, `git-branchless` is committed to supporting Git v2.24 and later, where reasonable.
