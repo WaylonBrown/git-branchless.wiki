@@ -1,8 +1,8 @@
 Crate documentation: [![docs.rs badge](https://docs.rs/git-branchless/badge.svg)](https://docs.rs/git-branchless)
 
-`git-branchless` is implemented in Rust. The package is called [`git-branchless`](https://crates.io/crates/git-branchless), and it is implemented in a Rust crate called [`branchless`](https://docs.rs/git-branchless/0.2.0/branchless/).
+`git-branchless` is implemented in Rust. The package is called [`git-branchless`](https://crates.io/crates/git-branchless), and it is implemented in a Rust crate called `branchless`.
 
-> **Aside**: in retrospect, the crate name `branchless` could be confused with some kind of library for high-performance branchless programming. Alas, we can only attempt to provide high-velocity branchless development.
+> **Aside**: in retrospect, the crate name `branchless` could be confused with some kind of library for high-performance branchless programming. Unfortunately, this library only aids high-velocity software development.
 
 This page is intended for `git-branchless` developers or curious users. The main concepts are implemented in [`branchless::core`](https://github.com/arxanas/git-branchless/tree/master/src/core).
 
