@@ -1,3 +1,7 @@
+* [Description](#description)
+* [Specifying the commit](#specifying-the-commit)
+* [Amending a commit](#amending-a-commit)
+
 # Description
 
 For convenience, `git-branchless` offers a pair of commands to navigate to the next or previous commit in a stack. They're shorthand for running `git checkout` with the commit ID.
