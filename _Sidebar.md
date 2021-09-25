@@ -6,6 +6,8 @@
   * [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial)
   * [Concepts](https://github.com/arxanas/git-branchless/wiki/Concepts)
   * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
+  * Command overview
+    * [`git next`, `git prev`](https://github.com/arxanas/git-branchless/wiki/git-next,-git-prev)
 * Developer guide
   * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
   * [Architecture](https://github.com/arxanas/git-branchless/wiki/Architecture)
