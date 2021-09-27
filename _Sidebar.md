@@ -7,8 +7,10 @@
   * [Concepts](https://github.com/arxanas/git-branchless/wiki/Concepts)
   * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
   * Command overview
-    * [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/git-smartlog)
-    * [`git next`, `git prev`](https://github.com/arxanas/git-branchless/wiki/git-next,-git-prev)
+    * [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog)
+    * [`git next`, `git prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
+  * Workflows
+    * [Stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing)
 * Developer guide
   * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
   * [Architecture](https://github.com/arxanas/git-branchless/wiki/Architecture)
