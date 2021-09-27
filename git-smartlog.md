@@ -54,3 +54,5 @@ A commit is visible in the smartlog if one of the following conditions applies:
   * `git commit --amend` is an example of a rewrite operation.
 * It has a visible descendant commit other than the main branch commit.
 * It's a public commit and has been rewritten or manually hidden.
+
+You usually don't need to worry about these rules explicitly.
