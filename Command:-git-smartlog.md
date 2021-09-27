@@ -1,6 +1,7 @@
 * [Description](#description)
 * [Usage](#usage)
 * [Public commits](#public-commits)
+* [Branchless commits](#branchless-commits)
 * [Which commits are visible?](#which-commits-are-visible)
 
 # Description
@@ -8,6 +9,8 @@
 The *smartlog* is a graphical representation of your commit graph. Unlike `git log --graph`, it's focused around commits you've made, rather than all of the commits in your repository.
 
 The smartlog is primarily useful for people who work with many commits or branches as part of their development workflow, especially if they frequently edit those commits (such as with `git commit --amend` or `git rebase -i`).
+
+The smartlog also shows commits which don't have branches attached this them. This is useful for managing many commits without having to "name" them with a branch. See 
 
 # Usage
 
@@ -43,6 +46,18 @@ The smartlog aims to show all of your draft commits and only the latest public c
 * Under some circumstances, you may see a hidden commit, marked with an x icon: `✕`.
   * Ordinarily, hidden commits are not visible in the smartlog. Its presence in the smartlog usually means that you should fix it somehow, such as by rebasing its descendant commits.
 
+# Branchless commits
+
+To start a new line of work, most Git users start a new branch. With `git-branchless`, it becomes possible to skip creating a branch when making commits. This is done by making use of Git's "detached `HEAD`" mode.
+
+There are a few main ways that users enter detached `HEAD` mode in the branchless workflow:
+
+* By running `git checkout <hash>`/`git switch <hash>` with a commit hash, such as one copied from the smartlog.
+* By running a convenience command such as [`git next`/`git prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev).
+* By explicitly running `git checkout --detach <target>`/`git switch --detach <target>`.
+
+Branchless commits enable powerful workflows, such as [improved stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing).
+
 # Which commits are visible?
 
 A commit is visible in the smartlog if one of the following conditions applies:
@@ -55,4 +70,12 @@ A commit is visible in the smartlog if one of the following conditions applies:
 * It has a visible descendant commit other than the main branch commit.
 * It's a public commit and has been rewritten or manually hidden.
 
-You usually don't need to worry about these rules explicitly.
+Some cases of note:
+
+* Your commits which have been committed to the main branch and are now [public](#public-commits) won't appear in the smartlog anymore.
+  * You can still use `git log` to view commits to the main branch.
+* Commits made before running `git branchless init` won't appear in the smartlog.
+  * The easiest way to force a commit to appear is to make a branch pointing to it, or to run `git unhide <hash>`.
+* Commits made by you, but *authored* by someone else, will still appear in the smartlog.
+  * This can happen e.g. if a coworker sends you a commit that they're working on to check out.
+  * See [What is the difference between author and committer in Git?](https://stackoverflow.com/q/6755824).
