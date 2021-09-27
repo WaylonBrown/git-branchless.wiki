@@ -29,7 +29,7 @@ $ git sl
 ● 8d4738cd 1d new message
 ```
 
-Notice that your currently checked-out commit is a filled in shape.
+Notice that your currently checked-out commit has a filled-in icon.
 
 # Public commits
 
