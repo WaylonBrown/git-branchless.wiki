@@ -7,6 +7,7 @@
   * [Concepts](https://github.com/arxanas/git-branchless/wiki/Concepts)
   * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
   * Command overview
+    * [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/git-smartlog)
     * [`git next`, `git prev`](https://github.com/arxanas/git-branchless/wiki/git-next,-git-prev)
 * Developer guide
   * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
