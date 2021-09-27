@@ -8,22 +8,6 @@ The branchless workflow assumes that all of your work is based off of a single m
 
 To configure the name of main branch, see [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration#branchlessmainbranch). By default, the name of the main branch is assumed to be `master`.
 
-## Visibility
-
-In Git, once a commit is not accessible via a branch, it's difficult to return to. For example, if you make a commit to `branch1`, then check out `branch2` and delete `branch1`, then you may need to look up on Stack Overflow how to get your commit back. (In practice, these commits are usually available through `git reflog`, but the interface is not ergonomic.)
-
-In `git-branchless`, all commits you've recently worked on are visible in the smartlog (`git sl`), regardless of whether a branch points to those commits. In that sense, branches are no longer strictly necessary, other than the main branch: you can access all of your work without making any more branches.
-
-When you make a commit, it's marked as visible. It's later marked as hidden when you do run `git hide` to explicitly hide it.
-
-Certain commands can also automatically "rewrite" a commit. Since Git commits are immutable, this creates a new commit, rather than updating the existing one. Such an operation causes the original commit to become hidden and the new one to become visible. Normally, this behaves intuitively, and you don't need to worry about it.
-
-Here are some examples of rewrite operations, which will automatically hide old versions of commits:
-
-* `git commit --amend`: rewrites the current commit.
-* `git rebase`: rewrites a sequence of commits, by moving it one place to another.
-* `git rebase -i`: rewrites a sequence of commits interactively.
-
 ## Restacking
 
 A set of commits based on top of one another is referred to as a "stack".
