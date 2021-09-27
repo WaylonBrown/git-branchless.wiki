@@ -11,7 +11,7 @@ The smartlog is primarily useful for people who work with many commits or branch
 
 # Usage
 
-Use `git smartlog` (aliased to `git sl` by default) to render the smartlog. If you don't have any branches, it should look something like this:
+Use `git smartlog` (aliased to `git sl` by default) to render the smartlog. If you didn't have any branches other than `master`, it would look something like this:
 
 ```
 $ git sl
