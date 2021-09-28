@@ -1,4 +1,4 @@
-# Compatible Git versions
+## Compatible Git versions
 
 You can check your installed version of Git by running `git version`.
 
@@ -18,11 +18,11 @@ The following versions of Git have been tested with `git-branchless`:
 | 2.32 | ✅ | ✅ |  |
 | master | | | See latest test run:<br />[![Linux (Git master)](https://github.com/arxanas/git-branchless/actions/workflows/linux-git-devel.yml/badge.svg)](https://github.com/arxanas/git-branchless/actions/workflows/linux-git-devel.yml) |
 
-# Upgrading your version of Git
+## Upgrading your version of Git
 
 Upgrading Git depends on your operating system. Below are instructions for a few popular operating systems.
 
-## Windows (Git for Windows)
+### Windows (Git for Windows)
 
 Manual Download: [Git for Windows](https://gitforwindows.org/)
 
@@ -36,7 +36,7 @@ Using [WinGet](https://docs.microsoft.com/en-us/windows/package-manager/winget/)
 winget upgrade git
 ```
 
-## Windows (Windows Subsystem for Linux)
+### Windows (Windows Subsystem for Linux)
 
 ```
 sudo add-apt-repository 'deb http://ppa.launchpad.net/git-core/ppa/ubuntu groovy main'
@@ -44,18 +44,18 @@ sudo apt update
 sudo apt install git
 ```
 
-## macOS (Built-in Git)
+### macOS (Built-in Git)
 
 You can upgrade your version of macOS, as Big Sur has a recent version of Git (v2.30) available at `/usr/bin/git`. If you can't upgrade macOS, follow the instructions for Homebrew below.
 
-## macOS (Homebrew)
+### macOS (Homebrew)
 
 ```
 brew install git  # If you don't have Git installed via Homebrew already.
 brew upgrade git  # If you do.
 ```
 
-## Linux (Debian derivatives, including Ubuntu)
+### Linux (Debian derivatives, including Ubuntu)
 
 ```
 sudo add-apt-repository ppa:git-core/ppa
