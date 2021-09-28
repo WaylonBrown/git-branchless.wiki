@@ -45,7 +45,7 @@ As you can see, child commits are rendered below their parents in the smartlog.
 
 # Public commits
 
-`git-branchless` expects your repository to have a main branch. The commit which the main branch points to and its ancestors are considered "public" commits. Commits which you've been working on locally are considered "draft" commits. (This terminology [comes from Mercurial](https://www.mercurial-scm.org/wiki/Phases)).
+`git-branchless` expects your repository to have a [main branch](https://github.com/arxanas/git-branchless/wiki/Concepts#main-branch). The commit which the main branch points to and its ancestors are considered "public" commits. Commits which you've been working on locally are considered "draft" commits. (This terminology [comes from Mercurial](https://www.mercurial-scm.org/wiki/Phases)).
 
 The smartlog aims to show all of your draft commits and only the latest public commit. The following icons are used in the smartlog.
 
