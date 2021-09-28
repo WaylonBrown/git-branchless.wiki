@@ -62,8 +62,8 @@ To start a new line of work, most Git users start a new branch. With `git-branch
 There are a few main ways that users enter detached `HEAD` mode in the branchless workflow:
 
 * By running `git checkout <hash>`/`git switch <hash>` with a commit hash, such as one copied from the smartlog.
+* By running `git checkout --detach <branch>`/`git switch --detach <branch>`.
 * By running a convenience command such as [`git next`/`git prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev).
-* By explicitly running `git checkout --detach <target>`/`git switch --detach <target>`.
 
 Branchless commits enable powerful workflows, such as [improved stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing).
 
