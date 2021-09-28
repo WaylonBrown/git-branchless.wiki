@@ -1,4 +1,4 @@
-# Uninstall from repository
+## Uninstall from repository
 
 `git-branchless` needs to be uninstalled on a per-repository basis. To uninstall, run the following:
 
@@ -7,14 +7,14 @@ $ cd path/to/repo
 $ git branchless init --uninstall
 ```
 
-# Uninstall manually from repository
+## Uninstall manually from repository
 
 If you don't want to run the above, you can uninstall from a repository by doing the following by hand:
 
 * Check the files in `.git/hooks` and delete any which are managed by `git-branchless`.
 * Check `.git/config` and remove any undesired aliases or settings.
 
-# Uninstall from system
+## Uninstall from system
 
 To remove `git-branchless` from your system altogether, uninstall it with Cargo:
 
