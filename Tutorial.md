@@ -4,7 +4,7 @@
 
 The most common command you'll run is `git sl` (short for `git smartlog`). This renders a display of commits you're working on.
 
-## Moving between commits.
+## Moving between commits
 
 If you want to check out a branch, use `git checkout <branch>`. If you want to move to a specific commit you're working on, copy the commit hash from `git sl`, and then run `git checkout <hash>`.
 
@@ -15,7 +15,7 @@ For convenience, to move between commits in a stack of commits, you can use `git
 * `git prev`: move to this commit's parent.
 * `git prev X`: move to this commit's Xth ancestor commit.
 
-## Hiding and showing commits.
+## Hiding and showing commits
 
 If you want to hide a commit from the smartlog, use `git hide <hash>` to hide it. Note that this makes the commit eligible for garbage collection later, so don't hide it unless you're okay with it being permanently deleted in the future.
 
