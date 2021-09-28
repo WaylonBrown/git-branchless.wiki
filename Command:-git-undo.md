@@ -1,1 +1,63 @@
-TODO
+* [Description](#description)
+* [Usage](#usage)
+* [Demo](#demo)
+* [What can't `git undo` do?](#what-cant-git-undo-do)
+* [Undo reference table](#undo-reference-table)
+
+# Description
+
+`git undo` is an undo command which can undo any operation to the commit graph. See [What can't `git undo` do?](#what-cant-git-undo-do) information on what it *can't* undo.
+
+# Usage
+
+`git undo` is an interactive program which shows you the previous states of the repository. See [the demo](#demo) for an example.
+
+Use the arrow keys to move forward or backward in time, and find the version of the commit graph you want. Then press enter, and it will show you a list of operations to carry out, which you can either accept or reject:
+
+```
+$ git undo
+...select previous state interactively...
+Will apply these actions:
+1. Hide commit 8d4738cd new message
+   
+Confirm? [yN] y
+Applied 1 inverse event.
+```
+
+# Demo
+
+[![asciicast](https://asciinema.org/a/411389.svg)](https://asciinema.org/a/411389)
+
+# What can't `git undo` do?
+
+`git undo` is only responsible for editing the commit graph, which is to say, the commits which appear in the smartlog. Here's some examples of things which it doesn't (currently) do:
+
+* Undo unstaged or staged changes to a certain file, which were never checked in.
+* Discard local changes to a file (including its deletion).
+
+See [the reference table](#undo-reference-table) below.
+
+# Undo reference table
+
+Here are some topics from https://www.git-tower.com/blog/surviving-with-git-videos/, and whether they can be accomplished with `git-branchless`. The goal is to make most of these effortless with future work.
+
+| Problem | Solution | Planned for `git-branchless`? | Proposed command |
+|---|:--|:-:|---|
+| #1 Discarding All Local Changes in a File | `git restore` | Yes | `git stage` |
+| #2 Restoring a Deleted File | `git restore` | Yes | `git undo` ([see design](https://github.com/arxanas/git-branchless/discussions/46)) |
+| #3 Discarding Chunks / Lines in a File | `git add -p` | Yes | `git stage` |
+| #4 Discarding All Local Changes | `git restore` | No |   |
+| #5 Fixing the Last Commit | `git commit --amend` | Yes | `git amend` |
+| #6 Reverting a Commit in the Middle | `git rebase -i` | Yes | `git adjust` |
+| #7 Resetting to an Old Revision | `git undo` | — |   |
+| #8 Resetting a File to an Old Revision | `git restore` | No |   |
+| #9 Recovering Deleted Commits | `git undo` | — |   |
+| #10 Recovering a Deleted Branch | `git undo` | — |   |
+| #11 Moving a Commit to a New Branch | `git move` | — |   |
+| #12 Moving a Commit to a Different Branch | `git move` | — |   |
+| #13 Editing Old Commit Messages | `git rebase -i` | Yes | `git reword` |
+| #14 Deleting Old Commits | `git rebase -i` | Yes | `git adjust` |
+| #15 Squashing Multiple Commits Into One | `git rebase -i` | Yes | `git adjust` |
+| #16 Adding a Change to an Old Commit | `git commit --amend` | Yes | `git amend`/`git adjust`/`git absorb` |
+| #17 Splitting / Editing an Old Commit | `git rebase -i` | Yes | `git split` |
+
