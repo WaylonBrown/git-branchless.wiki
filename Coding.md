@@ -1,4 +1,4 @@
-# Logging
+## Logging
 
 For logging, the project uses the [`tracing`](https://docs.rs/tracing/0.1.26/tracing/) library. You can generate logs using macros like `tracing::warn!`. These macros support structured logging, so you can directly include variables which you want to log, without having to convert them to strings first:
 
@@ -13,15 +13,15 @@ To display logs at runtime, set the `RUST_LOG` environment variable. For example
 $ RUST_LOG=info cargo run smartlog
 ```
 
-# Error-handling
+## Error-handling
 
 Most of the project uses the [`eyre`](https://docs.rs/eyre/0.6.5/eyre/) library for error-handling. The `eyre::Result` type allows you to use the `?` operator with nearly any error type, rather than having to wrap every third-party library `Result` into a project- or function-specific `Result` type.
 
-## Span traces
+### Span traces
 
 Stack traces are displayed with the help of the [`color-eyre`](https://github.com/yaahc/color-eyre) and [`tracing-error`](https://docs.rs/tracing-error/0.1.2/tracing_error/) libraries. Technically, *span traces* are recorded, not stack traces. These correspond to functions which have been explicitly annotated using the `tracing` library, such as with `#[tracing::instrument]`. Other function calls are not included in the span trace.
 
-### Example span trace
+#### Example span trace
 
 When the program exits with error, a span trace will appear:
 
@@ -44,7 +44,7 @@ Location:
 
 The span trace includes `branchless::commands::smartlog::smartlog` because it is wrapped with `#[tracing::instrument]`. Also notice that it includes the parameter value `effects`, along with its `Debug` representation.
 
-### Adding functions to the span trace
+#### Adding functions to the span trace
 
 When you want a function to appear in the span trace, you must do one of two things:
 
@@ -53,7 +53,7 @@ When you want a function to appear in the span trace, you must do one of two thi
   * Parameter values are included in the span trace as well.
 * Call `wrap_err_with` on a `Result` to turn it into an `eyre::Result`. This is best for third-party libraries which don't use `eyre::Result`, or when additional information needs to be added to an operation.
 
-### Including parameter values in the span trace
+#### Including parameter values in the span trace
 
 By default, `#[tracing::instrument]`-annotated functions will include all of their parameters in the span trace by getting their `Debug` representations, which is helpful for debugging.
 
@@ -71,18 +71,18 @@ fn set_config(
 ) -> eyre::Result<()> {
 ```
 
-## vs. `anyhow`
+### vs. `anyhow`
 
 The project also uses the similar [`anyhow`](https://docs.rs/anyhow/1.0.43/anyhow/) library in a few cases:
 
 * When an error needs to be sent between threads. The `eyre::ErrReport` type is not `Send`, so we use the `anyhow::Error` type instead.
 * When interfacing with another library that uses `anyhow::Error`.
 
-## vs. `Result`
+### vs. `Result`
 
 When specific error values need to be consumed by the rest of the program, rather than reported to the user, the project uses the standard library `Result` instead (or in addition). If necessary, the [`thiserror`](https://docs.rs/thiserror/1.0.29/thiserror/) library could also be used to compose these kinds of errors.
 
-# Compile times
+## Compile times
 
 To keep compile times down, heed the advice in [Fast Rust Builds](https://matklad.github.io/2021/09/04/fast-rust-builds.html). In particular, you'll see some examples of reducing monomorphization in the codebase:
 
@@ -91,7 +91,7 @@ To keep compile times down, heed the advice in [Fast Rust Builds](https://matkla
 * Functions which take `Into<Foo>` or `AsRef<Foo>` immediately defer to a function which is specialized to take `Foo`/`&Foo`.
   * This also makes it easier to include the parameter values with `#[instrument]`, as `Into<Foo>`/`AsRef<Foo>` won't be `Debug`, but `Foo` often is.
 
-# The `git` module
+## The `git` module
 
 The project wraps Git operations into its own `git` module, rather than use the types from e.g. `git2` directly. This is for a few reasons:
 
