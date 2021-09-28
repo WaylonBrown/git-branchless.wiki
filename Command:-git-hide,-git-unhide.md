@@ -4,15 +4,15 @@
   * [Unhiding commits](#unhiding-commits)
 * [Abandoned children](#abandoned-children)
 
-# Description
+## Description
 
 The `git hide` command is used to hide commits from the smartlog when you no longer want to see them anymore. It's essentially the same as deleting a branch, except that branches aren't necessary in the branchless workflow.
 
 The `git unhide` command is used to undo the effects of `git hide`. Note that you can also use [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo) in some cases.
 
-# Usage
+## Usage
 
-## Hiding commits
+### Hiding commits
 
 To hide a single commit, run `git hide <hash>`:
 
@@ -66,7 +66,7 @@ $ git sl
 ◆ 86bdeac0 48d (master) Revert "Update foo"
 ```
 
-## Unhiding commits
+### Unhiding commits
 
 ℹ️ **Tip**: If you want to undo a `git hide` immediately after doing it, it's easier to run [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo).
 
@@ -88,7 +88,7 @@ The `git unhide` command also takes the `-r`/`--recursive` flag to unhide an ent
 
 ℹ️ **Tip**: If you want to unhide a certain commit, but don't remember its commit hash, you can use [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo) to find the old commit hash and copy it, and then cancel the undo operation.
 
-# Abandoned children
+## Abandoned children
 
 If you hide a single commit, but not its its descendants, that commit and its descendants will still be [visible in the smartlog](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#which-commits-are-visible):
 
