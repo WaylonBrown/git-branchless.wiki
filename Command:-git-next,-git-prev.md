@@ -73,6 +73,7 @@ Found multiple possible next commits to go to after traversing 1 children:
   • 869c6d37 temp: update foo (oldest)
   • 849bf336 temp: another commit (newest)
 (Pass --oldest (-o) or --newest (-n) to select between ambiguous next commits)
+
 $ git next 2 -n
 branchless: running command: git checkout 849bf3368a5c9c53ff0f1235cc71d8b42b0700a9
 Previous HEAD position was 86bdeac Revert "Update foo"
