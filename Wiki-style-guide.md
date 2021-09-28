@@ -1,3 +1,5 @@
+Good documentation is a first-class goal for `git-branchless`! Be sure to adhere to the style guide when making changes to Wiki content.
+
 ## Grammatical person
 
 Prefer the second-person singular to address the reader. The objective of the Wiki is to work with the reader and guide them into a useful workflow. It's not a technical reference.
@@ -17,11 +19,15 @@ Prefer the active voice where possible. Remember that you can address the reader
 
 ## Foreign language friendliness
 
-Some readers are not expert English speakers. Avoid using phrasal verbs and idioms, as they may be difficult to understand at first.
+Some readers are not expert English speakers. Avoid using [phrasal verbs](https://en.wikipedia.org/wiki/English_phrasal_verbs) and [idiomatic terminology](https://en.wikipedia.org/wiki/Idiom), as they may be difficult to understand at first.
 
 * Good: "To exit `git undo`, press control-C."
 * Bad: "To get out of `git undo`, press control-C."
-* Very bad: "Check out the documentation here." ("Check out" is a phrasal verb, *and* has an additional technical meaning in the context of Git.)
+* Very bad: "Check out the documentation here."
+  * "Check out" is a phrasal verb, *and* has an additional technical meaning in the context of Git.
+* Good: "This is useful for interactive editing of the commit graph."
+* Bad: "This is useful for hands-on editing of the commit graph."
+  * The meaning of "hands-on" may not be immediately clear to the reader, even if they can guess what it means from context.
 
 ## Tables of contents
 
@@ -36,10 +42,18 @@ For article or page titles and headings, use "sentence-case". Capitalize the fir
 
 Use `<h2>`-level headings as the top-level heading.
 
+## Hyperlinks
+
 For links to articles, render the title exactly as it appears in the article, including the use of sentence-case.
 
 * Good: "This is a link to the [Wiki style guide](#)."
 * Bad: "This is a link to the [wiki style guide](#)."
+
+This includes links to external resources, such as Stack Overflow. If the link title has punctuation at the end, it should be preserved.
+
+* Good: "See [How do I use Git?](#)."
+* Bad: "See [How do I use Git?](#)"
+* Bad: "See [How do I use Git](#)?"
 
 ## Code formatting
 
