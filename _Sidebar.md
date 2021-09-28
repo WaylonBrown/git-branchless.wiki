@@ -8,7 +8,9 @@
   * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
   * Command overview
     * [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog)
+    * [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo)
     * [`git next`, `git prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
+    * [`git hide`, `git unhide`](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide)
   * Workflows
     * [Stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing)
   * Advanced topics
