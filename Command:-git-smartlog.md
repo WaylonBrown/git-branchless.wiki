@@ -57,15 +57,15 @@ The smartlog aims to show all of your draft commits, and only as many public com
 
 ## Branchless commits
 
-To start a new line of work, most Git users start a new branch. With `git-branchless`, it becomes possible to skip creating a branch when making commits. This is done by making use of Git's "detached `HEAD`" mode.
+To start a new line of work, most Git users start a new branch. With `git-branchless`, you can skip creating a branch when making commits by making use of Git's "detached `HEAD`" mode.
 
-There are a few main ways that users enter detached `HEAD` mode in the branchless workflow:
+There are a few main ways to enter detached `HEAD` mode in the branchless workflow:
 
 * By running `git checkout <hash>`/`git switch <hash>` with a commit hash, such as one copied from the smartlog.
 * By running `git checkout --detach <branch>`/`git switch --detach <branch>`.
 * By running a convenience command such as [`git next`/`git prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev).
 
-Branchless commits enable powerful workflows, such as [improved stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing).
+Branchless commits enable powerful workflows, such as [Divergent development](https://github.com/arxanas/git-branchless/wiki/Workflow:-divergent-development).
 
 ## Which commits are visible?
 
