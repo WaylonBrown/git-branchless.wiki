@@ -69,6 +69,8 @@ Branchless commits enable powerful workflows, such as [improved stashing](https:
 
 # Which commits are visible?
 
+In some cases, a commit may appear in the smartlog without a clear reason. In that case, you can refer to this section.
+
 A commit is visible in the smartlog if one of the following conditions applies:
 
 * A branch or reference is pointing to it.
