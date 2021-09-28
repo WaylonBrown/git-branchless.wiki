@@ -1,0 +1,70 @@
+## Grammatical person
+
+Prefer the second-person singular to address the reader. The objective of the Wiki is to work with the reader and guide them into a useful workflow. It's not a technical reference.
+
+* Good: "You can view the smartlog by running `git sl`."
+* Good: "Use `git sl` to view the smartlog."
+* Bad: "One can view the smartlog by running `git sl`."
+* Bad: "The smartlog can be viewed by running `git sl`."
+* Bad: "The user can view the smartlog by running `git sl`."
+
+## Grammatical voice
+
+Prefer the active voice where possible. Remember that you can address the reader directly using the second person.
+
+* Good: "Prefer the active voice where possible. Remember that you can address the reader directly."
+* Bad: "The active voice should be preferred where possible. Remember that the reader can be addressed directly."
+
+## Foreign language friendliness
+
+Some readers are not expert English speakers. Avoid using phrasal verbs and idioms, as they may be difficult to understand at first.
+
+* Good: "To exit `git undo`, press control-C."
+* Bad: "To get out of `git undo`, press control-C."
+* Very bad: "Check out the documentation here." ("Check out" is a phrasal verb, *and* has an additional technical meaning in the context of Git.)
+
+## Tables of contents
+
+For articles with more than one or two headings, insert a table of contents at the beginning, before any of the headings. For now, this has to be done manually; it would be worth adding an integration with Github Actions to automatically generate/regenerate the tables.
+
+## Headings
+
+For article or page titles and headings, use "sentence-case". Capitalize the first word of the title, and leave the rest unchanged.
+
+* Good: "Wiki style guide"
+* Bad: "Wiki Style Guide"
+
+Use `<h2>`-level headings as the top-level heading.
+
+For links to articles, render the title exactly as it appears in the article, including the use of sentence-case.
+
+* Good: "This is a link to the [Wiki style guide](#)."
+* Bad: "This is a link to the [wiki style guide](#)."
+
+## Code formatting
+
+For commands which can be run, use inline code formatting. This includes the name of the project, `git-branchless`, since it's a command.
+
+* Good: "Use `git sl` to view the smartlog."
+* Bad: "Use git sl to view the smartlog."
+
+For shell snippets, use code block formatting. Include an empty line between commands. Use `$` to indicate the prompt character.
+
+Good:
+
+```
+$ echo Hello
+Hello
+
+$ echo World
+World
+```
+
+Bad:
+
+```
+$ echo Hello
+Hello
+$ echo World
+World
+```
