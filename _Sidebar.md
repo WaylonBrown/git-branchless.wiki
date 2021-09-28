@@ -19,6 +19,7 @@
   * Advanced topics
     * [Garbage collection](https://github.com/arxanas/git-branchless/wiki/Advanced-topic:-garbage-collection)
 * Developer guide
+  * [Wiki style guide](https://github.com/arxanas/git-branchless/wiki/Wiki-style-guide)
   * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
   * [Architecture](https://github.com/arxanas/git-branchless/wiki/Architecture)
   * [Runbook](https://github.com/arxanas/git-branchless/wiki/Runbook)
