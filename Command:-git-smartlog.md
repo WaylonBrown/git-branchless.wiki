@@ -45,9 +45,9 @@ As you can see, child commits are rendered below their parents in the smartlog.
 
 # Public commits
 
-`git-branchless` expects your repository to have a [main branch](https://github.com/arxanas/git-branchless/wiki/Concepts#main-branch). The commit which the main branch points to and its ancestors are considered "public" commits. Commits which you've been working on locally are considered "draft" commits. (This terminology [comes from Mercurial](https://www.mercurial-scm.org/wiki/Phases)).
+`git-branchless` expects your repository to have a [main branch](https://github.com/arxanas/git-branchless/wiki/Concepts#main-branch). The commit pointed to by the main branch, plus all of its ancestor commits, are considered "public" commits. In contrast, commits which you've been working on locally and haven't been checked into the main branch are considered "draft" commits. (This terminology [comes from Mercurial](https://www.mercurial-scm.org/wiki/Phases)).
 
-The smartlog aims to show all of your draft commits and only the latest public commit. The following icons are used in the smartlog.
+The smartlog aims to show all of your draft commits, and only as many public commits are needed for context. The following icons are used in the smartlog.
 
 * Public commits are marked with a diamond icon: `◇`.
   * The mnemonic is that published history shouldn't be rewritten, and instead should be considered immutable. A diamond is hard and unyielding, which also evokes immutability.
