@@ -73,13 +73,13 @@ In some cases, a commit may appear in the smartlog without a clear reason. In th
 
 A commit is visible in the smartlog if one of the following conditions applies:
 
-* A branch or reference is pointing to it.
-  * This includes the reference `HEAD`. The commit which you have checked out will always appear in the smartlog.
+* The commit is currently checked out.
+* A branch is pointing to that commit.
 * You committed it, and it hasn't been rewritten or manually hidden.
   * Since Git commits are immutable, such an operation involves hiding the old commit and showing the new one.
   * `git commit --amend` is an example of a rewrite operation.
 * It has a visible descendant commit other than the main branch commit.
-* It's a public commit and has been rewritten or manually hidden.
+* It's a public commit, but has been rewritten or manually hidden.
 
 Some cases of note:
 
