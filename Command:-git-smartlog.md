@@ -41,6 +41,8 @@ $ git sl
 ● 8d4738cd 1d new message
 ```
 
+As you can see, child commits are rendered below their parents in the smartlog.
+
 # Public commits
 
 `git-branchless` expects your repository to have a main branch. The commit which the main branch points to and its ancestors are considered "public" commits. Commits which you've been working on locally are considered "draft" commits. (This terminology [comes from Mercurial](https://www.mercurial-scm.org/wiki/Phases)).
