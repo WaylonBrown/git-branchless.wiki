@@ -11,6 +11,8 @@
     * [`git next`, `git prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
   * Workflows
     * [Stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing)
+  * Advanced topics
+    * [Garbage collection](https://github.com/arxanas/git-branchless/wiki/Advanced-topic:-garbage-collection)
 * Developer guide
   * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
   * [Architecture](https://github.com/arxanas/git-branchless/wiki/Architecture)
