@@ -120,4 +120,10 @@ $ git sl
 
 A child commit of a hidden commit is said to be "abandoned". `git-branchless` still shows the hidden commit because it wants you to do something about the abandoned children.
 
-There are a few
+There are a few things you can do:
+
+* If the commit was hidden by mistake, you can unhide it with `git unhide`.
+* If you don't want the commit or any of its descendants anymore, you can hide them all with `git hide -r`.
+* If you want to keep only the descendant commits, but not the parent commit, you can use [`git move`](https://github.com/arxanas/git-branchless/wiki/Command:-git-move) to move them off from the parent commit.
+  * For example, `git move -s 67687b48 -d master` will move the `temp: update foo` commit on top of the `master` branch. (The `master` branch won't be changed.)
+* If the abandoned child appeared because of a rewrite operation, and you want to move its descendant commits to the newest version of that commit, use [`git resstack`](https://github.com/arxanas/git-branchless/wiki/Command:-git-restack).
