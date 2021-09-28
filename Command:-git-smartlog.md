@@ -53,7 +53,7 @@ The smartlog aims to show all of your draft commits, and only as many public com
   * The mnemonic is that published history shouldn't be rewritten, and instead should be considered immutable. A diamond is hard and unyielding, which also evokes immutability.
 * Draft commits are marked with a circle icon: `◯`.
 * Under some circumstances, you may see a hidden commit, marked with an x icon: `✕`.
-  * Ordinarily, hidden commits are not visible in the smartlog. Its presence in the smartlog usually means that you should fix it somehow, such as by rebasing its descendant commits.
+  * Ordinarily, hidden commits are not visible in the smartlog. Its presence in the smartlog usually means that you should fix it somehow, such as by rebasing its descendant commits. See [Abandoned children](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide#abandoned-children).
 
 # Branchless commits
 
