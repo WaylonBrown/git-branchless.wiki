@@ -1,9 +1,9 @@
-# Prerequisites
+## Prerequisites
 
 * **Git**: See [Git compatibility](https://github.com/arxanas/git-branchless/wiki/Git-compatibility).
 * **Rust**: Install from https://rustup.rs. You can check your current Rust version, if any, by running `rustup info`.
 
-# Installation
+## Installation
 
 **Step 1 of 3**. Install `git-branchless` with Cargo:
 
@@ -46,11 +46,11 @@ $ echo >> ~/.bashrc "alias git='git-branchless wrap'"
 
 This will improve the `git undo` experience considerably, as it will be able to group more logically-related events.
 
-# Next steps
+## Next steps
 
 To learn more about using `git-branchless`, visit the [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial). Or feel free to [start a discussion](https://github.com/arxanas/git-branchless/discussions).
 
-# Troubleshooting
+## Troubleshooting
 
 Q: Running `git branchless init` produces an error message:
 
