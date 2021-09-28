@@ -6,13 +6,13 @@ Crate documentation: [![docs.rs badge](https://docs.rs/git-branchless/badge.svg)
 
 This page is intended for `git-branchless` developers or curious users. The main concepts are implemented in [`branchless::core`](https://github.com/arxanas/git-branchless/tree/master/src/core).
 
-# Event log
+## Event log
 
 `git-branchless` watches for events in the Git repo by installing various hooks (see [`branchless::hooks`](https://docs.rs/git-branchless/latest/branchless/hooks/index.html)). These hooks add events to the [event log](https://github.com/arxanas/git-branchless/blob/master/src/core/eventlog.rs), which is an ordered sequence of events stored on disk in a SQLite database. See the [`Event`](https://docs.rs/git-branchless/latest/branchless/eventlog/enum.Event.html) documentation for details about the types of events which can be recorded.
 
 At present, on startup, `git-branchless` loads all events into memory, and then replays them to determine the current state of the repository (see [`EventReplayer`](https://docs.rs/git-branchless/latest/branchless/eventlog/struct.EventReplayer.html)). This could be slow if the user has done many operations and the event log is long.
 
-## Undo implementation
+### Undo implementation
 
 The undo feature is implemented by taking recent events from the event log and then applying their inverses. For example, if a commit A was rewritten to B, then the inverse operation is to rewrite B to A.
 
@@ -20,13 +20,13 @@ This might not be the best implementation, since some inverses don't make sense.
 
 It might be best to introduce a dedicated "undo" event type, rather than attempt to invert previous events.
 
-## Checkpoints
+### Checkpoints
 
 Not yet implemented: To avoid performance problems when the event log is long, it should be possible to add "checkpoints" to the event log. A checkpoint would be a synthetic event that contains a copy of the repository state. Rather than replay all events in the event log, we can find the most recent checkpoint, load the repository state, and replay events only from that point. In this way, we can arbitrarily bound the number of events that need to be read and replayed in the worst case.
 
 So far, I haven't hit performance problems with a few thousand local events, so I haven't prioritized this.
 
-## Comparison with the reflog
+### Comparison with the reflog
 
 Git has a concept called "reference logs", or "reflogs" for short. A reflog is a history of events that happened to a single [Git reference](https://git-scm.com/book/en/v2/Git-Internals-Git-References). This is pretty similar to our event log. In fact, the first version of `git-branchless` attempted to infer the repository history from the reflog for `HEAD`.
 
@@ -45,13 +45,13 @@ So why don't we use reflogs? Unfortunately, they have a number of shortcomings:
   * The user is free to modify the reflog as they like, which could break internal invariants, although this is probably not a big concern in practice.
   * Git's garbage collection may prune reflog entries. It would be a better user experience for a `git undo` if we could tell the user "the operation cannot be undone because Git has garbage collected necessary objects", rather than have old events mysteriously missing from the history.
 
-## Related work
+### Related work
 
 The reader might also be interested in [`Jujutsu`](https://github.com/martinvonz/jj), an experimental Git-compatible VCS which also has an "operation log".
 
 I'm not aware of other source control systems which also use a general-purpose event log. Please update this section if you know of another one.
 
-# Commit evolution
+## Commit evolution
 
 `git-branchless` implements a basic version of [Mercurial's Changeset Evolution](https://www.mercurial-scm.org/wiki/ChangesetEvolution) feature.
 
@@ -67,7 +67,7 @@ These are the important situations:
 
 Recording these events allows us to update the smartlog with the latest version of the commit, as well as undo these operations in a principled manner.
 
-# Segmented changelog
+## Segmented changelog
 
 As of https://github.com/arxanas/git-branchless/commit/f6c540fea8392223d604c4994b081b603b3df850, the commit graph is based on Eden SCM's segmented changelog data structure. See the thread at https://github.com/quark-zju/gitrevset/issues/1 for more details. Some resources:
 
