@@ -4,7 +4,7 @@
 * [Branchless commits](#branchless-commits)
 * [Which commits are visible?](#which-commits-are-visible)
 
-# Description
+## Description
 
 The *smartlog* is a graphical representation of your commit graph. Unlike `git log --graph`, it's focused around commits you've made, rather than all of the commits in your repository.
 
@@ -12,7 +12,7 @@ The smartlog is useful for people who work with many commits or branches as part
 
 The smartlog also shows commits which don't have branches attached this them, hence the name `git-branchless`. This is useful for managing many commits without having to "name" them with a branch. See [Branchless commits](#branchless-commits).
 
-# Usage
+## Usage
 
 Use `git smartlog` (aliased to `git sl` by default) to render the smartlog. If you didn't have any branches other than `master`, it would look something like this:
 
@@ -43,7 +43,7 @@ $ git sl
 
 As you can see, child commits are rendered below their parents in the smartlog.
 
-# Public commits
+## Public commits
 
 `git-branchless` expects your repository to have a [main branch](https://github.com/arxanas/git-branchless/wiki/Concepts#main-branch). The commit pointed to by the main branch, plus all of its ancestor commits, are considered "public" commits. In contrast, commits which you've been working on locally and haven't been checked into the main branch are considered "draft" commits. (This terminology [comes from Mercurial](https://www.mercurial-scm.org/wiki/Phases)).
 
@@ -55,7 +55,7 @@ The smartlog aims to show all of your draft commits, and only as many public com
 * Under some circumstances, you may see a hidden commit, marked with an x icon: `✕`.
   * Ordinarily, hidden commits are not visible in the smartlog. Its presence in the smartlog usually means that you should fix it somehow, such as by rebasing its descendant commits. See [Abandoned children](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide#abandoned-children).
 
-# Branchless commits
+## Branchless commits
 
 To start a new line of work, most Git users start a new branch. With `git-branchless`, it becomes possible to skip creating a branch when making commits. This is done by making use of Git's "detached `HEAD`" mode.
 
@@ -67,7 +67,7 @@ There are a few main ways that users enter detached `HEAD` mode in the branchles
 
 Branchless commits enable powerful workflows, such as [improved stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing).
 
-# Which commits are visible?
+## Which commits are visible?
 
 In some cases, a commit may appear in the smartlog without a clear reason. In that case, you can refer to this section.
 
