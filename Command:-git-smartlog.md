@@ -22,6 +22,15 @@ $ git sl
 ◆ 86bdeac0 47d (master) Revert "Update foo"
 ```
 
+Observe that the following pieces of information are shown:
+
+* An icon in the commit graph indicating the kind of commit. See [Public commits](#public-commits).
+* The commit hash. You may use this often to check out directly to a certain commit.
+* The relative timestamp of when the commit was made (in this case, 47 days ago).
+* Any branches pointing to the commit, indicated in parentheses.
+* The commit message summary.
+* The ellipsis above the icon on the left indicates that there are ancestor commits which are not shown.
+
 Once you make some commits, they should show up in the smartlog:
 
 ```
@@ -31,8 +40,6 @@ $ git sl
 ┃
 ● 8d4738cd 1d new message
 ```
-
-Notice that your currently checked-out commit has a filled-in icon.
 
 # Public commits
 
