@@ -4,11 +4,11 @@
 * [What can't `git undo` do?](#what-cant-git-undo-do)
 * [Undo reference table](#undo-reference-table)
 
-# Description
+## Description
 
 `git undo` is an undo command which can undo any operation to the commit graph. See [What can't `git undo` do?](#what-cant-git-undo-do) information on what it *can't* undo.
 
-# Usage
+## Usage
 
 `git undo` is an interactive program which shows you the previous states of the repository. See [the demo](#demo) for an example.
 
@@ -24,11 +24,11 @@ Confirm? [yN] y
 Applied 1 inverse event.
 ```
 
-# Demo
+## Demo
 
 [![asciicast](https://asciinema.org/a/411389.svg)](https://asciinema.org/a/411389)
 
-# What can't `git undo` do?
+## What can't `git undo` do?
 
 `git undo` is only responsible for editing the commit graph, which is to say, the commits which appear in the smartlog. Here's some examples of things which it doesn't (currently) do:
 
@@ -37,7 +37,7 @@ Applied 1 inverse event.
 
 See [the reference table](#undo-reference-table) below.
 
-# Undo reference table
+## Undo reference table
 
 Here are some topics from https://www.git-tower.com/blog/surviving-with-git-videos/, and whether they can be accomplished with `git-branchless`. The goal is to make most of these effortless with future work.
 
