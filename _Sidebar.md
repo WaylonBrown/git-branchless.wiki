@@ -15,6 +15,7 @@
     * [`git restack`](https://github.com/arxanas/git-branchless/wiki/Command:-git-restack)
   * Workflows
     * [Stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing)
+    * [Divergent development](https://github.com/arxanas/git-branchless/wiki/Workflow:-divergent-development)
   * Advanced topics
     * [Garbage collection](https://github.com/arxanas/git-branchless/wiki/Advanced-topic:-garbage-collection)
 * Developer guide
