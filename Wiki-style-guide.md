@@ -44,6 +44,8 @@ Use `<h2>`-level headings as the top-level heading.
 
 ## Hyperlinks
 
+Link to other content liberally, especially other articles in the Wiki. It's likely that the reader did not read the Wiki from front to back, so they may be missing useful context, or may benefit from being made aware of the existence of other content.
+
 For links to articles, render the title exactly as it appears in the article, including the use of sentence-case.
 
 * Good: "This is a link to the [Wiki style guide](#)."
