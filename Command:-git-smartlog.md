@@ -25,7 +25,7 @@ $ git sl
 Observe that the following pieces of information are shown:
 
 * An icon in the commit graph indicating the kind of commit. See [Public commits](#public-commits).
-* The commit hash. You may use this often to check out directly to a certain commit.
+* The commit hash. You can use this with `git checkout`/`git switch`, or other operations such as [`git move`](https://github.com/arxanas/git-branchless/wiki/Command:-git-move).
 * The relative timestamp of when the commit was made (in this case, 47 days ago).
 * Any branches pointing to the commit, indicated in parentheses.
 * The commit message summary.
