@@ -64,7 +64,7 @@ For commands which can be run, use inline code formatting. This includes the nam
 * Good: "Use `git sl` to view the smartlog."
 * Bad: "Use git sl to view the smartlog."
 
-Exception: the title of a Wiki page is used to form its URL. Don't include inline code formatting in a page title, since it will cause the URL to become unwieldy.
+**Exception**: the title of a Wiki page is used to form its URL. Don't include inline code formatting in a page title, since it will cause the URL to become unwieldy.
 
 For shell snippets, use code block formatting. Include an empty line between commands. Use `$` to indicate the prompt character.
 
