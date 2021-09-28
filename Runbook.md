@@ -1,4 +1,4 @@
-# Running tests locally
+## Running tests locally
 
 Run tests with `cargo test`. The tests depend on the version of Git you're using, so you need to provide a Git executable as an environment variable with the `PATH_TO_GIT` variable. For example:
 
@@ -11,7 +11,7 @@ Run the linter with `cargo clippy -- -D warnings` (see https://github.com/rust-l
 
 Run the formatter with `rustfmt`, or through your editor.
 
-# Running tests in CI
+## Running tests in CI
 
 Tests will automatically run in Github Actions when you open a pull request against the repository. These include various versions of Git on Linux, as well as on Windows.
 
@@ -20,9 +20,9 @@ Some builds only run later, for performance reasons:
 * The macOS build does not run on pull requests since it takes a while to provision a machine (see https://github.com/arxanas/git-branchless/pull/24#discussion_r657571213).
 * The latest Git master build does not run on pull requests since the executable may not be cached.
 
-# Profiling
+## Profiling
 
-## With `tracing`
+### With `tracing`
 
 `git-branchless` uses the `tracing` library for profiling. Only functions which are annotated with `#[instrument]` and explicitly-created `span!`s are captured in the traces. [Learn more...](https://github.com/arxanas/git-branchless/wiki/Coding#span-traces)
 
@@ -48,7 +48,7 @@ Since `git-branchless` sometimes invokes itself in a subprocess (via Git hook), 
 
 The produced profiles can be imported into [chrome://tracing](chrome://tracing) (on Google Chrome) or https://ui.perfetto.dev/ (all browsers).
 
-## With `cargo-flamegraph`
+### With `cargo-flamegraph`
 
 You can use [cargo flamegraph](https://github.com/flamegraph-rs/flamegraph) to produce flamegraphs using a system profiler (`perf` on Linux or `dtrace` elsewhere). This is a relatively polished and low-configuration setup. In particular, it can be useful if you want to examine performance using a sampling rather than tracing method:
 
@@ -58,7 +58,7 @@ You can use [cargo flamegraph](https://github.com/flamegraph-rs/flamegraph) to p
 
 Note for macOS users: System Integrity Protection may require that you run `cargo flamegraph` as `root`, i.e. with `sudo`. Otherwise, `dtrace` may fail to attach to the process.
 
-# Supported Git versions
+## Supported Git versions
 
 See the compatibility matrix at https://github.com/arxanas/git-branchless/wiki/Git-compatibility. For now, `git-branchless` is committed to supporting Git v2.24 and later, where reasonable.
 
