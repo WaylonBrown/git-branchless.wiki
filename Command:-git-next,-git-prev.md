@@ -3,13 +3,13 @@
 * [Specifying the commit](#specifying-the-commit)
 * [Amending a commit](#amending-a-commit)
 
-# Description
+## Description
 
 For convenience, `git-branchless` offers a pair of commands to navigate to the next or previous commit in a stack. They're shorthand for running `git checkout` with the commit ID.
 
 These commits can be very useful for hands-on editing of the commit graph. For example, if you want to update the previous commit, you can run `git prev`, amend it, and run `git restack` to fix up its descendant commits.
 
-# Usage
+## Usage
 
 `git next` will take you to the next child commit:
 
@@ -46,7 +46,7 @@ branchless: processing checkout
 ◯ 869c6d37 20d temp: update foo
 ```
 
-# Specifying the commit
+## Specifying the commit
 
 `git next` and `git prev` optionally take an argument indicating the number of commits to move:
 
@@ -90,7 +90,7 @@ branchless: processing checkout
 ● 849bf336 29s temp: another commit
 ```
 
-# Amending a commit
+## Amending a commit
 
 One common use-case for `git prev` is to update a previous commit. You can use `git commit --amend` as normal:
 
