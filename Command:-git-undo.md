@@ -6,7 +6,16 @@
 
 ## Description
 
-`git undo` is an undo command which can undo any operation to the commit graph. See [What can't `git undo` do?](#what-cant-git-undo-do) information on what it *can't* undo.
+`git undo` is an undo command which can undo any operation to the commit graph. See the demo below:
+
+<p align="center" id="demo">
+<a href="https://asciinema.org/a/411389"
+><img src="https://asciinema.org/a/411389.svg" alt="git undo demo"
+/></a>
+</p>
+
+Operations other than those to the commit graph, such as operations which affect the working copy, can't be undone with `git undo`. 
+See [What can't `git undo` do?](#what-cant-git-undo-do).
 
 ## Usage
 
@@ -23,10 +32,6 @@ Will apply these actions:
 Confirm? [yN] y
 Applied 1 inverse event.
 ```
-
-## Demo
-
-[![asciicast](https://asciinema.org/a/411389.svg)](https://asciinema.org/a/411389)
 
 ## What can't `git undo` do?
 
