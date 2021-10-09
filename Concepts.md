@@ -36,6 +36,8 @@ The "commit graph" is the [directed acyclic graph](https://en.wikipedia.org/wiki
 
 In stock Git, the term "commit history" is sometimes used to the commit graph or parts of it. We avoid using this terminology in `git-branchless` because it introduces multiple orthogonal timelines, and it may be ambiguous which timeline's "history" we're referring to. See [Bitemporality](#bitemporality).
 
+Stock Git also has a feature called commit graphs, which is used to optimize commit walks, enabled with [`core.commitGraph`](https://git-scm.com/docs/commit-graph). This is a feature unrelated to the term as used in this documentation.
+
 ## Commit stacks
 
 Under a normal Git workflow, a series of commits is usually referred to as a "branch". In `git-branchless`, there may not be a branch associated with a series of commits. Instead, such a series is called a "commit stack".
