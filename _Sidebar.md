@@ -4,7 +4,6 @@
     * [Git compatibility](https://github.com/arxanas/git-branchless/wiki/Git-compatibility)
     * [Uninstallation](https://github.com/arxanas/git-branchless/wiki/Uninstallation)
   * [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial)
-  * [Concepts](https://github.com/arxanas/git-branchless/wiki/Concepts)
   * Command overview
     * [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog)
     * [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo)
@@ -18,6 +17,7 @@
   * Advanced topics
     * [Garbage collection](https://github.com/arxanas/git-branchless/wiki/Advanced-topic:-garbage-collection)
   * Reference
+    * [Concepts](https://github.com/arxanas/git-branchless/wiki/Concepts)
     * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
     * [Commit visibility](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#which-commits-are-visible)
 * Developer guide
