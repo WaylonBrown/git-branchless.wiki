@@ -8,8 +8,8 @@
 
 `git undo` is an undo command which can undo any operation to the commit graph. See the demo below:
 
-<p align="center" id="demo">
-<a href="https://asciinema.org/a/411389"
+<p align="center">
+<a id="demo" href="https://asciinema.org/a/411389"
 ><img src="https://asciinema.org/a/411389.svg" alt="git undo demo"
 /></a>
 </p>
