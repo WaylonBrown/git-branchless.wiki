@@ -65,11 +65,3 @@ Stock Git has per-branch timelines, which indicates the order of commits which m
 `git-branchless` adds support for per-commit timelines, which indicates how a commit was changed over time. This typically happens during local development, such as by running `git commit --amend`, which updates the current commit instead of making a new commit. This feature implements Mercurial's [Changeset Evolution](https://www.mercurial-scm.org/wiki/ChangesetEvolution), and it powers novel features like [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo).
 
 Stock Git has a limited version of per-commit timelines in the form of reflogs. However, these are inconvenient to use and insufficiently powerful for some use-cases. For technical details, see [Comparison with the reflog](https://github.com/arxanas/git-branchless/wiki/Architecture#comparison-with-the-reflog).
-
-## Restacking
-
-Sometimes, when you do a rewrite operation (such as `git commit --amend`), the current commit is updated, but descendant commits are not moved to be based off of the updated current commit.
-
-In these cases, `git-branchless` will warn you that the operation abandoned some number of commits or branches. You can run `git restack` to fix up your repo in such cases.
-
-`git restack` is idempotent. It's safe to run multiple times. (A restack operation may require that you resolve merge conflicts. After you're done, you may have to run `git restack` again to continue the restack operation.)
