@@ -5,7 +5,6 @@
     * [Uninstallation](https://github.com/arxanas/git-branchless/wiki/Uninstallation)
   * [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial)
   * [Concepts](https://github.com/arxanas/git-branchless/wiki/Concepts)
-  * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
   * Command overview
     * [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog)
     * [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo)
@@ -18,6 +17,8 @@
     * [Divergent development](https://github.com/arxanas/git-branchless/wiki/Workflow:-divergent-development)
   * Advanced topics
     * [Garbage collection](https://github.com/arxanas/git-branchless/wiki/Advanced-topic:-garbage-collection)
+  * Reference
+    * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
 * Developer guide
   * [Wiki style guide](https://github.com/arxanas/git-branchless/wiki/Wiki-style-guide)
   * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
