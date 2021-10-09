@@ -58,9 +58,13 @@ Stock Git does not have strong support for dealing with non-linear commit stacks
 
 ## Bitemporality
 
-TODO
+[Bitemporality](https://en.wikipedia.org/wiki/Bitemporal_Modeling) is the idea that data exists along two different timelines.
 
-https://en.wikipedia.org/wiki/Bitemporal_Modeling
+Stock Git has per-branch timelines, which indicates the order of commits which make up that branch. The `git log` command is used to show that timeline.
+
+`git-branchless` adds support for per-commit timelines, which indicates how a commit was changed over time. This typically happens during local development, such as by running `git commit --amend`, which updates the current commit instead of making a new commit. This feature implements Mercurial's [Changeset Evolution](https://www.mercurial-scm.org/wiki/ChangesetEvolution), and it powers novel features like [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo).
+
+Stock Git has a limited version of per-commit timelines in the form of reflogs. However, these are inconvenient to use and insufficiently powerful for some use-cases. For technical details, see [Comparison with the reflog](https://github.com/arxanas/git-branchless/wiki/Architecture#comparison-with-the-reflog).
 
 ## Restacking
 
