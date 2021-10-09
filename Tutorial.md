@@ -1,4 +1,8 @@
-[Watch the demo at asciinema](https://asciinema.org/a/ZHdMDW9997wzctW1T7QsUFe9G) for a quick overview of some of the commands.
+Watch the demo for a quick overview of some of the commands:
+
+<p align="center">
+<a href="https://asciinema.org/a/379281"><img src="https://asciinema.org/a/379281.svg" alt="Demo of git-branchless" /></a>
+</p>
 
 ## Inspecting state
 
