@@ -6,7 +6,7 @@
 
 ## Description
 
-`git undo` is an undo command which can undo any operation to the commit graph. See the demo below:
+`git undo` is an undo command which can undo any operation to the [commit graph](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-graph). See the demo below:
 
 <p align="center">
 <a id="demo" href="https://asciinema.org/a/411389"
@@ -14,7 +14,7 @@
 /></a>
 </p>
 
-Operations other than those to the commit graph, such as operations which affect the working copy, can't be undone with `git undo`. 
+Operations other than those to the commit graph, such as operations which affect the [working copy](https://github.com/arxanas/git-branchless/wiki/Concepts#working-copy), can't be undone with `git undo`. 
 See [What can't `git undo` do?](#what-cant-git-undo-do).
 
 ## Usage
@@ -35,7 +35,7 @@ Applied 1 inverse event.
 
 ## What can't `git undo` do?
 
-`git undo` is only responsible for editing the commit graph, which is to say, the commits which appear in the smartlog. Here's some examples of things which it doesn't (currently) do:
+`git undo` is only responsible for editing the [commit graph](https://github.com/arxanas/git-branchless/wiki/Concepts#working-copy). It doesn't undo changes to the [working copy](https://github.com/arxanas/git-branchless/wiki/Concepts#working-copy). Here's some examples of things which it doesn't (currently) do:
 
 * Undo unstaged or staged changes to a certain file, which were never checked in.
 * Discard local changes to a file (including its deletion).
