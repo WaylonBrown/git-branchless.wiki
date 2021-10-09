@@ -19,6 +19,7 @@
     * [Garbage collection](https://github.com/arxanas/git-branchless/wiki/Advanced-topic:-garbage-collection)
   * Reference
     * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
+    * [Commit visibility](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#which-commits-are-visible)
 * Developer guide
   * [Wiki style guide](https://github.com/arxanas/git-branchless/wiki/Wiki-style-guide)
   * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
