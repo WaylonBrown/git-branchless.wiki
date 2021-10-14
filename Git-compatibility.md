@@ -7,7 +7,7 @@
       * [macOS (Homebrew)](Git-compatibility.md#macos-homebrew)
       * [Linux (Debian derivatives, including Ubuntu)](Git-compatibility.md#linux-debian-derivatives-including-ubuntu)
 
-<!-- Added by: runner, at: Thu Oct 14 16:34:44 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 16:35:04 UTC 2021 -->
 
 <!--te-->
 

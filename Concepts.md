@@ -6,7 +6,7 @@
    * [Commit stacks](Concepts.md#commit-stacks)
    * [Bitemporality](Concepts.md#bitemporality)
 
-<!-- Added by: runner, at: Thu Oct 14 16:34:44 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 16:35:04 UTC 2021 -->
 
 <!--te-->
 
