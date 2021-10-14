@@ -1,10 +1,10 @@
 <!--ts-->
-   * [Prerequisites](Installation.md#prerequisites)
-   * [Installation](Installation.md#installation)
-   * [Next steps](Installation.md#next-steps)
-   * [Troubleshooting](Installation.md#troubleshooting)
+   * [Prerequisites](#prerequisites)
+   * [Installation](#installation)
+   * [Next steps](#next-steps)
+   * [Troubleshooting](#troubleshooting)
 
-<!-- Added by: runner, at: Thu Oct 14 16:35:40 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 17:12:25 UTC 2021 -->
 
 <!--te-->
 

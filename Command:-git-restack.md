@@ -1,10 +1,10 @@
 <!--ts-->
-   * [Description](Command:-git-restack.md#description)
-   * [Usage](Command:-git-restack.md#usage)
-   * [Restack warnings](Command:-git-restack.md#restack-warnings)
-   * [Restacking only some commits](Command:-git-restack.md#restacking-only-some-commits)
+   * [Description](#description)
+   * [Usage](#usage)
+   * [Restack warnings](#restack-warnings)
+   * [Restacking only some commits](#restacking-only-some-commits)
 
-<!-- Added by: runner, at: Thu Oct 14 16:35:39 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 17:12:24 UTC 2021 -->
 
 <!--te-->
 

@@ -1,11 +1,11 @@
 <!--ts-->
-   * [Description](Command:-git-hide,-git-unhide.md#description)
-   * [Usage](Command:-git-hide,-git-unhide.md#usage)
-      * [Hiding commits](Command:-git-hide,-git-unhide.md#hiding-commits)
-      * [Unhiding commits](Command:-git-hide,-git-unhide.md#unhiding-commits)
-   * [Abandoned children](Command:-git-hide,-git-unhide.md#abandoned-children)
+   * [Description](#description)
+   * [Usage](#usage)
+      * [Hiding commits](#hiding-commits)
+      * [Unhiding commits](#unhiding-commits)
+   * [Abandoned children](#abandoned-children)
 
-<!-- Added by: runner, at: Thu Oct 14 16:35:38 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 17:12:24 UTC 2021 -->
 
 <!--te-->
 

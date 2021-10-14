@@ -5,13 +5,13 @@ Watch the demo for a quick overview of some of the commands:
 </p>
 
 <!--ts-->
-   * [Inspecting state](Tutorial.md#inspecting-state)
-   * [Moving between commits](Tutorial.md#moving-between-commits)
-   * [Hiding and showing commits](Tutorial.md#hiding-and-showing-commits)
-   * [Changing commits](Tutorial.md#changing-commits)
-   * [Undoing](Tutorial.md#undoing)
+   * [Inspecting state](#inspecting-state)
+   * [Moving between commits](#moving-between-commits)
+   * [Hiding and showing commits](#hiding-and-showing-commits)
+   * [Changing commits](#changing-commits)
+   * [Undoing](#undoing)
 
-<!-- Added by: runner, at: Thu Oct 14 16:35:41 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 17:12:25 UTC 2021 -->
 
 <!--te-->
 

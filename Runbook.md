@@ -1,14 +1,14 @@
 <!--ts-->
-   * [Releasing](Runbook.md#releasing)
-   * [Testing](Runbook.md#testing)
-      * [Running tests locally](Runbook.md#running-tests-locally)
-      * [Running tests in CI](Runbook.md#running-tests-in-ci)
-   * [Profiling](Runbook.md#profiling)
-      * [With tracing](Runbook.md#with-tracing)
-      * [With cargo-flamegraph](Runbook.md#with-cargo-flamegraph)
-   * [Supported Git versions](Runbook.md#supported-git-versions)
+   * [Releasing](#releasing)
+   * [Testing](#testing)
+      * [Running tests locally](#running-tests-locally)
+      * [Running tests in CI](#running-tests-in-ci)
+   * [Profiling](#profiling)
+      * [With tracing](#with-tracing)
+      * [With cargo-flamegraph](#with-cargo-flamegraph)
+   * [Supported Git versions](#supported-git-versions)
 
-<!-- Added by: runner, at: Thu Oct 14 16:35:40 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 17:12:25 UTC 2021 -->
 
 <!--te-->
 

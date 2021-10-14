@@ -1,10 +1,10 @@
 <!--ts-->
-   * [Description](Command:-git-next,-git-prev.md#description)
-   * [Usage](Command:-git-next,-git-prev.md#usage)
-   * [Specifying the commit](Command:-git-next,-git-prev.md#specifying-the-commit)
-   * [Amending a commit](Command:-git-next,-git-prev.md#amending-a-commit)
+   * [Description](#description)
+   * [Usage](#usage)
+   * [Specifying the commit](#specifying-the-commit)
+   * [Amending a commit](#amending-a-commit)
 
-<!-- Added by: runner, at: Thu Oct 14 16:35:38 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 17:12:24 UTC 2021 -->
 
 <!--te-->
 

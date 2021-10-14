@@ -1,12 +1,12 @@
 <!--ts-->
-   * [Stock Git](Concepts.md#stock-git)
-   * [Working copy](Concepts.md#working-copy)
-   * [Main branch](Concepts.md#main-branch)
-   * [Commit graph](Concepts.md#commit-graph)
-   * [Commit stacks](Concepts.md#commit-stacks)
-   * [Bitemporality](Concepts.md#bitemporality)
+   * [Stock Git](#stock-git)
+   * [Working copy](#working-copy)
+   * [Main branch](#main-branch)
+   * [Commit graph](#commit-graph)
+   * [Commit stacks](#commit-stacks)
+   * [Bitemporality](#bitemporality)
 
-<!-- Added by: runner, at: Thu Oct 14 16:35:39 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 17:12:24 UTC 2021 -->
 
 <!--te-->
 

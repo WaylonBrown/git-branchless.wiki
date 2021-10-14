@@ -1,16 +1,16 @@
 <!--ts-->
-   * [How to configure](Configuration.md#how-to-configure)
-   * [Core](Configuration.md#core)
-      * [branchless.core.mainBranch](Configuration.md#branchlesscoremainbranch)
-   * [Smartlog](Configuration.md#smartlog)
-      * [branchless.commitMetadata.branches](Configuration.md#branchlesscommitmetadatabranches)
-      * [branchless.commitMetadata.differentialRevision](Configuration.md#branchlesscommitmetadatadifferentialrevision)
-      * [branchless.commitMetadata.relativeTime](Configuration.md#branchlesscommitmetadatarelativetime)
-   * [Restack](Configuration.md#restack)
-      * [branchless.restack.preserveTimestamps](Configuration.md#branchlessrestackpreservetimestamps)
-      * [branchless.restack.warnAbandoned](Configuration.md#branchlessrestackwarnabandoned)
+   * [How to configure](#how-to-configure)
+   * [Core](#core)
+      * [branchless.core.mainBranch](#branchlesscoremainbranch)
+   * [Smartlog](#smartlog)
+      * [branchless.commitMetadata.branches](#branchlesscommitmetadatabranches)
+      * [branchless.commitMetadata.differentialRevision](#branchlesscommitmetadatadifferentialrevision)
+      * [branchless.commitMetadata.relativeTime](#branchlesscommitmetadatarelativetime)
+   * [Restack](#restack)
+      * [branchless.restack.preserveTimestamps](#branchlessrestackpreservetimestamps)
+      * [branchless.restack.warnAbandoned](#branchlessrestackwarnabandoned)
 
-<!-- Added by: runner, at: Thu Oct 14 16:35:40 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 17:12:25 UTC 2021 -->
 
 <!--te-->
 

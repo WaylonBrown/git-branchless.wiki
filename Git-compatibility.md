@@ -1,13 +1,13 @@
 <!--ts-->
-   * [Compatible Git versions](Git-compatibility.md#compatible-git-versions)
-   * [Upgrading your version of Git](Git-compatibility.md#upgrading-your-version-of-git)
-      * [Windows (Git for Windows)](Git-compatibility.md#windows-git-for-windows)
-      * [Windows (Windows Subsystem for Linux)](Git-compatibility.md#windows-windows-subsystem-for-linux)
-      * [macOS (Built-in Git)](Git-compatibility.md#macos-built-in-git)
-      * [macOS (Homebrew)](Git-compatibility.md#macos-homebrew)
-      * [Linux (Debian derivatives, including Ubuntu)](Git-compatibility.md#linux-debian-derivatives-including-ubuntu)
+   * [Compatible Git versions](#compatible-git-versions)
+   * [Upgrading your version of Git](#upgrading-your-version-of-git)
+      * [Windows (Git for Windows)](#windows-git-for-windows)
+      * [Windows (Windows Subsystem for Linux)](#windows-windows-subsystem-for-linux)
+      * [macOS (Built-in Git)](#macos-built-in-git)
+      * [macOS (Homebrew)](#macos-homebrew)
+      * [Linux (Debian derivatives, including Ubuntu)](#linux-debian-derivatives-including-ubuntu)
 
-<!-- Added by: runner, at: Thu Oct 14 16:35:40 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 17:12:25 UTC 2021 -->
 
 <!--te-->
 

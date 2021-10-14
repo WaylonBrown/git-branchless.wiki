@@ -1,9 +1,9 @@
 <!--ts-->
-   * [Uninstall from repository](Uninstallation.md#uninstall-from-repository)
-   * [Uninstall manually from repository](Uninstallation.md#uninstall-manually-from-repository)
-   * [Uninstall from system](Uninstallation.md#uninstall-from-system)
+   * [Uninstall from repository](#uninstall-from-repository)
+   * [Uninstall manually from repository](#uninstall-manually-from-repository)
+   * [Uninstall from system](#uninstall-from-system)
 
-<!-- Added by: runner, at: Thu Oct 14 16:35:41 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 17:12:25 UTC 2021 -->
 
 <!--te-->
 

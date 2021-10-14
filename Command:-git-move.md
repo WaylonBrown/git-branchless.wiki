@@ -1,10 +1,11 @@
 <!--ts-->
-   * [Description](Command:-git-move.md#description)
-   * [Usage](Command:-git-move.md#usage)
-   * [Moving branches](Command:-git-move.md#moving-branches)
-   * [Default options](Command:-git-move.md#default-options)
-   * [Cycles](Command:-git-move.md#cycles)
-<!-- Added by: runner, at: Thu Oct 14 16:35:38 UTC 2021 -->
+   * [Description](#description)
+   * [Usage](#usage)
+   * [Moving branches](#moving-branches)
+   * [Default options](#default-options)
+   * [Cycles](#cycles)
+
+<!-- Added by: runner, at: Thu Oct 14 17:12:24 UTC 2021 -->
 
 <!--te-->
 

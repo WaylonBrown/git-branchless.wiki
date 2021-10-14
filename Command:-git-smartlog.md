@@ -1,10 +1,12 @@
 <!--ts-->
-   * [Description](Command:-git-smartlog.md#description)
-   * [Usage](Command:-git-smartlog.md#usage)
-   * [Public commits](Command:-git-smartlog.md#public-commits)
-   * [Branchless commits](Command:-git-smartlog.md#branchless-commits)
-   * [Which commits are visible?](Command:-git-smartlog.md#which-commits-are-visible)
-<!-- Added by: runner, at: Thu Oct 14 16:35:39 UTC 2021 -->
+   * [Description](#description)
+   * [Usage](#usage)
+   * [Public commits](#public-commits)
+   * [Branchless commits](#branchless-commits)
+   * [Which commits are visible?](#which-commits-are-visible)
+
+<!-- Added by: runner, at: Thu Oct 14 17:12:24 UTC 2021 -->
+
 <!--te-->
 
 ## Description
