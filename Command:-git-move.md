@@ -4,7 +4,6 @@
    * [Moving branches](Command:-git-move.md#moving-branches)
    * [Default options](Command:-git-move.md#default-options)
    * [Cycles](Command:-git-move.md#cycles)
-
 <!-- Added by: runner, at: Thu Oct 14 16:35:38 UTC 2021 -->
 
 <!--te-->
