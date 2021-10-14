@@ -9,7 +9,7 @@ Good documentation is a first-class goal for `git-branchless`! Be sure to adhere
    * [Hyperlinks](Wiki-style-guide.md#hyperlinks)
    * [Code formatting](Wiki-style-guide.md#code-formatting)
 
-<!-- Added by: runner, at: Thu Oct 14 16:35:25 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 14 16:35:41 UTC 2021 -->
 
 <!--te-->
 
