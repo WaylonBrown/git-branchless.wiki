@@ -1,8 +1,5 @@
-* [Description](#description)
-* [Usage](#usage)
-* [Moving branches](#moving-branches)
-* [Default options](#default-options)
-* [Cycles](#cycles)
+<!--ts-->
+<!--te-->
 
 ## Description
 

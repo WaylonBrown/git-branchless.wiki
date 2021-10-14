@@ -1,7 +1,5 @@
-* [Description](#description)
-* [Usage](#usage)
-* [Specifying the commit](#specifying-the-commit)
-* [Amending a commit](#amending-a-commit)
+<!--ts-->
+<!--te-->
 
 ## Description
 

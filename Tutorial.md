@@ -4,6 +4,9 @@ Watch the demo for a quick overview of some of the commands:
 <a href="https://asciinema.org/a/379281"><img src="https://asciinema.org/a/379281.svg" alt="Demo of git-branchless" /></a>
 </p>
 
+<!--ts-->
+<!--te-->
+
 ## Inspecting state
 
 The most common command you'll run is `git sl` (short for `git smartlog`). This renders a display of commits you're working on.

@@ -1,8 +1,5 @@
-* [Description](#description)
-* [Usage](#usage)
-  * [Hiding commits](#hiding-commits)
-  * [Unhiding commits](#unhiding-commits)
-* [Abandoned children](#abandoned-children)
+<!--ts-->
+<!--te-->
 
 ## Description
 

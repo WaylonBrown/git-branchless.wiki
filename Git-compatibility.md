@@ -1,3 +1,6 @@
+<!--ts-->
+<!--te-->
+
 ## Compatible Git versions
 
 You can check your installed version of Git by running `git version`.

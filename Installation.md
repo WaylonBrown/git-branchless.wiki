@@ -1,3 +1,6 @@
+<!--ts-->
+<!--te-->
+
 ## Prerequisites
 
 * **Git**: See [Git compatibility](https://github.com/arxanas/git-branchless/wiki/Git-compatibility).

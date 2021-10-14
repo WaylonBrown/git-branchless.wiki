@@ -1,3 +1,6 @@
+<!--ts-->
+<!--te-->
+
 ## Logging
 
 For logging, the project uses the [`tracing`](https://docs.rs/tracing/0.1.26/tracing/) library. You can generate logs using macros like `tracing::warn!`. These macros support structured logging, so you can directly include variables which you want to log, without having to convert them to strings first:
@@ -30,7 +33,7 @@ $ cargo run smartlog
    Compiling git-branchless v0.3.4 (/Users/wkhan/workspace/git-branchless)
     Finished dev [unoptimized + debuginfo] target(s) in 5.74s
      Running `target/debug/git-branchless smartlog`
-Error: 
+Error:
    0: Could not find repository main branch
 
 Location:

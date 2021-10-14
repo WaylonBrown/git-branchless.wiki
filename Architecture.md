@@ -6,6 +6,9 @@ Crate documentation: [![docs.rs badge](https://docs.rs/git-branchless/badge.svg)
 
 This page is intended for `git-branchless` developers or curious users. The main concepts are implemented in [`branchless::core`](https://github.com/arxanas/git-branchless/tree/master/src/core).
 
+<!--ts-->
+<!--te-->
+
 ## Event log
 
 `git-branchless` watches for events in the Git repo by installing various hooks (see [`branchless::hooks`](https://docs.rs/git-branchless/latest/branchless/hooks/index.html)). These hooks add events to the [event log](https://github.com/arxanas/git-branchless/blob/master/src/core/eventlog.rs), which is an ordered sequence of events stored on disk in a SQLite database. See the [`Event`](https://docs.rs/git-branchless/latest/branchless/eventlog/enum.Event.html) documentation for details about the types of events which can be recorded.

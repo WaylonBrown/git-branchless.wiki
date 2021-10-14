@@ -1,8 +1,5 @@
-* [Description](#description)
-* [Usage](#usage)
-* [Public commits](#public-commits)
-* [Branchless commits](#branchless-commits)
-* [Which commits are visible?](#which-commits-are-visible)
+<!--ts-->
+<!--te-->
 
 ## Description
 

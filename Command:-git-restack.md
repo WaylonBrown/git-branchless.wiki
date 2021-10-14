@@ -1,7 +1,5 @@
-* [Description](#description)
-* [Usage](#usage)
-* [Restack warnings](#restack-warnings)
-* [Restacking only some commits](#restacking-only-some-commits)
+<!--ts-->
+<!--te-->
 
 ## Description
 

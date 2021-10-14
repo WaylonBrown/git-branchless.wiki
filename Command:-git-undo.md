@@ -1,8 +1,5 @@
-* [Description](#description)
-* [Usage](#usage)
-* [Demo](#demo)
-* [What can't `git undo` do?](#what-cant-git-undo-do)
-* [Undo reference table](#undo-reference-table)
+<!--ts-->
+<!--te-->
 
 ## Description
 
@@ -14,7 +11,7 @@
 /></a>
 </p>
 
-Operations other than those to the commit graph, such as operations which affect the [working copy](https://github.com/arxanas/git-branchless/wiki/Concepts#working-copy), can't be undone with `git undo`. 
+Operations other than those to the commit graph, such as operations which affect the [working copy](https://github.com/arxanas/git-branchless/wiki/Concepts#working-copy), can't be undone with `git undo`.
 See [What can't `git undo` do?](#what-cant-git-undo-do).
 
 ## Usage
@@ -28,7 +25,7 @@ $ git undo
 ...select previous state interactively...
 Will apply these actions:
 1. Hide commit 8d4738cd new message
-   
+
 Confirm? [yN] y
 Applied 1 inverse event.
 ```

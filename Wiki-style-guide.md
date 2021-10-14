@@ -1,5 +1,8 @@
 Good documentation is a first-class goal for `git-branchless`! Be sure to adhere to the style guide when making changes to Wiki content.
 
+<!--ts-->
+<!--te-->
+
 ## Grammatical person
 
 Prefer the second-person singular to address the reader. The objective of the Wiki is to work with the reader and guide them into a useful workflow. It's not a technical reference.

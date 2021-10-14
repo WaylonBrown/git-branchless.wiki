@@ -1,9 +1,5 @@
-* [Stock Git](#stock-git)
-* [Working copy](#working-copy)
-* [Main branch](#main-branch)
-* [Commit graph](#commit-graph)
-* [Commit stacks](#commit-stacks)
-* [Bitemporality](#bitemporality)
+<!--ts-->
+<!--te-->
 
 ## Stock Git
 

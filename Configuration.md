@@ -1,3 +1,6 @@
+<!--ts-->
+<!--te-->
+
 ## How to configure
 
 `git-branchless` is configured using `git config`.

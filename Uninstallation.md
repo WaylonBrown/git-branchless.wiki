@@ -1,3 +1,6 @@
+<!--ts-->
+<!--te-->
+
 ## Uninstall from repository
 
 `git-branchless` needs to be uninstalled on a per-repository basis. To uninstall, run the following:
