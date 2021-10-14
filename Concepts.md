@@ -1,4 +1,13 @@
 <!--ts-->
+   * [Stock Git](Concepts.md#stock-git)
+   * [Working copy](Concepts.md#working-copy)
+   * [Main branch](Concepts.md#main-branch)
+   * [Commit graph](Concepts.md#commit-graph)
+   * [Commit stacks](Concepts.md#commit-stacks)
+   * [Bitemporality](Concepts.md#bitemporality)
+
+<!-- Added by: runner, at: Thu Oct 14 16:34:44 UTC 2021 -->
+
 <!--te-->
 
 ## Stock Git

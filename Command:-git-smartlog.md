@@ -1,4 +1,12 @@
 <!--ts-->
+   * [Description](Command:-git-smartlog.md#description)
+   * [Usage](Command:-git-smartlog.md#usage)
+   * [Public commits](Command:-git-smartlog.md#public-commits)
+   * [Branchless commits](Command:-git-smartlog.md#branchless-commits)
+   * [Which commits are visible?](Command:-git-smartlog.md#which-commits-are-visible)
+
+<!-- Added by: runner, at: Thu Oct 14 16:34:44 UTC 2021 -->
+
 <!--te-->
 
 ## Description

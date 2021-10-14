@@ -1,6 +1,16 @@
 Good documentation is a first-class goal for `git-branchless`! Be sure to adhere to the style guide when making changes to Wiki content.
 
 <!--ts-->
+   * [Grammatical person](Wiki-style-guide.md#grammatical-person)
+   * [Grammatical voice](Wiki-style-guide.md#grammatical-voice)
+   * [Foreign language friendliness](Wiki-style-guide.md#foreign-language-friendliness)
+   * [Tables of contents](Wiki-style-guide.md#tables-of-contents)
+   * [Headings](Wiki-style-guide.md#headings)
+   * [Hyperlinks](Wiki-style-guide.md#hyperlinks)
+   * [Code formatting](Wiki-style-guide.md#code-formatting)
+
+<!-- Added by: runner, at: Thu Oct 14 16:34:46 UTC 2021 -->
+
 <!--te-->
 
 ## Grammatical person

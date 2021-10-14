@@ -1,4 +1,17 @@
 <!--ts-->
+   * [Logging](Coding.md#logging)
+   * [Error-handling](Coding.md#error-handling)
+      * [Span traces](Coding.md#span-traces)
+         * [Example span trace](Coding.md#example-span-trace)
+         * [Adding functions to the span trace](Coding.md#adding-functions-to-the-span-trace)
+         * [Including parameter values in the span trace](Coding.md#including-parameter-values-in-the-span-trace)
+      * [vs. anyhow](Coding.md#vs-anyhow)
+      * [vs. Result](Coding.md#vs-result)
+   * [Compile times](Coding.md#compile-times)
+   * [The git module](Coding.md#the-git-module)
+
+<!-- Added by: runner, at: Thu Oct 14 16:34:42 UTC 2021 -->
+
 <!--te-->
 
 ## Logging

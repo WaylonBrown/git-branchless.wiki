@@ -1,4 +1,12 @@
 <!--ts-->
+   * [Description](Command:-git-hide,-git-unhide.md#description)
+   * [Usage](Command:-git-hide,-git-unhide.md#usage)
+      * [Hiding commits](Command:-git-hide,-git-unhide.md#hiding-commits)
+      * [Unhiding commits](Command:-git-hide,-git-unhide.md#unhiding-commits)
+   * [Abandoned children](Command:-git-hide,-git-unhide.md#abandoned-children)
+
+<!-- Added by: runner, at: Thu Oct 14 16:34:43 UTC 2021 -->
+
 <!--te-->
 
 ## Description

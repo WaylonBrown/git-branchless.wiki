@@ -1,4 +1,11 @@
 <!--ts-->
+   * [Description](Command:-git-restack.md#description)
+   * [Usage](Command:-git-restack.md#usage)
+   * [Restack warnings](Command:-git-restack.md#restack-warnings)
+   * [Restacking only some commits](Command:-git-restack.md#restacking-only-some-commits)
+
+<!-- Added by: runner, at: Thu Oct 14 16:34:43 UTC 2021 -->
+
 <!--te-->
 
 ## Description

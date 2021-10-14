@@ -1,4 +1,14 @@
 <!--ts-->
+   * [Compatible Git versions](Git-compatibility.md#compatible-git-versions)
+   * [Upgrading your version of Git](Git-compatibility.md#upgrading-your-version-of-git)
+      * [Windows (Git for Windows)](Git-compatibility.md#windows-git-for-windows)
+      * [Windows (Windows Subsystem for Linux)](Git-compatibility.md#windows-windows-subsystem-for-linux)
+      * [macOS (Built-in Git)](Git-compatibility.md#macos-built-in-git)
+      * [macOS (Homebrew)](Git-compatibility.md#macos-homebrew)
+      * [Linux (Debian derivatives, including Ubuntu)](Git-compatibility.md#linux-debian-derivatives-including-ubuntu)
+
+<!-- Added by: runner, at: Thu Oct 14 16:34:44 UTC 2021 -->
+
 <!--te-->
 
 ## Compatible Git versions

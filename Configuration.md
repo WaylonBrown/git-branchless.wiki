@@ -1,4 +1,17 @@
 <!--ts-->
+   * [How to configure](Configuration.md#how-to-configure)
+   * [Core](Configuration.md#core)
+      * [branchless.core.mainBranch](Configuration.md#branchlesscoremainbranch)
+   * [Smartlog](Configuration.md#smartlog)
+      * [branchless.commitMetadata.branches](Configuration.md#branchlesscommitmetadatabranches)
+      * [branchless.commitMetadata.differentialRevision](Configuration.md#branchlesscommitmetadatadifferentialrevision)
+      * [branchless.commitMetadata.relativeTime](Configuration.md#branchlesscommitmetadatarelativetime)
+   * [Restack](Configuration.md#restack)
+      * [branchless.restack.preserveTimestamps](Configuration.md#branchlessrestackpreservetimestamps)
+      * [branchless.restack.warnAbandoned](Configuration.md#branchlessrestackwarnabandoned)
+
+<!-- Added by: runner, at: Thu Oct 14 16:34:44 UTC 2021 -->
+
 <!--te-->
 
 ## How to configure

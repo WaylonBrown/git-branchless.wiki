@@ -1,4 +1,11 @@
 <!--ts-->
+   * [Description](Command:-git-undo.md#description)
+   * [Usage](Command:-git-undo.md#usage)
+   * [What can't git undo do?](Command:-git-undo.md#what-cant-git-undo-do)
+   * [Undo reference table](Command:-git-undo.md#undo-reference-table)
+
+<!-- Added by: runner, at: Thu Oct 14 16:34:44 UTC 2021 -->
+
 <!--te-->
 
 ## Description
