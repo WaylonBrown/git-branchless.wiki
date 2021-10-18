@@ -3,7 +3,7 @@
    * [Uninstall manually from repository](#uninstall-manually-from-repository)
    * [Uninstall from system](#uninstall-from-system)
 
-<!-- Added by: runner, at: Thu Oct 14 17:13:34 UTC 2021 -->
+<!-- Added by: runner, at: Mon Oct 18 00:19:19 UTC 2021 -->
 
 <!--te-->
 
