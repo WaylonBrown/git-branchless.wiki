@@ -15,13 +15,15 @@
 
 ## Installation
 
+**NOTE**: due to https://github.com/arxanas/git-branchless/issues/127, you must install with the `--locked` flag for `cargo`.
+
 **Step 1 of 3**. Install `git-branchless` with Cargo:
 
 ```
-$ cargo install git-branchless
+$ cargo install --locked git-branchless
 ```
 
-If you would prefer to install the latest development version, you can instead run `cargo install --git https://github.com/arxanas/git-branchless`.
+If you would prefer to install the latest development version, you can instead run `cargo install --locked --git https://github.com/arxanas/git-branchless`.
 
 **Step 2 of 3**. Each Git repository needs to be opted into `git-branchless`. To do so, go to the repository and then run `git branchless init`. The output should look similar to this:
 
