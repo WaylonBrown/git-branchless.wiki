@@ -39,6 +39,14 @@ Run the linter with `cargo clippy -- -D warnings` (see https://github.com/rust-l
 
 Run the formatter with `rustfmt`, or through your editor.
 
+### Updating tests
+
+The project uses [`cargo-insta`](https://crates.io/crates/cargo-insta) for snapshot testing. You can download the command-line utility with `cargo install cargo-insta` to make it easier to update test cases when the output changes:
+
+- Use `cargo insta accept` to accept all differences in snapshots.
+- Use `cargo insta review` to review differences interactively.
+- Use `cargo insta reject` to reject all differences in snapshots.
+
 ### Running tests in CI
 
 Tests will automatically run in Github Actions when you open a pull request against the repository. These include various versions of Git on Linux, as well as on Windows.
