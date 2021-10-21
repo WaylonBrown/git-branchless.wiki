@@ -2,13 +2,14 @@
    * [Releasing](#releasing)
    * [Testing](#testing)
       * [Running tests locally](#running-tests-locally)
+      * [Updating tests](#updating-tests)
       * [Running tests in CI](#running-tests-in-ci)
    * [Profiling](#profiling)
       * [With tracing](#with-tracing)
       * [With cargo-flamegraph](#with-cargo-flamegraph)
    * [Supported Git versions](#supported-git-versions)
 
-<!-- Added by: runner, at: Mon Oct 18 00:22:59 UTC 2021 -->
+<!-- Added by: runner, at: Thu Oct 21 17:12:58 UTC 2021 -->
 
 <!--te-->
 
