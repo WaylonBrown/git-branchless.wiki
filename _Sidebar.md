@@ -20,6 +20,7 @@
     * [Concepts](https://github.com/arxanas/git-branchless/wiki/Concepts)
     * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
     * [Commit visibility](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#which-commits-are-visible)
+    * [Related tools](https://github.com/arxanas/git-branchless/wiki/Related-tools)
 * Developer guide
   * [Wiki style guide](https://github.com/arxanas/git-branchless/wiki/Wiki-style-guide)
   * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
