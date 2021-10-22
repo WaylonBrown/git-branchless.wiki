@@ -10,7 +10,15 @@
 
 ## Description
 
-`git undo` is an undo command which can undo any operation to the [commit graph](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-graph). See the demo below:
+`git undo` is an undo command which can undo any operation to the [commit graph](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-graph), such as the following:
+
+- Commits.
+- Amended commits.
+- Merges and rebases (such as if you merged something wrongly and want to try again).
+- Checkouts.
+- Branch renames, moves, and deletions.
+
+`git undo` offers a convenient visual interface to browse previous states of the repository and go back in time. See the demo below:
 
 <p align="center">
 <a id="demo" href="https://asciinema.org/a/411389"
@@ -19,7 +27,7 @@
 </p>
 
 Operations other than those to the commit graph, such as operations which affect the [working copy](https://github.com/arxanas/git-branchless/wiki/Concepts#working-copy), can't be undone with `git undo`.
-See [What can't `git undo` do?](#what-cant-git-undo-do).
+See [What can't `git undo` do?](#what-cant-git-undo-do), and check the [Undo reference table](#undo-reference-table) for another solution to your problem. You can also start a new [discussion](https://github.com/arxanas/git-branchless/discussions) to ask questions.
 
 ## Usage
 
