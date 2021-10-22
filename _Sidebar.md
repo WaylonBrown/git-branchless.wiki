@@ -23,6 +23,7 @@
     * [Related tools](https://github.com/arxanas/git-branchless/wiki/Related-tools)
 * Developer guide
   * [Wiki style guide](https://github.com/arxanas/git-branchless/wiki/Wiki-style-guide)
+  * [Design goals](https://github.com/arxanas/git-branchless/wiki/Design-goals)
   * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
   * [Architecture](https://github.com/arxanas/git-branchless/wiki/Architecture)
   * [Runbook](https://github.com/arxanas/git-branchless/wiki/Runbook)
