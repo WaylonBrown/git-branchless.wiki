@@ -22,7 +22,7 @@
     * [Commit visibility](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#which-commits-are-visible)
     * [Related tools](https://github.com/arxanas/git-branchless/wiki/Related-tools)
 * Developer guide
-  * [Onboarding](https://github.com/arxanas/git-branchless/wiki/Onboarding)
+  * [Onboarding offer](https://github.com/arxanas/git-branchless/wiki/Onboarding)
   * Development
     * [Architecture](https://github.com/arxanas/git-branchless/wiki/Architecture)
     * [Runbook](https://github.com/arxanas/git-branchless/wiki/Runbook)
