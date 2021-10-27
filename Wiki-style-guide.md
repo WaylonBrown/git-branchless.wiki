@@ -44,7 +44,14 @@ Some readers are not expert English speakers. Avoid using [phrasal verbs](https:
 
 ## Tables of contents
 
-For articles with more than one or two headings, insert a table of contents at the beginning, before any of the headings. For now, this has to be done manually; it would be worth adding an integration with Github Actions to automatically generate/regenerate the tables.
+For articles with headings, insert this block to generate a table of contents:
+
+```
+<!--ts-->
+<!--te-->
+```
+
+It will be automatically rendered and kept in sync by Github Actions.
 
 ## Headings
 
