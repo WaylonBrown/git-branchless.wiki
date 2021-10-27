@@ -44,7 +44,12 @@ Some readers are not expert English speakers. Avoid using [phrasal verbs](https:
 
 ## Tables of contents
 
-For articles with headings, insert the HTML comment `<!--ts-->` followed by `<!--te-->` to insert a table of contents. It will be automatically rendered and kept in sync by Github Actions.
+For articles with headings, insert the HTML comment `ts` followed by `te` to insert a table of contents. It will be automatically rendered and kept in sync by Github Actions, and look like this:
+
+```
+<!--ts-->
+<!--te-->
+```
 
 ## Headings
 
