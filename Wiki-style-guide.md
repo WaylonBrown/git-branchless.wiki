@@ -44,22 +44,7 @@ Some readers are not expert English speakers. Avoid using [phrasal verbs](https:
 
 ## Tables of contents
 
-For articles with headings, insert this block to generate a table of contents:
-
-    <!--ts-->
-   * [Grammatical person](#grammatical-person)
-   * [Grammatical voice](#grammatical-voice)
-   * [Foreign language friendliness](#foreign-language-friendliness)
-   * [Tables of contents](#tables-of-contents)
-   * [Headings](#headings)
-   * [Hyperlinks](#hyperlinks)
-   * [Code formatting](#code-formatting)
-
-<!-- Added by: runner, at: Wed Oct 27 16:59:32 UTC 2021 -->
-
-    <!--te-->
-
-It will be automatically rendered and kept in sync by Github Actions.
+For articles with headings, insert the HTML comment `<!--ts-->` followed by `<!--te-->` to insert a table of contents. It will be automatically rendered and kept in sync by Github Actions.
 
 ## Headings
 
