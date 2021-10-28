@@ -78,3 +78,11 @@ Running `git restack` normally sets the "committed" timestamp for any restacked 
 Type: bool. Default: `true`.
 
 After rewrite operations (rebases, amends, cherry-picks, etc.), warn if a child commit was abandoned. A commit is considered abandoned if it is visible but its parent commit has been rewritten. It can then be fixed up with `git restack`.
+
+## Next
+
+### `branchless.next.interactive`
+
+Type: bool. Default: `false`.
+
+If true, then running `git next` will default to using interactive ambiguity resolution (`--interactive`) when there are multiple next commits to choose between.
