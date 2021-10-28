@@ -70,14 +70,14 @@ branchless: processing checkout
 ◯ 869c6d37 20d temp: update foo
 ```
 
-If the target commit is ambiguous (because there are multiple children or parents), then it will ask you to specify `--oldest` or `--newest`:
+If the target commit is ambiguous (because there are multiple children or parents), then it will ask you to specify `--oldest`, `--newest`, or `--interactive`:
 
 ```
 $ git next 2
 Found multiple possible next commits to go to after traversing 1 children:
   • 869c6d37 temp: update foo (oldest)
   • 849bf336 temp: another commit (newest)
-(Pass --oldest (-o) or --newest (-n) to select between ambiguous next commits)
+(Pass --oldest (-o), --newest (-n), or --interactive (-i) to select between ambiguous next commits)
 
 $ git next 2 -n
 branchless: running command: git checkout 849bf3368a5c9c53ff0f1235cc71d8b42b0700a9
