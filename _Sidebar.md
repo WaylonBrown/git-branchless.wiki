@@ -1,4 +1,4 @@
-* [🔎 Search the Wiki](https://github.com/arxanas/git-branchless/search?type=wikis)
+* [Search the Wiki 🔎](https://github.com/arxanas/git-branchless/search?type=wikis)
 * User guide
   * [Welcome](https://github.com/arxanas/git-branchless/wiki)
   * [Installation](https://github.com/arxanas/git-branchless/wiki/Installation)
