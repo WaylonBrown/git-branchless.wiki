@@ -11,7 +11,7 @@ Watch the demo for a quick overview of some of the commands:
    * [Changing commits](#changing-commits)
    * [Undoing](#undoing)
 
-<!-- Added by: runner, at: Fri Oct 29 08:01:34 UTC 2021 -->
+<!-- Added by: runner, at: Fri Oct 29 08:01:51 UTC 2021 -->
 
 <!--te-->
 
