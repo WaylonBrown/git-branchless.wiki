@@ -1,8 +1,13 @@
+<!--ts-->
+<!--te-->
+
 ## Description
 
 `git branchless checkout` (aliased to `git co` by default) is a command to interactively search for and check out a commit.
 
 It only works for commits which are visible in your smartlog (see [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog)).
+
+To quickly move between commits in the same stack, see [`git next` and `git prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev).
 
 The interactive selector is powered by [Skim](https://github.com/lotabout/skim), so see there for more details on keyboard shortcuts and so forth.
 
