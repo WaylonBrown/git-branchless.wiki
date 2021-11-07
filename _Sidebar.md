@@ -13,6 +13,7 @@
     * [`git next`, `git prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
     * [`git hide`, `git unhide`](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide)
     * [`git restack`](https://github.com/arxanas/git-branchless/wiki/Command:-git-restack)
+    * [`git amend`](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend)
   * Workflows
     * [Stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing)
     * [Divergent development](https://github.com/arxanas/git-branchless/wiki/Workflow:-divergent-development)
