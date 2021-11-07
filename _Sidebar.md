@@ -10,6 +10,7 @@
     * [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo)
     * [`git move`](https://github.com/arxanas/git-branchless/wiki/Command:-git-move)
     * [`git next`, `git prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
+    * [`git co`](https://github.com/arxanas/git-branchless/wiki/Command:-git-co)
     * [`git hide`, `git unhide`](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide)
     * [`git restack`](https://github.com/arxanas/git-branchless/wiki/Command:-git-restack)
   * Workflows
