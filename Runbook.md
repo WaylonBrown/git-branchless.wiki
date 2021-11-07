@@ -9,7 +9,7 @@
       * [With cargo-flamegraph](#with-cargo-flamegraph)
    * [Supported Git versions](#supported-git-versions)
 
-<!-- Added by: runner, at: Sun Nov  7 19:54:49 UTC 2021 -->
+<!-- Added by: runner, at: Sun Nov  7 20:04:55 UTC 2021 -->
 
 <!--te-->
 
