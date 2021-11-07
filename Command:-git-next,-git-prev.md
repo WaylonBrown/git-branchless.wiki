@@ -2,9 +2,12 @@
    * [Description](#description)
    * [Usage](#usage)
    * [Specifying the commit](#specifying-the-commit)
+      * [Moving by a number of commits](#moving-by-a-number-of-commits)
+      * [Moving to the top or bottom of the stack](#moving-to-the-top-or-bottom-of-the-stack)
+      * [Moving by branches](#moving-by-branches)
    * [Amending a commit](#amending-a-commit)
 
-<!-- Added by: runner, at: Wed Nov  3 02:53:33 UTC 2021 -->
+<!-- Added by: runner, at: Sun Nov  7 19:54:48 UTC 2021 -->
 
 <!--te-->
 
