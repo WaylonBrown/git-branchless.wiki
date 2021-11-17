@@ -178,7 +178,7 @@ $ git sl
 
 If you don't want to check out commit `A`, and you know that you can make a patch on top of your current commit `C` without it conflicting with either of `B` or `C`, then you can make the patch and *commute* (change the order of) the patch upwards in the stack. You might want to do this e.g. if you have build artifacts which you don't want to invalidate.
 
-Detach any branches if necessary and then make your commit:
+Detach from the branch you have checked out (if any) and then make your commit:
 
 ```
 $ git checkout --detach
