@@ -1,4 +1,12 @@
 <!--ts-->
+   * [Description](#description)
+   * [Approaches](#approaches)
+      * [Amend the commit directly](#amend-the-commit-directly)
+      * [Make additional child commits](#make-additional-child-commits)
+      * [Commute a patch upward](#commute-a-patch-upward)
+
+<!-- Added by: runner, at: Wed Nov 17 17:59:00 UTC 2021 -->
+
 <!--te-->
 
 ## Description
