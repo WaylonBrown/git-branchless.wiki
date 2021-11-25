@@ -20,9 +20,9 @@
 
 `git-branchless` is configured using `git config`.
 
-_Example_: run `git config branchless.mainBranch foo` to set the main branch to `foo` for the current repository.
+_Example_: run `git config branchless.core.mainBranch foo` to set the main branch to `foo` for the current repository.
 
-_Example_: run `git config --global branchless.mainBranch bar` to set the main branch to `bar` for all repositories on your machine. (You must still run `git branchless init` in each repository individually.)
+_Example_: run `git config --global branchless.core.mainBranch bar` to set the main branch to `bar` for all repositories on your machine. (You must still run `git branchless init` in each repository individually.)
 
 ## Core
 
@@ -37,13 +37,13 @@ _Note_: prior to `git-branchless` v0.3.2, this configuration option was called `
 _Example_: Github uses `main` as the main branch name for new repositories. To configure `git-branchless` to handle this, you can run
 
 ```
-git config branchless.mainBranch main
+git config branchless.core.mainBranch main
 ```
 
 _Example_: if you don't want to have a remote-tracking `master` branch in your repository at all, and base your work directly off of the remote repository's `master` branch, you can run
 
 ```
-git config branchless.mainBranch origin/master
+git config branchless.core.mainBranch origin/master
 git branch -d master
 ```
 
