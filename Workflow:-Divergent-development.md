@@ -1,6 +1,19 @@
 This article is a rough draft. Feel free to open a [Discussion](https://github.com/arxanas/git-branchless/discussions) regarding the material.
 
 <!--ts-->
+   * [Description](#description)
+   * [Stock Git alternatives](#stock-git-alternatives)
+      * [Compared to branching approaches](#compared-to-branching-approaches)
+      * [Compared to stashing approaches](#compared-to-stashing-approaches)
+      * [Compared to staging approaches](#compared-to-staging-approaches)
+   * [Approach](#approach)
+      * [Make changes](#make-changes)
+      * [Backtrack as necessary](#backtrack-as-necessary)
+      * [Clean up old commits](#clean-up-old-commits)
+      * [Confirm the new work](#confirm-the-new-work)
+
+<!-- Added by: runner, at: Sat Nov 27 01:54:45 UTC 2021 -->
+
 <!--te-->
 
 ## Description
