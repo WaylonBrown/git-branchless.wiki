@@ -3,6 +3,7 @@
   * [Welcome](https://github.com/arxanas/git-branchless/wiki)
   * [Installation](https://github.com/arxanas/git-branchless/wiki/Installation)
     * [Git compatibility](https://github.com/arxanas/git-branchless/wiki/Git-compatibility)
+    * [Nix flake](https://github.com/arxanas/git-branchless/wiki/Nix-flake)
     * [Uninstallation](https://github.com/arxanas/git-branchless/wiki/Uninstallation)
   * [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial)
   * Command overview
