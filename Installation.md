@@ -64,7 +64,7 @@ To learn more about using `git-branchless`, visit the [Tutorial](https://github.
 
 ## Troubleshooting
 
-Q: Running `git branchless init` produces an error message:
+Q: Running `git branchless init` produces this error message:
 
 ```
 $ git branchless init
@@ -79,3 +79,13 @@ $ echo "$PATH"
 ```
 
 If it's not present, try re-installing Rust from https://rustup.rs.
+
+Q: Running `git branchless init` produces this error message:
+
+```
+$ git branchless init                                                                                                                                                                                                                                    
+dyld[63457]: missing symbol called
+error: git-branchless died of signal 6
+```
+
+A: You may be using an old version of `rustc` on an M1 Mac. If so, try upgrading your `rustc` version to at least 1.57. See [#254](https://github.com/arxanas/git-branchless/issues/254) for more details.
