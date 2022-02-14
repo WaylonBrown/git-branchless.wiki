@@ -4,12 +4,13 @@
       * [Running tests locally](#running-tests-locally)
       * [Updating tests](#updating-tests)
       * [Running tests in CI](#running-tests-in-ci)
+      * [Debugging tests in CI](#debugging-tests-in-ci)
    * [Profiling](#profiling)
       * [With tracing](#with-tracing)
       * [With cargo-flamegraph](#with-cargo-flamegraph)
    * [Supported Git versions](#supported-git-versions)
 
-<!-- Added by: runner, at: Fri Jan 14 18:48:03 UTC 2022 -->
+<!-- Added by: runner, at: Mon Feb 14 20:54:41 UTC 2022 -->
 
 <!--te-->
 
