@@ -57,6 +57,15 @@ Some builds only run later, for performance reasons:
 * The macOS build does not run on pull requests since it takes a while to provision a machine (see https://github.com/arxanas/git-branchless/pull/24#discussion_r657571213).
 * The latest Git master build does not run on pull requests since the executable may not be cached.
 
+### Debugging tests in CI
+
+If you're encountering strange test failures that only appear in CI, try adding a [Debugging with tmate](https://github.com/marketplace/actions/debugging-with-tmate) step to a failing Github Actions `.yml` workflow file:
+
+```
+- name: Setup tmate session
+  uses: mxschmitt/action-tmate@v3
+```
+
 ## Profiling
 
 ### With `tracing`
