@@ -30,16 +30,24 @@ To release a new version:
 
 ### Running tests locally
 
-Run tests with `cargo test`. The tests depend on the version of Git you're using, so you need to provide a Git executable as an environment variable with the `PATH_TO_GIT` variable. For example:
+Run tests with `cargo test`. The tests depend on the version of Git you're using, so you need to provide a Git environment via the `TEST_GIT` and `TEST_GIT_EXEC_PATH` environment variables. For example:
 
+```sh
+$ TEST_GIT=$(which git) TEST_GIT_EXEC_PATH=$(git --exec-path) cargo test  # use globally-installed version
+$ TEST_GIT=/path/to/build/dir/git TEST_GIT_EXEC_PATH=/path/to/build/dir cargo test  # use the `git` executable inside /path/to/build/dir
 ```
-$ PATH_TO_GIT=$(which git) cargo test  # use globally-installed version
-$ PATH_TO_GIT=/path/to/dir/git cargo test  # use the `git` executable inside /path/to/dir
+
+To set default values for these environment variables so that you don't have to specify them each time, you can create a `config.toml` file like this (see [the Cargo documentation](https://doc.rust-lang.org/cargo/reference/config.html#hierarchical-structure)):
+
+```toml
+[env]
+TEST_GIT = "/usr/local/bin/git"
+TEST_GIT_EXEC_PATH = "/usr/local/Cellar/git/2.32.0_1/libexec/git-core"
 ```
 
 Run the linter with `cargo clippy -- -D warnings` (see https://github.com/rust-lang/rust-clippy for installation instructions).
 
-Run the formatter with `rustfmt`, or through your editor.
+Run the formatter with `cargo fmt`, or through your editor.
 
 ### Updating tests
 
