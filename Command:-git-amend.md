@@ -1,8 +1,9 @@
 <!--ts-->
    * [Description](#description)
    * [Usage](#usage)
+   * [Amending only some changes](#amending-only-some-changes)
 
-<!-- Added by: runner, at: Sat Mar  5 03:19:01 UTC 2022 -->
+<!-- Added by: runner, at: Mon Mar 14 23:52:48 UTC 2022 -->
 
 <!--te-->
 
