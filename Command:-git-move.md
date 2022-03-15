@@ -4,8 +4,9 @@
    * [Moving branches](#moving-branches)
    * [Default options](#default-options)
    * [Cycles](#cycles)
+   * [Resolving merge conflicts](#resolving-merge-conflicts)
 
-<!-- Added by: runner, at: Mon Mar 14 23:52:48 UTC 2022 -->
+<!-- Added by: runner, at: Tue Mar 15 00:17:34 UTC 2022 -->
 
 <!--te-->
 
