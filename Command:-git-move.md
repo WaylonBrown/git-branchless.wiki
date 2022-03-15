@@ -18,6 +18,7 @@ It's intended to be a complete and improved replacement for `git rebase` (but no
 - It performs rebases in-memory by default, which significantly speeds up rebase operations. `git rebase` can only rebase commits on-disk.
 - It can move commits other than the one that's currently checked out. `git rebase` requires you to check out to the commit to move first.
 - It can rebase entire subtrees. `git rebase` only moves one linear sequence of commits at a time.
+- It warns you if your move would cause a merge conflict, but never starts merge conflict resolution unless you explicitly ask. (See [Resolving merge conflicts](#resolving-merge-conflicts)).
 - It moves branches on any intermediate commits. `git rebase` only moves the branch pointing to the commit which was checked out at the time of the rebase.
 - Upstream duplicate commit detection is parallelized and thus faster. `git rebase` detects duplicate commits serially.
 - When you move the current commit and it exists upstream, and there is a branch pointing to that commit, the commit and branch are deleted. `git rebase` deletes the commit, but preserves the branch (which now points to the wrong commit).
@@ -176,3 +177,20 @@ This operation failed because it would introduce a cycle:
 ```
 
 This behavior may change in the future. (Another sensible option in this case would be to reorder the commits, rather than try to apply a commit on top of itself.)
+
+## Resolving merge conflicts
+
+Just like `git rebase`, `git move` may cause merge conflicts. However, `git move` will not start merge conflict resolution by default, and instead fail with a message like this:
+
+```
+$ git move -b bug-report -d origin/master
+Attempting rebase in-memory...
+[1/4] Committed as: 6656706c feat(bug_report): create `bug-report` command
+[2/4] Committed as: 1eed238f feat(bug_report): use `bugreport` library to collect extra information
+[3/4] Committed as: eddd5c56 temp: work on moving individual commits
+This operation would cause a merge conflict:
+• (1 conflicting file) 647a3971 temp: some conflicting commit
+To resolve merge conflicts, retry this operation with the --merge option.
+```
+
+To resolve merge conflicts, try the operation again with the `merge` flag. You can then use `git add` and `git rebase --continue`/`git rebase --abort` as if you were resolving merge conflicts during a normal rebase.
