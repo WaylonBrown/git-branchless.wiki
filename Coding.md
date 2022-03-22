@@ -1,4 +1,5 @@
 <!--ts-->
+   * [Printing messages and progress reporting](#printing-messages-and-progress-reporting)
    * [Logging](#logging)
    * [Error-handling](#error-handling)
       * [Span traces](#span-traces)
@@ -10,7 +11,7 @@
    * [Compile times](#compile-times)
    * [The git module](#the-git-module)
 
-<!-- Added by: runner, at: Tue Mar 15 00:18:52 UTC 2022 -->
+<!-- Added by: runner, at: Tue Mar 22 02:16:05 UTC 2022 -->
 
 <!--te-->
 
