@@ -14,6 +14,19 @@
 
 <!--te-->
 
+## Printing messages and progress reporting
+
+The `Effects` type is used to manage printing output and displaying progress to the user. It can be used to show the progress of nested tasks, including with spinners or progress meters.
+
+It's not safe to call `println!` or `eprintln!` directly, because the output may clobber or be clobbered by progress reporting mechanisms. Instead, call one of the following, as appropriate:
+
+```rust
+writeln!(effects.get_output_stream(), "message {}", param1, ...);
+writeln!(effects.get_error_stream(), "message {}", param1, ...);
+```
+
+as appropriate.
+
 ## Logging
 
 For logging, the project uses the [`tracing`](https://docs.rs/tracing/0.1.26/tracing/) library. You can generate logs using macros like `tracing::warn!`. These macros support structured logging, so you can directly include variables which you want to log, without having to convert them to strings first:
