@@ -53,7 +53,7 @@ Installing alias (non-global): git undo
 **Step 3 of 3** (recommended, but not required): Add an alias from `git` to `git-branchless wrap` to your shell resource file. For example:
 
 ```
-$ echo >> ~/.bashrc "alias git='git-branchless wrap'"
+$ echo >> ~/.bashrc "alias git='git-branchless wrap --'"
 ```
 
 This will improve the `git undo` experience considerably, as it will be able to group more logically-related events.
