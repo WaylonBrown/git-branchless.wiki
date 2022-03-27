@@ -10,24 +10,24 @@
 
 ## Description
 
-`git reword` is used to edit commit messages of commits anywhere in the commit tree. You can specify replacement messages directly on the command line, or you can update or replace messages with the editor of your choice. Think of it as a faster, more focused replacement for the `reword` command available during interactive rebasing (i.e. `git rebase -i`).
+`git reword` is used to edit commit messages of commits anywhere in your commit graph, without having to check out that commit first. You can specify replacement messages directly on the command line, or you can update or replace messages with the editor of your choice. Think of it as a faster, more focused replacement for the `reword` command available during interactive rebasing (i.e. `git rebase -i`).
 
 ## Usage
 
 `git reword` has several different modes of action, depending on if a message is provided on the command line and on the number of commits specified on the command line (e.g. none, one, or multiple).
 
-| Command                                      | Commit(s) affected   | Message                                       |
-| -------------------------------------------- | -------------------- | --------------------------------------------- |
-| `git reword`                                 | `HEAD`               | Update existing message in `$EDITOR`          |
-| `git reword <commit>`                        | `<commit>`           | Update existing message in `$EDITOR`          |
-| `git reword <multiple commits>`              | `<multiple commits>` | Create new message in `$EDITOR` \* \+         |
-| `git reword -m <message>`                    | `HEAD`               | Replace existing message with `<message>`     |
-| `git reword <commit> -m <message>`           | `<commit>`           | Replace existing message with `<message>`     |
-| `git reword <multiple commits> -m <message>` | `<multiple commits>` | Replace existing message with `<message>` \*  |
+| Command                                      | Commit(s) affected   | Message                                               |
+| -------------------------------------------- | -------------------- | ----------------------------------------------------- |
+| `git reword`                                 | `HEAD`               | Update existing message in `$EDITOR`                  |
+| `git reword <commit>`                        | `<commit>`           | Update existing message in `$EDITOR`                  |
+| `git reword <multiple commits>`              | `<multiple commits>` | Create new message in `$EDITOR` <sup>1, 2</sup>         |
+| `git reword -m <message>`                    | `HEAD`               | Replace existing message with `<message>`             |
+| `git reword <commit> -m <message>`           | `<commit>`           | Replace existing message with `<message>`             |
+| `git reword <multiple commits> -m <message>` | `<multiple commits>` | Replace existing message with `<message>` <sup>1</sup>|
 
-\* - When `<multiple commits>` are specified on the command line, the same message will be applied to all of them.
+<sup>1</sup> When `<multiple commits>` are specified on the command line, the same message will be applied to all of them.
 
-\+ - This mode will be changed in the future to allow updating multiple commit messages individually.
+<sup>2</sup> This mode will be changed in the future to allow updating multiple commit messages individually.
 
 ## Example
 
@@ -99,7 +99,7 @@ $ git smartlog
 
 ### Using `git reword` to simplify squashing of branches
 
-Using the "apply 1 message to many commits" mode, you can simplify the process of squashing a branch into a single commit. Consider the following state:
+Using the "apply one message to many commits" mode, you can simplify the process of squashing a branch into a single commit. Consider the following state:
 
 ```
 $ git smartlog
