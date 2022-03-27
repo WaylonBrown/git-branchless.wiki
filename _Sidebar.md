@@ -9,14 +9,12 @@
   * Command overview
     * [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog)
     * [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo)
-    * [`git move`](https://github.com/arxanas/git-branchless/wiki/Command:-git-move)
-    * [`git sync`](https://github.com/arxanas/git-branchless/wiki/Command:-git-sync)
+    * [`git sync`](https://github.com/arxanas/git-branchless/wiki/Command:-git-sync), [`git move`](https://github.com/arxanas/git-branchless/wiki/Command:-git-move)
+    * [`git amend`](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend), [`git reword`](https://github.com/arxanas/git-branchless/wiki/Command:-git-reword)
     * [`git co`](https://github.com/arxanas/git-branchless/wiki/Command:-git-co)
-    * [`git next`, `git prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
-    * [`git hide`, `git unhide`](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide)
+    * [`git next/prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
+    * [`git hide/unhide`](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide)
     * [`git restack`](https://github.com/arxanas/git-branchless/wiki/Command:-git-restack)
-    * [`git reword`](https://github.com/arxanas/git-branchless/wiki/Command:-git-reword)
-    * [`git amend`](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend)
   * Workflows
     * [Stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing)
     * [Divergent development](https://github.com/arxanas/git-branchless/wiki/Workflow:-divergent-development)
