@@ -1,4 +1,11 @@
 <!--ts-->
+   * [Description](#description)
+   * [Usage](#usage)
+   * [Example](#example)
+      * [Using git reword to simplify squashing of branches](#using-git-reword-to-simplify-squashing-of-branches)
+
+<!-- Added by: runner, at: Sun Mar 27 19:59:11 UTC 2022 -->
+
 <!--te-->
 
 ## Description
