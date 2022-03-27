@@ -9,7 +9,7 @@ Good documentation is a first-class goal for `git-branchless`! Be sure to adhere
    * [Hyperlinks](#hyperlinks)
    * [Code formatting](#code-formatting)
 
-<!-- Added by: runner, at: Sun Mar 27 20:05:21 UTC 2022 -->
+<!-- Added by: runner, at: Sun Mar 27 20:08:54 UTC 2022 -->
 
 <!--te-->
 
@@ -56,7 +56,7 @@ For articles with headings, insert the HTML comment `ts` followed by `te` to ins
    * [Hyperlinks](#hyperlinks)
    * [Code formatting](#code-formatting)
 
-<!-- Added by: runner, at: Sun Mar 27 20:05:21 UTC 2022 -->
+<!-- Added by: runner, at: Sun Mar 27 20:08:54 UTC 2022 -->
 
 <!--te-->
 ```
