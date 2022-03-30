@@ -2,7 +2,7 @@ See the [Architecture page](https://github.com/arxanas/git-branchless/wiki/Archi
 
 Alternative tools:
 
-* [`~krobelus/git-branchstack`](https://git.sr.ht/~krobelus/git-branchstack/): A tool which allows you to make all of your commits to one branch, and then automatically split them up into separate branches later based on their topic.
+* [`~krobelus/git-branchstack`](https://git.sr.ht/~krobelus/git-branchstack): A tool which allows you to make all of your commits to one branch, and then automatically split them up into separate branches later based on their topic.
 * [`git-stack`](https://github.com/epage/git-stack): This tool helps you create stacked branches and keep them up-to-date.
 * [Stacked Git](https://stacked-git.github.io/): This tool lets you efficiently manage a stack of patches alongside your regular work. In comparison, `git-branchless` encourages that you commit all of your work directly and manipulate those commits directly.
 * [Git Patch Stack](https://github.com/uptech/git-ps): Similar to Stacked Git, specifically intended to support using a pull request workflow.
