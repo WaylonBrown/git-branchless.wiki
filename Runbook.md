@@ -1,18 +1,19 @@
 <!--ts-->
    * [Releasing](#releasing)
-   * [Unit Testing](#testing)
+   * [Unit testing](#unit-testing)
       * [Running tests locally](#running-tests-locally)
       * [Updating tests](#updating-tests)
       * [Running tests in CI](#running-tests-in-ci)
       * [Debugging tests in CI](#debugging-tests-in-ci)
-   * [Manual Testing](#manual-testing)
-      * [Manually testing from the git repo](#manually-testing-from-the-git-repo)
+   * [Manual testing](#manual-testing)
+      * [Global installation](#global-installation)
+      * [Local installation](#local-installation)
    * [Profiling](#profiling)
       * [With tracing](#with-tracing)
       * [With cargo-flamegraph](#with-cargo-flamegraph)
    * [Supported Git versions](#supported-git-versions)
 
-<!-- Added by: runner, at: Sun Mar 27 20:11:36 UTC 2022 -->
+<!-- Added by: runner, at: Fri Apr  1 01:46:13 UTC 2022 -->
 
 <!--te-->
 
