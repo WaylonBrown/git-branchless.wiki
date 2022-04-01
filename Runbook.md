@@ -28,7 +28,7 @@ To release a new version:
 * Run `cargo publish` to publish the code to `crates.io`.
 * [Create a Github release](https://github.com/arxanas/git-branchless/releases/new) for the version tag. Leave the release title empty to automatically use the tag name as the release title. Copy and paste the changelog contents for this version into the release notes.
 
-## Unit Testing
+## Unit testing
 
 ### Running tests locally
 
@@ -77,29 +77,64 @@ If you're encountering strange test failures that only appear in CI, try adding 
   uses: mxschmitt/action-tmate@v3
 ```
 
-## Manual Testing
+## Manual testing
 
-### Manually testing from the git repo
+### Global installation
 
-In order to test a build right from the git repo, e.g. `master` or a pull request, you can either build and install the binary "globally", or you can just build the binary and then run it without installing it. (At least, that's what I've been doing as I've been hacking around.)
+If you just want to test out a build without making any changes to it, you can install it directly with `cargo install`.
+
+To build the latest version from `master`, use `cargo install --git`:
 
 ```
-# clone; checkout what you want to test; 
-# e.g. git clone https://github.com/arxanas/git-branchless.git && cd git-branchless & gh pr checkout 326
-# then ...
-
-# either install "globally" via ...
-$ cargo install --path .
-$ cd my-repo
-$ git restack ... 
-
-# or just build it and run it locally via ...
-$ cargo build
-$ cd my-repo
-$ /path/to/git-branchless-repo/target/debug/git-branchless restack ...
+$ cargo install --locked --git https://github.com/arxanas/git-branchless
 ```
 
-I have been doing the former when I have a test feature I want to play with in real work, and the latter when I just want to test something one-off.
+If there's a specific branch you want to test, you can add the `--branch` flag:
+
+```
+$ cargo install --locked --git https://github.com/arxanas/git-branchless --branch restack
+```
+
+Note that if the branch is on a fork of the repository, then you have to specify that repository instead:
+
+```
+$ cargo install --locked --git https://github.com/some-other-user/git-branchless --branch some-feature
+```
+
+You may want to re-install the released version of `git-branchless` after you're done (see [Installation](https://github.com/arxanas/git-branchless/wiki/Installation)):
+
+```
+$ cargo install --locked git-branchless
+```
+
+### Local installation
+
+If you want to make changes to the codebase and test them out, you probably want to check out the repository locally and build it there:
+
+```
+$ git clone https://github.com/arxanas/git-branchless
+$ cd git-branchless
+```
+
+If you have a specific pull request you want to check out, you can use the [`gh`](https://cli.github.com/) utility to check it out:
+
+```
+$ gh pr checkout 326
+```
+
+Once you've made your changes, you can then use `cargo run` to build and run `git-branchless`:
+
+```
+$ cargo run -- smartlog  # runs `git-branchless smartlog`
+```
+
+(You don't need to manually invoke `cargo build`, as `cargo run` will do it for you if the executable is out of date.)
+
+To test in a repository other than the git-branchless source code, you can pass the `-C` flag to `git-branchless`:
+
+```
+$ cargo run -- -C ~/Workspace/your-other-repository smartlog
+```
 
 ## Profiling
 
