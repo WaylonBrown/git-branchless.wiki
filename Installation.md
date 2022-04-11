@@ -62,6 +62,8 @@ This will improve the `git undo` experience considerably, as it will be able to 
 
 To learn more about using `git-branchless`, visit the [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial). Or feel free to [start a discussion](https://github.com/arxanas/git-branchless/discussions).
 
+It would also be appreciated if you [filled out the user survey](https://github.com/arxanas/git-branchless/discussions/330)!
+
 ## Troubleshooting
 
 Q: Running `git branchless init` produces this error message:
