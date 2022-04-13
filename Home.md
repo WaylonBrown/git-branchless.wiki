@@ -1,5 +1,3 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
-
 Welcome to the git-branchless wiki!
 
 See [Installation](https://github.com/arxanas/git-branchless/wiki/Installation) to install `git-branchless`.
