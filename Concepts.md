@@ -36,6 +36,14 @@ The branchless workflow assumes that all of your work is based off of a single m
 
 To configure the name of main branch, see [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration#branchlessmainbranch). When you run `git-branchless init`, `git-branchless` will try to guess the name of the main branch in your repository.
 
+## Anonymous branching
+
+Normally, only commits which are reachable by a branch are visible in stock Git. `git-branchless` relaxes this restriction and makes all "active" commits visible in the smartlog, even if there is no branch pointing to them. This is convenient when you want to do experimental or speculative work and try out many approaches on top of a given commit without having to manage the overhead of branches. See [Divergent development](https://github.com/arxanas/git-branchless/wiki/Workflow:-divergent-development).
+
+The specific rules for commit visibility [can be found here](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#which-commits-are-visible), but usually you don't need to worry about them.
+
+This feature was originally called "branchlessness", hence the name `git-branchless`. However, `git-branchless` is fully compatible with branches, so to reduce confusion, it's better to refer to this feature as "anonymous branching".
+
 ## Commit graph
 
 The "commit graph" is the [directed acyclic graph](https://en.wikipedia.org/wiki/Directed_acyclic_graph) structure containing all of the commits in the repository. Branches points to commit in the commit graph. Typical development happens by adding a new commit to the commit graph and then moving a branch to point to the new commit.
@@ -66,7 +74,7 @@ Stock Git does not have strong support for dealing with non-linear commit stacks
 
 Usually, stock Git can't determine the result of merge or rebase operations without carrying them out on disk to some extent. This leads to an unfortunate user experience where the user may be afraid to merge/rebase on top of the main branch for fear of having to resolve merge conflicts.
 
-git-branchless alleviates this by never starting merge conflict resolution unless specifically requested (typically with the `-m`/`--merge` flag). Unlike stock Git, git-branchless can "speculatively" apply the operations in-memory first, without touching the working copy, and quickly abort if it turns out that they would require merge conflict resolution. This makes it much less risky to try merge/rebase operations.
+`git-branchless` alleviates this by never starting merge conflict resolution unless specifically requested (typically with the `-m`/`--merge` flag). Unlike stock Git, git-branchless can "speculatively" apply the operations in-memory first, without touching the working copy, and quickly abort if it turns out that they would require merge conflict resolution. This makes it much less risky to try merge/rebase operations.
 
 The [`git sync`](https://github.com/arxanas/git-branchless/wiki/Command:-git-sync) command rebases all commit stacks that wouldn't cause merge conflicts (unless `-m`/`--merge` is passed). This is possible because of speculative merging.
 
