@@ -4,9 +4,10 @@
    * [Main branch](#main-branch)
    * [Commit graph](#commit-graph)
    * [Commit stacks](#commit-stacks)
+   * [Speculative merges](#speculative-merges)
    * [Bitemporality](#bitemporality)
 
-<!-- Added by: runner, at: Tue Apr 12 22:53:24 UTC 2022 -->
+<!-- Added by: runner, at: Sat Apr 23 07:01:25 UTC 2022 -->
 
 <!--te-->
 
