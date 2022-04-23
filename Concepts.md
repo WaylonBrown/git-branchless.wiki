@@ -61,6 +61,16 @@ You can consider a commit stack to be like a set of plates resting on top of one
 
 Stock Git does not have strong support for dealing with non-linear commit stacks. For example, in stock Git, you can typically only rebase a linear stack like #2 + #4 onto a new destination, which would "abandon" #5. In `git-branchless`, commands like [`git move`](https://github.com/arxanas/git-branchless/wiki/Command:-git-move) allow you to move a sub-stack like #2 + #4 + #5 as a group.
 
+## Speculative merges
+
+Usually, stock Git can't determine the result of merge or rebase operations without carrying them out on disk to some extent. This leads to an unfortunate user experience where the user may be afraid to merge/rebase on top of the main branch for fear of having to resolve merge conflicts.
+
+git-branchless alleviates this by never starting merge conflict resolution unless specifically requested (typically with the `-m`/`--merge` flag). Unlike stock Git, git-branchless can "speculatively" apply the operations in-memory first, without touching the working copy, and quickly abort if it turns out that they would require merge conflict resolution. This makes it much less risky to try merge/rebase operations.
+
+The [`git sync`](https://github.com/arxanas/git-branchless/wiki/Command:-git-sync) command rebases all commit stacks that wouldn't cause merge conflicts (unless `-m`/`--merge` is passed). This is possible because of speculative merging.
+
+(Development is already underway for stock Git to get in-memory merges!)
+
 ## Bitemporality
 
 [Bitemporality](https://en.wikipedia.org/wiki/Bitemporal_Modeling) is the idea that data exists along two different timelines.
