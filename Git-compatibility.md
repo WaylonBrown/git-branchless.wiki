@@ -19,18 +19,15 @@ The following versions of Git have been tested with `git-branchless`:
 
 | Git version | Compatible? | Supports undo? | Notes |
 | :---: | :---: | :---: | --- |
-| previous | | | Untested, but may still work. |
-| 2.24 | ✅ | ❌ | |
-| 2.25 | ✅ | ❌ | |
-| 2.26 | ✅ | ❌ | |
-| 2.27 | ✅ | ❌ | |
+| ≤ 2.17 | ❌ | ❌ | `git move` invocations may fail.<br />`label`/`reset`/`merge` commands for `git rebase -i` [not implemented until Git v2.18](https://git-scm.com/docs/git-rebase/2.18.0). |
+| 2.18–2.23 | ? | ? | Untested, but may still work. |
+| 2.24–2.27 | ✅ | ❌ | |
 | 2.28 | ❌ | ❌ | Bug related to `reference-transaction` support.<br />No intention to fix at this time; upgrade your Git version.<br />File an issue if you really need Git v2.28. |
 | 2.29 | ✅ | ✅ | First version with `git undo` support. |
 | 2.30 | ✅ | ✅ | |
 | 2.31 | ✅ | ✅ | Git v2.31+ are supported in `git-branchless` v0.3.2 or later. |
-| 2.32 | ✅ | ✅ |  |
-| 2.33 | ✅ | ✅ |  |
-| master | | | See latest test run:<br />[![Linux (Git master)](https://github.com/arxanas/git-branchless/actions/workflows/linux-git-devel.yml/badge.svg)](https://github.com/arxanas/git-branchless/actions/workflows/linux-git-devel.yml) |
+| 2.32–2.36 | ✅ | ✅ |  |
+| [master](https://github.com/git/git/commits/master) | | | See latest test run:<br />[![Linux (Git master)](https://github.com/arxanas/git-branchless/actions/workflows/linux-git-devel.yml/badge.svg)](https://github.com/arxanas/git-branchless/actions/workflows/linux-git-devel.yml) |
 
 ## Upgrading your version of Git
 
