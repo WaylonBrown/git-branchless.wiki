@@ -60,11 +60,11 @@ Here are some topics from https://www.git-tower.com/blog/surviving-with-git-vide
 
 | Problem | Solution | Planned for `git-branchless`? | Proposed command |
 |---|:--|:-:|---|
-| #1 Discarding All Local Changes in a File | `git restore` | Yes | `git stage` |
+| #1 Discarding All Local Changes in a File | `git restore` | No | |
 | #2 Restoring a Deleted File | `git restore` | Yes | `git undo` ([see design](https://github.com/arxanas/git-branchless/discussions/46)) |
-| #3 Discarding Chunks / Lines in a File | `git add -p` | Yes | `git stage` |
-| #4 Discarding All Local Changes | `git restore` | No |   |
-| #5 Fixing the Last Commit | `git commit --amend` | Yes | `git amend` |
+| #3 Discarding Chunks / Lines in a File | `git add -p` | Yes | `git record` |
+| #4 Discarding All Local Changes | `git restore` | No | |
+| #5 Fixing the Last Commit | `git amend`/`git reword` | — | |
 | #6 Reverting a Commit in the Middle | `git rebase -i` | Yes | `git adjust` |
 | #7 Resetting to an Old Revision | `git undo` | — |   |
 | #8 Resetting a File to an Old Revision | `git restore` | No |   |
@@ -72,9 +72,9 @@ Here are some topics from https://www.git-tower.com/blog/surviving-with-git-vide
 | #10 Recovering a Deleted Branch | `git undo` | — |   |
 | #11 Moving a Commit to a New Branch | `git move` | — |   |
 | #12 Moving a Commit to a Different Branch | `git move` | — |   |
-| #13 Editing Old Commit Messages | `git rebase -i` | Yes | `git reword` |
+| #13 Editing Old Commit Messages | `git reword` | — | |
 | #14 Deleting Old Commits | `git rebase -i` | Yes | `git adjust` |
 | #15 Squashing Multiple Commits Into One | `git rebase -i` | Yes | `git adjust` |
-| #16 Adding a Change to an Old Commit | `git commit --amend` | Yes | `git amend`/`git adjust`/`git absorb` |
+| #16 Adding a Change to an Old Commit | `git amend` | — | |
 | #17 Splitting / Editing an Old Commit | `git rebase -i` | Yes | `git split` |
 
