@@ -86,19 +86,19 @@ If you just want to test out a build without making any changes to it, you can i
 To build the latest version from `master`, use `cargo install --git`:
 
 ```
-$ cargo install --locked --git https://github.com/arxanas/git-branchless
+$ cargo install --locked --git https://github.com/arxanas/git-branchless git-branchless
 ```
 
 If there's a specific branch you want to test, you can add the `--branch` flag:
 
 ```
-$ cargo install --locked --git https://github.com/arxanas/git-branchless --branch restack
+$ cargo install --locked --git https://github.com/arxanas/git-branchless --branch restack git-branchless
 ```
 
 Note that if the branch is on a fork of the repository, then you have to specify that repository instead:
 
 ```
-$ cargo install --locked --git https://github.com/some-other-user/git-branchless --branch some-feature
+$ cargo install --locked --git https://github.com/some-other-user/git-branchless --branch some-feature git-branchless
 ```
 
 You may want to re-install the released version of `git-branchless` after you're done (see [Installation](https://github.com/arxanas/git-branchless/wiki/Installation)):
