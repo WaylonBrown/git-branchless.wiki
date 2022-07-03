@@ -14,6 +14,8 @@ The following functions are defined:
 - `descendants(x)`: all commits which are descendants of commits in `x`.
   - A commit is a "descendant" of `x` if it `x` or it is a child of a descendant of `x`. Note that this definition includes `x` itself in the set of descendants of `x`.
 - `parents(x)`: all commits which are an immediate parent of a commit in `x`.
+- `draft()`: all [draft commits](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#public-commits).
+- `stack()`: all draft commits in your current [commit stack](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-stacks).
 
 The following binary operations are defined:
 
