@@ -1,3 +1,7 @@
+<!--ts-->
+
+<!--te-->
+
 ## Description
 
 Sometimes, you may want to edit the message of a commit. Perhaps you're making "temporary" commits and cleaning them up later, or you're responding to feedback from a code review.
