@@ -10,7 +10,7 @@ To specify which editor is opened to update the commit message, follow the instr
 
 ## Approaches
 
-## Updating a single commit message
+### Updating a single commit message
 
 To update the content of a commit message, simply use the [`git reword` command](https://github.com/arxanas/git-branchless/wiki/Command:-git-reword):
 
@@ -28,7 +28,7 @@ You can also pass `-m`/`--message` to specify the commit message inline:
 $ git reword my-branch -m 'update some code'
 ```
 
-## Updating multiple commit messages
+### Updating multiple commit messages
 
 You can also update multiple commit messages at once. This can be useful if you are updating common information (such as a ticket number) or have a lot of temporary commits.
 
