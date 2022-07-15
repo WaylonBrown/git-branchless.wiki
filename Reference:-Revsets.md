@@ -17,6 +17,13 @@ The following functions are defined:
 - `draft()`: all [draft commits](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#public-commits).
 - `stack()`: all draft commits in your current [commit stack](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-stacks).
 
+The following unary operations are defined:
+
+- `::x`: same as `ancestors(x)`.
+  - This will probably change to be just `:x` in the future.
+- `x::`: same as `descendants(x)`.
+  - This will probably change to be just `x:` in the future.
+
 The following binary operations are defined:
 
 - `+`, `|`, `or`: same as `union`.
