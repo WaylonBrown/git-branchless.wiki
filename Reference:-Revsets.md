@@ -1,4 +1,4 @@
-The grammar and built-in functions will almost certainly change!
+The latest grammar is [in grammar.lalrpop](https://github.com/arxanas/git-branchless/blob/master/git-branchless/src/revset/grammar.lalrpop).
 
 Names are resolved using the same logic as `git rev-parse`. Additionally, `.` is a synonym for `HEAD`.
 
@@ -22,10 +22,10 @@ The following functions are defined:
 
 The following unary operations are defined:
 
-- `::x`: same as `ancestors(x)`.
-  - This will probably change to be just `:x` in the future.
-- `x::`: same as `descendants(x)`.
-  - This will probably change to be just `x:` in the future.
+- `:x`: same as `ancestors(x)`.
+  - `::x` is also accepted to be familiar for Mercurial users.
+- `x:`: same as `descendants(x)`.
+  - `x::` is also accepted to be familiar for Mercurial users.
 
 The following binary operations are defined:
 
@@ -35,5 +35,5 @@ The following binary operations are defined:
   - Note that `foo-bar` is parsed as a branch name. To force the binary operation parsing, write `foo - bar` instead.
 - `%`: same as `only`.
 - `:`: same as `range`.
-- `..`: same as `range`.
-  - This will probably change in the future to match Jujutsu's definition: "Ancestors of `y` that are not also ancestors of `x`, both inclusive. Equivalent to `:y ~ :x`. This is what `git log` calls `x..y` (i.e. the same as we call it)."
+  - `::` is also accepted to be familiar for Mercurial users.
+- `..`: same as `only`.
