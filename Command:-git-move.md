@@ -136,6 +136,49 @@ $ git sl
 
 It often helps to think of the `-b` option as meaning "branch". The technical meaning is that it calculates the "merge-base" between the source and destination commits.
 
+## Moving only some commits
+
+*New in v0.3.13.*
+
+The `-s`/`--source` options and `-b`/`--base` move entire ranges of commits. Sometimes, you only want to move a few commits without their descendants. You can use the `-x`/`--exact` flag to do this:
+
+```
+$ git sl
+⋮
+◇ 7d99c48 19s (master) Update foo
+┃
+◯ ec0b38b 19s Update foo 2
+┃
+● 538d6b0 6s Update foo 3
+
+$ git move -x HEAD^ -d HEAD
+Attempting rebase in-memory...
+[1/2] Committed as: 8af8af5 Update foo 3
+[2/2] Committed as: d029af1 Update foo 2
+branchless: processing 2 rewritten commits
+branchless: creating working copy snapshot
+branchless: running command: git checkout 8af8af510c269236fe78a3281afb27ec7b1085cd
+Previous HEAD position was 538d6b0 Update foo 3
+branchless: processing 1 update: ref HEAD
+HEAD is now at 8af8af5 Update foo 3
+branchless: processing checkout
+⋮
+◇ 7d99c48 26s (master) Update foo
+┃
+● 8af8af5 0s Update foo 3
+┃
+◯ d029af1 0s Update foo 2
+In-memory rebase succeeded.
+```
+
+You can pass `-x`/`--exact` multiple times to move multiple commits, or you can use a [revset expression](https://github.com/arxanas/git-branchless/wiki/Reference:-Revsets) to specify multiple commits.
+
+## Inserting commits
+
+*New in v0.3.13.*
+
+To insert a commit in between other commits, you can use the `-I`/`--insert` flag. See [Insert a commit in a stack](https://github.com/arxanas/git-branchless/discussions/478) for details.
+
 ## Default options
 
 If the `--dest` option is not set, then it defaults to `--dest HEAD`. This is to aid the common case of moving another set of commits on top of this one:
