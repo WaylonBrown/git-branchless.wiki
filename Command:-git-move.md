@@ -2,11 +2,13 @@
    * [Description](#description)
    * [Usage](#usage)
    * [Moving branches](#moving-branches)
+   * [Moving only some commits](#moving-only-some-commits)
+   * [Inserting commits](#inserting-commits)
    * [Default options](#default-options)
    * [Cycles](#cycles)
    * [Resolving merge conflicts](#resolving-merge-conflicts)
 
-<!-- Added by: runner, at: Tue Jul 26 05:06:43 UTC 2022 -->
+<!-- Added by: runner, at: Sun Jul 31 20:29:50 UTC 2022 -->
 
 <!--te-->
 
