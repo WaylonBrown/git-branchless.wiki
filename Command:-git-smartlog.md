@@ -78,6 +78,16 @@ There are a few main ways to enter detached `HEAD` mode in the branchless workfl
 
 Branchless commits enable powerful workflows, such as [Divergent development](https://github.com/arxanas/git-branchless/wiki/Workflow:-divergent-development).
 
+## Custom queries
+
+*New in v0.3.13.*
+
+`git smartlog` takes an optional argument specifying a [revset expression](https://github.com/arxanas/git-branchless/wiki/Reference:-Revsets) of commits to display. For example, to only display commits which are ancestors of branches, you can run:
+
+```
+$ git smartlog 'branches()'
+```
+
 ## Which commits are visible?
 
 In some cases, a commit may appear in the smartlog without a clear reason. In that case, you can refer to this section.
