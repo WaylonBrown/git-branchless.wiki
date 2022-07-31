@@ -7,7 +7,7 @@
       * [macOS (Homebrew)](#macos-homebrew)
       * [Linux (Debian derivatives, including Ubuntu)](#linux-debian-derivatives-including-ubuntu)
 
-<!-- Added by: runner, at: Sun Jul 31 20:30:41 UTC 2022 -->
+<!-- Added by: runner, at: Sun Jul 31 20:38:45 UTC 2022 -->
 
 <!--te-->
 

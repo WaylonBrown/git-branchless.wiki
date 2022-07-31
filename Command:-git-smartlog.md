@@ -3,9 +3,10 @@
    * [Usage](#usage)
    * [Public commits](#public-commits)
    * [Branchless commits](#branchless-commits)
+   * [Custom queries](#custom-queries)
    * [Which commits are visible?](#which-commits-are-visible)
 
-<!-- Added by: runner, at: Sun Jul 31 20:30:41 UTC 2022 -->
+<!-- Added by: runner, at: Sun Jul 31 20:38:44 UTC 2022 -->
 
 <!--te-->
 
