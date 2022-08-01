@@ -1,4 +1,9 @@
 <!--ts-->
+   * [Description](#description)
+   * [Usage](#usage)
+   * [Querying branches](#querying-branches)
+
+<!-- Added by: runner, at: Mon Aug  1 03:14:57 UTC 2022 -->
 
 <!--te-->
 
