@@ -3,8 +3,11 @@
    * [Installation](#installation)
    * [Next steps](#next-steps)
    * [Troubleshooting](#troubleshooting)
+      * [error: failed to select a requirement libgit2-sys = "..."](#error-failed-to-select-a-requirement-libgit2-sys--)
+      * [git: 'branchless' is not a git command](#git-branchless-is-not-a-git-command)
+      * [dyld: missing symbol called](#dyld-missing-symbol-called)
 
-<!-- Added by: runner, at: Mon Aug  1 03:14:59 UTC 2022 -->
+<!-- Added by: runner, at: Thu Aug  4 04:09:09 UTC 2022 -->
 
 <!--te-->
 
