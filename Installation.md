@@ -66,6 +66,27 @@ It would also be appreciated if you [filled out the user survey](https://github.
 
 ## Troubleshooting
 
+### error: failed to select a requirement libgit2-sys = "..."
+
+Q: Running `cargo install --locked --git https://github.com/arxanas/git-branchless` produces this error message:
+
+```
+$ cargo install --locked --git https://github.com/arxanas/git-branchless
+    Updating git repository `https://github.com/arxanas/git-branchless`
+  Installing git-branchless v0.3.12 (https://github.com/arxanas/git-branchless?branch=arxanas/sync#e3ccc646)
+    Updating crates.io index
+error: failed to select a version for the requirement `libgit2-sys = "^0.14.0"`
+candidate versions found which didn't match: 0.13.2+1.4.2, 0.13.1+1.4.2, 0.13.0+1.4.1, ...
+location searched: crates.io index
+required by package `git2 v0.15.0`
+    ... which satisfies dependency `git2 = "^0.15.0"` (locked to 0.15.0) of package `git-branchless-lib v0.3.12 (/Users/mleewilliams/.cargo/git/checkouts/git-branchless-f6bbbe393421e02f/e3ccc64/git-branchless-lib)`
+    ... which satisfies path dependency `lib` (locked to 0.3.12) of package `git-branchless v0.3.12 (/Users/mleewilliams/.cargo/git/checkouts/git-branchless-f6bbbe393421e02f/e3ccc64/git-branchless)`
+```
+
+A: Your version of `cargo` is too old to resolve dependencies properly. Try upgrading your `rustc` version to at least 1.60. See [#476](https://github.com/arxanas/git-branchless/issues/476#issuecomment-1204731322) for more details.
+
+### git: 'branchless' is not a git command
+
 Q: Running `git branchless init` produces this error message:
 
 ```
@@ -81,6 +102,8 @@ $ echo "$PATH"
 ```
 
 If it's not present, try re-installing Rust from https://rustup.rs.
+
+### dyld: missing symbol called
 
 Q: Running `git branchless init` produces this error message:
 
