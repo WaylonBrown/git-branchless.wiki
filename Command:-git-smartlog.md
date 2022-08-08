@@ -89,6 +89,9 @@ Branchless commits enable powerful workflows, such as [Divergent development](ht
 $ git smartlog 'branches()'
 ```
 
+> **Note**
+> As a current limitation, the rendered commits always include branches and their ancestors. See [#492](https://github.com/arxanas/git-branchless/issues/492).
+
 ## Which commits are visible?
 
 In some cases, a commit may appear in the smartlog without a clear reason. In that case, you can refer to this section.
