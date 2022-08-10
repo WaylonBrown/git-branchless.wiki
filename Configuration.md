@@ -88,3 +88,11 @@ After rewrite operations (rebases, amends, cherry-picks, etc.), warn if a child 
 Type: bool. Default: `false`.
 
 If true, then running `git next` will default to using interactive ambiguity resolution (`--interactive`) when there are multiple next commits to choose between.
+
+## Undo
+
+### `branchless.undo.createSnapshots`
+
+Type: bool. Default: `true`.
+
+If true, then potentially-destructive operations will create working copy snapshots before proceeding. This improves the `git undo` experience, but introduce additional latency for some operations in repositories with large working copies.
