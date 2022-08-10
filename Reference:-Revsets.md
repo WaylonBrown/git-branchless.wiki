@@ -1,4 +1,12 @@
 <!--ts-->
+   * [Recipes](#recipes)
+   * [Grammar](#grammar)
+   * [Built-in functions](#built-in-functions)
+   * [Operators](#operators)
+   * [Patterns](#patterns)
+
+<!-- Added by: runner, at: Wed Aug 10 04:31:03 UTC 2022 -->
+
 <!--te-->
 
 ## Recipes
