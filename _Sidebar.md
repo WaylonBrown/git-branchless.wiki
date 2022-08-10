@@ -30,6 +30,7 @@
     * [Configuration](https://github.com/arxanas/git-branchless/wiki/Configuration)
     * [Commit visibility](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#which-commits-are-visible)
     * [Revsets](https://github.com/arxanas/git-branchless/wiki/Reference:-Revsets)
+    * [Revset recipes](https://github.com/arxanas/git-branchless/discussions/496)
     * [Related tools](https://github.com/arxanas/git-branchless/wiki/Related-tools)
 * Developer guide
   * [Onboarding offer](https://github.com/arxanas/git-branchless/wiki/Onboarding)
