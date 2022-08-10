@@ -1,9 +1,18 @@
+<!-- ts -->
+<!-- te -->
+
+## Grammar
+
 The latest grammar is [in grammar.lalrpop](https://github.com/arxanas/git-branchless/blob/master/git-branchless/src/revset/grammar.lalrpop).
 
 Names are resolved using the same logic as `git rev-parse`. Additionally, `.` is a synonym for `HEAD`.
 
+## Built-in functions
+
 The following functions are defined:
 
+- `all()`: all [visible commits](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#which-commits-are-visible).
+- `none()`: the empty set of commits.
 - `union(x, y)`: all commits that are in either `x` or `y`.
 - `intersection(x, y)`: all commits that are in both `x` and `y`.
 - `difference(x, y)`: all commits that are in `x` but not in `y`.
@@ -11,14 +20,26 @@ The following functions are defined:
 - `range(x, y)`: all commits which are both descendants of `x` and ancestors of `y`.
 - `ancestors(x)`: all commits which are ancestors of commits in `x`.
   - A commit is an "ancestor" of `x` if it `x` or it is a parent of an ancestor of `x`. Note that this definition includes `x` itself in the set of ancestors of `x`.
+- `ancestors.nth(x, n)`: the result of applying `ancestors` to `x` repeated `n` times.
 - `descendants(x)`: all commits which are descendants of commits in `x`.
   - A commit is a "descendant" of `x` if it `x` or it is a child of a descendant of `x`. Note that this definition includes `x` itself in the set of descendants of `x`.
 - `parents(x)`: all commits which are an immediate parent of a commit in `x`.
+- `parents.nth(x, n)`: the result of applying `parents` to `x` repeated `n` times.
 - `children(x)`: all commits which are an immediate child of a commit in `x`.
 - `roots(x)`: all commits in `x` which have no immediate ancestors also in `x`.
 - `heads(x)`: all commits in `x` which have no immediate descendants also in `x`.
 - `draft()`: all [draft commits](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#public-commits).
 - `stack()`: all draft commits in your current [commit stack](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-stacks).
+- `message(text-pattern)`: all commits whose messages match the specified pattern.
+- `paths.changed(text-pattern)`: all commits with a changed file path matching the specified pattern.
+- `author.name(text-pattern)`: all commits whose author name matches the specified pattern.
+- `author.email(text-pattern)`: all commits whose author email matches the specified pattern.
+- `author.date(date-pattern)`: all commits whose author email matches the specified pattern.
+- `committer.name(text-pattern)`: all commits whose committer name matches the specified pattern.
+- `committer.email(text-pattern)`: all commits whose committer email matches the specified pattern.
+- `committer.date(date-pattern)`: all commits whose committer email matches the specified pattern.
+
+## Operators
 
 The following unary operations are defined:
 
@@ -37,3 +58,17 @@ The following binary operations are defined:
 - `:`: same as `range`.
   - `::` is also accepted to be familiar for Mercurial users.
 - `..`: same as `only`.
+
+## Patterns
+
+Text patterns:
+
+- `foo`, `substr:foo`, `substring:foo`: matches if the text contains `foo` anywhere.
+- `exact:foo`: matches if the entire text content is exactly `foo`.
+- `glob:foo/*`: matches if the text content matches the glob pattern `foo/*` anywhere.
+- `regex:foo.*`: matches if the text content matches the glob pattern `foo.*` anywhere.
+
+Dates can be either absolute (`2022-01-01`) or relative (`1 month ago`). Date patterns:
+
+- `before:date`: matches if the date is before `date`.
+- `after:date`: matches if the date is after `date`.
