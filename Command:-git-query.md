@@ -1,9 +1,11 @@
 <!--ts-->
    * [Description](#description)
    * [Usage](#usage)
+   * [Querying commits](#querying-commits)
+   * [Use in scripts](#use-in-scripts)
    * [Querying branches](#querying-branches)
 
-<!-- Added by: runner, at: Wed Aug 10 04:10:36 UTC 2022 -->
+<!-- Added by: runner, at: Wed Aug 10 04:15:41 UTC 2022 -->
 
 <!--te-->
 
