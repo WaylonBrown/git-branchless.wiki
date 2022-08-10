@@ -15,7 +15,7 @@
     * [`git next/prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
     * [`git hide/unhide`](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide)
     * [`git restack`](https://github.com/arxanas/git-branchless/wiki/Command:-git-restack)
-    * [`git branchless query`](https://github.com/arxanas/git-branchless/wiki/Command:-git-branchless-query)
+    * [`git query`](https://github.com/arxanas/git-branchless/wiki/Command:-git-query)
   * Workflows
     * [Stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing)
     * [Divergent development](https://github.com/arxanas/git-branchless/wiki/Workflow:-divergent-development)
