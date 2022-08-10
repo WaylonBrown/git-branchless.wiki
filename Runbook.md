@@ -13,7 +13,7 @@
       * [With cargo-flamegraph](#with-cargo-flamegraph)
    * [Supported Git versions](#supported-git-versions)
 
-<!-- Added by: runner, at: Mon Aug  8 21:46:36 UTC 2022 -->
+<!-- Added by: runner, at: Wed Aug 10 04:10:21 UTC 2022 -->
 
 <!--te-->
 
