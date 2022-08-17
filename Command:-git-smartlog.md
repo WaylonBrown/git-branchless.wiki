@@ -81,7 +81,7 @@ Branchless commits enable powerful workflows, such as [Divergent development](ht
 
 ## Custom queries
 
-*New in v0.3.13.*
+*New in v0.4.0.*
 
 `git smartlog` takes an optional argument specifying a [revset expression](https://github.com/arxanas/git-branchless/wiki/Reference:-Revsets) of commits to display. For example, to only display commits which are ancestors of branches, you can run:
 
