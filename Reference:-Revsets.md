@@ -5,7 +5,7 @@
    * [Operators](#operators)
    * [Patterns](#patterns)
 
-<!-- Added by: runner, at: Wed Aug 17 03:20:28 UTC 2022 -->
+<!-- Added by: runner, at: Wed Aug 17 03:21:08 UTC 2022 -->
 
 <!--te-->
 
