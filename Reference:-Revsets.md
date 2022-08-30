@@ -4,6 +4,7 @@
    * [Built-in functions](#built-in-functions)
    * [Operators](#operators)
    * [Patterns](#patterns)
+   * [Aliases](#aliases)
 
 <!-- Added by: runner, at: Tue Aug 23 08:49:55 UTC 2022 -->
 
@@ -85,3 +86,38 @@ Dates can be either absolute (`2022-01-01`) or relative (`1 month ago`). Date pa
 
 - `before:date`: matches if the date is before `date`.
 - `after:date`: matches if the date is after `date`.
+
+## Aliases
+
+Aliases may be defined via git config to provide easy access to oft used revset constructs. Parameters are supported, too: `$1` will be replaced with the first parameter, `$2` with the second, etc.
+
+They can be defined from the command line:  
+
+```
+$ git config --global \
+    branchless.revsets.alias.d \
+    "draft()"`
+```
+
+Or directly in the git config file:
+
+```
+[branchless "revsets.alias"]
+    grandChildren = children(children($1))
+    sole = exactly($1, 1)
+    onlyChild = sole(children($1))
+    onlyParent = sole(parents($1))
+    siblings = children(onlyParent($1)) - $1
+```
+
+Then, they can be used anywhere that `git branchless` accepts `revsets`:
+
+```
+$ git query 'd()'
+...
+
+$ git reword 'sole(siblings(abc123))'
+...
+```
+
+
