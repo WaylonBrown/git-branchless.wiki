@@ -23,6 +23,7 @@
     * [Editing an old commit's contents](https://github.com/arxanas/git-branchless/wiki/Workflow:-Editing-an-old-commit's-contents)
     * [Adding a commit to an earlier branch](https://github.com/arxanas/git-branchless/discussions/315#discussioncomment-2445315)
     * [Inserting a commit in between other commits](https://github.com/arxanas/git-branchless/discussions/478)
+    * [Moving branches around](https://github.com/arxanas/git-branchless/discussions/402)
   * Advanced topics
     * [Garbage collection](https://github.com/arxanas/git-branchless/wiki/Advanced-topic:-garbage-collection)
   * Reference
