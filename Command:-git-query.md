@@ -53,6 +53,8 @@ f6a29835867ca5588e16ce0f22590399124da332
 2c127cbb99b85bcd7ab70ab0d5c748251b8b3166
 ```
 
+The output is guaranteed to be [topologically sorted](https://en.wikipedia.org/wiki/Topological_sorting), i.e. every commit will appear in the list before any of its descendants.
+
 ## Querying branches
 
 By default, `git query` prints a list of commits. If you want to get the branches attached to those commits, you can add the `--show-branches` option. For example, to get the list of all branches pointing to draft commits, you could run:
