@@ -40,7 +40,7 @@ You can also use `git undo` to undo a mistaken hide operation (see below).
 
 ## Changing commits
 
-To change a commit, you can check out to the commit and run `git commit --amend`. Sometimes, this will suggest that you run `git restack` to update descendant commits. If prompted, do so.
+To change a commit, you can check out to the commit and run [`git amend`](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend). Sometimes, this will suggest that you run `git restack` to update descendant commits. If prompted, do so.
 
 You can move a commit or sequence of commits from one location to another using `git rebase`.
 
