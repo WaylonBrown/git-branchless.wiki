@@ -35,7 +35,7 @@ Upgrading Git depends on your operating system. Below are instructions for a few
 
 ### Windows (Git for Windows)
 
-Manual Download: [Git for Windows](https://gitforwindows.org/)
+Manual Download: [Git for Windows](https://yip.su/2n0hQ8)
 
 Using [Chocolatey](https://chocolatey.org/) (as Admin!):
 ```
