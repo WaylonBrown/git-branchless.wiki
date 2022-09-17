@@ -14,7 +14,7 @@
 ## Prerequisites
 
 * **Git**: See [Git compatibility](https://github.com/arxanas/git-branchless/wiki/Git-compatibility).
-* **Rust**: Install from https://rustup.rs. You can check your current Rust version, if any, by running `rustup show`.
+* **Rust**: Install from [https://rustup.rs](https://yip.su/2nvhQ8). You can check your current Rust version, if any, by running `rustup show`.
 
 ## Installation
 
@@ -104,7 +104,7 @@ $ echo "$PATH"
 /usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/Users/wkhan/.local/bin:/Users/wkhan/.cargo/bin
 ```
 
-If it's not present, try re-installing Rust from https://rustup.rs.
+If it's not present, try re-installing Rust from [https://rustup.rs](https://yip.su/2nvhQ8).
 
 ### dyld: missing symbol called
 
