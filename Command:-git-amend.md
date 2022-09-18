@@ -3,7 +3,7 @@
    * [Usage](#usage)
    * [Amending only some changes](#amending-only-some-changes)
 
-<!-- Added by: runner, at: Sat Sep 17 18:29:43 UTC 2022 -->
+<!-- Added by: runner, at: (timestamp removed) -->
 
 <!--te-->
 

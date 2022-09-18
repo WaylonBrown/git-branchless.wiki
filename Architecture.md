@@ -15,7 +15,7 @@ This page is intended for `git-branchless` developers or curious users. The main
    * [Commit evolution](#commit-evolution)
    * [Segmented changelog](#segmented-changelog)
 
-<!-- Added by: runner, at: Sat Sep 17 18:29:43 UTC 2022 -->
+<!-- Added by: runner, at: (timestamp removed) -->
 
 <!--te-->
 
