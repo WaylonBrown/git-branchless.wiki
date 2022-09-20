@@ -57,8 +57,8 @@ The output is guaranteed to be [topologically sorted](https://en.wikipedia.org/w
 
 ## Querying branches
 
-By default, `git query` prints a list of commits. If you want to get the branches attached to those commits, you can add the `--show-branches` option. For example, to get the list of all branches pointing to draft commits, you could run:
+By default, `git query` prints a list of commits. If you want to get the branches attached to those commits, you can add the `--branches` option. For example, to get the list of all branches pointing to draft commits, you could run:
 
 ```
-$ git query --show-branches 'draft() & branches()'
+$ git query --branches 'draft() & branches()'
 ```
