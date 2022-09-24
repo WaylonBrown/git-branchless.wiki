@@ -42,7 +42,7 @@ The following functions are defined:
 - `roots(x)`: all commits in `x` which have no immediate ancestors also in `x`.
 - `heads(x)`: all commits in `x` which have no immediate descendants also in `x`.
 - `draft()`: all [draft commits](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#public-commits).
-- `stack()`: all draft commits in your current [commit stack](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-stacks).
+- `stack(x)`: all draft commits in the [commit stack](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-stacks) containing `x`.  Without arguments, refers to the current commit stack (ie the one containing `HEAD`).
 - `message(text-pattern)`: all commits whose messages match the specified pattern.
 - `paths.changed(text-pattern)`: all commits with a changed file path matching the specified pattern.
 - `author.name(text-pattern)`: all commits whose author name matches the specified pattern.
