@@ -13,6 +13,8 @@
       * [branchless.next.interactive](#branchlessnextinteractive)
    * [Undo](#undo)
       * [branchless.undo.createSnapshots](#branchlessundocreatesnapshots)
+   * [Navigation](#navigation)
+      * [branchless.navigation.autoSwitchBranches](#branchlessnavigationautoswitchbranches)
 
 <!-- Added by: runner, at: (timestamp removed) -->
 
@@ -98,3 +100,11 @@ If true, then running `git next` will default to using interactive ambiguity res
 Type: bool. Default: `true`.
 
 If true, then potentially-destructive operations will create working copy snapshots before proceeding. This improves the `git undo` experience, but introduce additional latency for some operations in repositories with large working copies.
+
+## Navigation
+
+### `branchless.navigation.autoSwitchBranches`
+
+Type: bool. Default: `true`.
+
+If true, switch to the branch associated with a target commit instead of the commit directly. The switch will only occur if it is the only branch on the target commit. This affects commands like `prev`, `next`, and `co --interactive`
