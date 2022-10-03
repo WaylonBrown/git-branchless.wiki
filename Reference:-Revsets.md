@@ -51,7 +51,7 @@ The following functions are defined:
 - `committer.name(text-pattern)`: all commits whose committer name matches the specified pattern.
 - `committer.email(text-pattern)`: all commits whose committer email matches the specified pattern.
 - `committer.date(date-pattern)`: all commits whose committer email matches the specified pattern.
-- `exactly(x, n)`: all commits in `x`, but only if `x` contains exactly `n` commits. 
+- `exactly(x, n)`: all commits in `x`, but only if `x` contains exactly `n` commits. *(New in v0.5.0.)*
 
 ## Operators
 
