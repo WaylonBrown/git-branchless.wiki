@@ -41,6 +41,8 @@ The following functions are defined:
 - `children(x)`: all commits which are an immediate child of a commit in `x`.
 - `roots(x)`: all commits in `x` which have no immediate ancestors also in `x`.
 - `heads(x)`: all commits in `x` which have no immediate descendants also in `x`.
+- `main()`: the main branch commit. *(New in master.)*
+- `public()`: all public commits, which is to say, all commits on the main branch. This is the same as `ancestors(main())`. *(New in master.)*
 - `draft()`: all [draft commits](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#public-commits).
 - `stack(x)`: all draft commits in the [commit stack](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-stacks) containing `x`.  Without arguments, refers to the current commit stack (ie the one containing `HEAD`).
 - `message(text-pattern)`: all commits whose messages match the specified pattern.
