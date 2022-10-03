@@ -12,7 +12,7 @@
 
 ## Recipes
 
-See https://github.com/arxanas/git-branchless/discussions/496 for some ideas and examples on how to use revsets.
+See [Revset recipes](https://github.com/arxanas/git-branchless/discussions/496) for some ideas and examples on how to use revsets.
 
 ## Grammar
 
