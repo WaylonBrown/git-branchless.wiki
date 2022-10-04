@@ -9,7 +9,7 @@
 
 ## Description
 
-`git branchless checkout` (aliased to `git co` by default) is a command to interactively search for and check out a commit.
+`git branchless switch` (aliased to `git sw` by default) is a command to interactively search for and check out a commit.
 
 It only works for commits which are visible in your smartlog (see [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog)).
 
@@ -19,7 +19,7 @@ The interactive selector is powered by [Skim](https://github.com/lotabout/skim),
 
 ## Usage
 
-Run `git co` to open the interactive commit selector:
+Run `git sw` to open the interactive commit selector:
 
 ```
 Commit: c3a440f4fe7d932d21e8391ebf7d45f5057ef356
@@ -56,10 +56,10 @@ You can use the arrow keys to disambiguate or <kbd>ctrl</kbd>-<kbd>c</kbd> to ca
 
 ### Seeding with a search term
 
-If you want to narrow down the search before opening the selector, pass an additional argument to `git co`:
+If you want to narrow down the search before opening the selector, pass an additional argument to `git sw`:
 
 ```
-$ git co foo
+$ git sw foo
 Commit: 682abc78cc57bc830ca013520523f4ccbe098fba
 Author: Waleed Khan <me@waleedkhan.name>
 Date:   2021-11-07 11:59:46 -08:00
