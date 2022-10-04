@@ -54,6 +54,8 @@ The following functions are defined:
 - `committer.email(text-pattern)`: all commits whose committer email matches the specified pattern.
 - `committer.date(date-pattern)`: all commits whose committer email matches the specified pattern.
 - `exactly(x, n)`: all commits in `x`, but only if `x` contains exactly `n` commits. *(New in v0.5.0.)*
+- `current(x)`: the current version of all commits in `x`. *(New in master.)*
+  - Commits in `x` that have been rewritten (for example, by being moved, reworded, amended, restacked, etc) will be resolved to their current version. Commits in `x` that have *not* been rewritten will be included as is.
 
 ## Operators
 
