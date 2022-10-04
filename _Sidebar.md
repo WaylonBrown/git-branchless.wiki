@@ -11,7 +11,7 @@
     * [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo)
     * [`git sync`](https://github.com/arxanas/git-branchless/wiki/Command:-git-sync), [`git move`](https://github.com/arxanas/git-branchless/wiki/Command:-git-move)
     * [`git amend`](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend), [`git reword`](https://github.com/arxanas/git-branchless/wiki/Command:-git-reword)
-    * [`git co`](https://github.com/arxanas/git-branchless/wiki/Command:-git-co)
+    * [`git sw`](https://github.com/arxanas/git-branchless/wiki/Command:-git-sw)
     * [`git next/prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
     * [`git hide/unhide`](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide)
     * [`git restack`](https://github.com/arxanas/git-branchless/wiki/Command:-git-restack)
