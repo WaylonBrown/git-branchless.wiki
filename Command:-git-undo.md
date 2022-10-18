@@ -31,7 +31,7 @@ See [What can't `git undo` do?](#what-cant-git-undo-do), and check the [Undo ref
 
 ## Usage
 
-`git undo` is an interactive program which shows you the previous states of the repository. See [the demo](#demo) for an example.
+By default, `git undo` will offer to undo the last operation. Adding `-i/--interactive` will make it an interactive program which shows you the previous states of the repository. See [the demo](#demo) for an example.
 
 Use the arrow keys to move forward or backward in time, and find the version of the commit graph you want. Then press enter, and it will show you a list of operations to carry out, which you can either accept or reject:
 
