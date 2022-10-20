@@ -29,6 +29,14 @@ In stock Git, this concept is called the "working copy" or "working tree".
 
 Most stock Git operations operate on the working copy. For performance and ergonomic reasons, `git-branchless` offers implementations of operations that don't require changes to the working copy. For example, [`git move`](https://github.com/arxanas/git-branchless/wiki/Command:-git-move) is used to carry out a rebase operation entirely in-memory.
 
+## Working copy snapshots
+
+To improve the Git user experience, some `git-branchless` commands will take *snapshots* of the working copy. These are special ephemeral commits which also include unstaged changes and merge conflicts in the working copy. Unlike regular commits, you typically won't notice these snapshots in the smartlog or elsewhere. However, they can be used by [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo) to undo changes to the working copy which were never committed, which typically results in a more intuitive user experience.
+
+Working copy snapshotting never includes changes to untracked files, as they may be prohibitively large or contain secrets. Snapshots aren't committed to branches, so you won't accidentally push them to other repositories. Consequently, they will also automatically be [garbage collected by Git](https://github.com/arxanas/git-branchless/wiki/Advanced-topic:-garbage-collection) after a certain period of time.
+
+Working copy snapshotting will have a small performance impact, and might not work for repositories using certain Git features. You can [disable working copy snapshotting](https://github.com/arxanas/git-branchless/wiki/Configuration#branchlessundocreatesnapshots) if desired.
+
 ## Main branch
 
 The "main branch" is the single branch into which all commits are eventually merged/rebased. This is typically named something like `master`, `main`, `mainline`, `trunk`, etc. The alternative is to have multiple long-lived branches, which might be periodically merged together.
