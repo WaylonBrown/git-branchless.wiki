@@ -47,10 +47,9 @@ Applied 1 inverse event.
 
 ## What can't `git undo` do?
 
-`git undo` is only responsible for editing the [commit graph](https://github.com/arxanas/git-branchless/wiki/Concepts#working-copy). It doesn't undo changes to the [working copy](https://github.com/arxanas/git-branchless/wiki/Concepts#working-copy). Here's some examples of things which it doesn't (currently) do:
+`git undo` is responsible for editing the [commit graph](https://github.com/arxanas/git-branchless/wiki/Concepts#working-copy). In `git-branchless` v0.4.0 or later, it can also undo changes to the [working copy](https://github.com/arxanas/git-branchless/wiki/Concepts#working-copy) as long as they were captured in a [snapshot](https://github.com/arxanas/git-branchless/wiki/Concepts#working-copy-snapshots), which are created by some `git-branchless` commands.
 
-* Undo unstaged or staged changes to a certain file, which were never checked in.
-* Discard local changes to a file (including its deletion).
+Changes to untracked files cannot be undone with `git undo`.
 
 See [the reference table](#undo-reference-table) below.
 
@@ -61,7 +60,7 @@ Here are some topics from https://www.git-tower.com/blog/surviving-with-git-vide
 | Problem | Solution | Planned for `git-branchless`? | Proposed command |
 |---|:--|:-:|---|
 | #1 Discarding All Local Changes in a File | `git restore` | No | |
-| #2 Restoring a Deleted File | `git restore` | Yes | `git undo` ([see design](https://github.com/arxanas/git-branchless/discussions/46)) |
+| #2 Restoring a Deleted File | `git undo`<br />(if snapshot exists) | — |  |
 | #3 Discarding Chunks / Lines in a File | `git add -p` | Yes | `git record` |
 | #4 Discarding All Local Changes | `git restore` | No | |
 | #5 Fixing the Last Commit | `git amend`/`git reword` | — | |
