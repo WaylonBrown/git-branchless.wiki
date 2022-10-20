@@ -1,6 +1,7 @@
 <!--ts-->
    * [Stock Git](#stock-git)
    * [Working copy](#working-copy)
+   * [Working copy snapshots](#working-copy-snapshots)
    * [Main branch](#main-branch)
    * [Anonymous branching](#anonymous-branching)
    * [Commit graph](#commit-graph)
