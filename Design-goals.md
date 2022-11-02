@@ -1,3 +1,5 @@
+The git-branchless project is not the future of version control. Instead, the goal is to 1) provide a natural half-step to [Jujutsu](https://github.com/martinvonz/jj), which accomplishes most git-branchless workflows in a more principled way; and to 2) serve as a test-bed for new workflows that Jujutsu might want to adopt in the future.
+
 The design goals of the git-branchless project are as follows:
 
 - **Support onboarding**: Make it easy for new users to adopt git-branchless.
