@@ -10,6 +10,7 @@
     * [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog)
     * [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo)
     * [`git sync`](https://github.com/arxanas/git-branchless/wiki/Command:-git-sync), [`git move`](https://github.com/arxanas/git-branchless/wiki/Command:-git-move)
+    * [`git test`](https://github.com/arxanas/git-branchless/wiki/Command:-git-test)
     * [`git amend`](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend), [`git reword`](https://github.com/arxanas/git-branchless/wiki/Command:-git-reword)
     * [`git sw`](https://github.com/arxanas/git-branchless/wiki/Command:-git-sw)
     * [`git next/prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
