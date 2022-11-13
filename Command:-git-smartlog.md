@@ -90,7 +90,7 @@ $ git smartlog 'branches()'
 ```
 
 > **Note**
-> As a current limitation, the rendered commits always include branches and their ancestors. See [#492](https://github.com/arxanas/git-branchless/issues/492).
+> Until v0.6.0, the rendered commits always include branches and their ancestors. See [#492](https://github.com/arxanas/git-branchless/issues/492).
 
 ## Which commits are visible?
 
