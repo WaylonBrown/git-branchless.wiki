@@ -1,4 +1,14 @@
 <!--ts-->
+   * [Description](#description)
+   * [Usage](#usage)
+   * [Command aliases](#command-aliases)
+   * [Running outside the current working copy](#running-outside-the-current-working-copy)
+   * [Running in parallel](#running-in-parallel)
+   * [Caching](#caching)
+   * [Showing output](#showing-output)
+
+<!-- Added by: runner, at: (timestamp removed) -->
+
 <!--te-->
 
 ## Description
