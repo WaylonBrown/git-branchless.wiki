@@ -25,6 +25,10 @@ You can run on a different set of commits by specifying a different [revset](htt
 
 You can pass `--command <command>` to run a pre-defined command alias instead of specifying the full command with `--exec`. Define a new alias with `git config branchless.test.alias.<name> <command>`, then run it with `git test run --command <name>`.
 
+## Default command
+
+If neither `--command` nor `--exec` is provided, the `default` command alias is used.
+
 ## Running outside the current working copy
 
 There are two strategies for running the provided command:
