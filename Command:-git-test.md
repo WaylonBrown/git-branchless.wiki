@@ -2,6 +2,7 @@
    * [Description](#description)
    * [Usage](#usage)
    * [Command aliases](#command-aliases)
+   * [Default command](#default-command)
    * [Running outside the current working copy](#running-outside-the-current-working-copy)
    * [Running in parallel](#running-in-parallel)
    * [Caching](#caching)
