@@ -338,3 +338,16 @@ $ git sl
 ┃
 ● 6a4862ff 1m (feature) C
 ```
+
+### Create a new branch
+
+In order to upload to GitHub or similar, you may need to create a branch for your work. Some approaches:
+
+- Run `git branch <name> <commit>` to create branch `<name>` pointing to `<commit>`.
+- Run `git branch <name>` to create branch `<name>` pointing to the current commit.
+- Run `git switch --create <name> <commit>` to create branch `<name>` pointing to `<commit>` and also switch to it.
+- Run `git switch --create <name>` to create branch `<name>` pointing to the current commit and also switch to it.
+- Run `git switch main && git merge -` to switch to `main` and merge the previous commit into it.
+- Run `git sync 'stack()'` to rebase this commit stack onto the main branch.
+
+See also [Convenient way to move branch pointer around?](https://github.com/arxanas/git-branchless/discussions/402).
