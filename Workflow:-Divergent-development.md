@@ -11,6 +11,7 @@ This article is a rough draft. Feel free to open a [Discussion](https://github.c
       * [Backtrack as necessary](#backtrack-as-necessary)
       * [Clean up old commits](#clean-up-old-commits)
       * [Confirm the new work](#confirm-the-new-work)
+      * [Create a new branch](#create-a-new-branch)
 
 <!-- Added by: runner, at: (timestamp removed) -->
 
