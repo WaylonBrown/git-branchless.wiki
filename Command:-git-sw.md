@@ -19,7 +19,7 @@ The interactive selector is powered by [Skim](https://github.com/lotabout/skim),
 
 ## Usage
 
-Run `git sw` to open the interactive commit selector:
+Run `git sw -i` to open the interactive commit selector:
 
 ```
 Commit: c3a440f4fe7d932d21e8391ebf7d45f5057ef356
@@ -54,12 +54,14 @@ Date:   2021-11-07 11:59:46 -08:00
 
 You can use the arrow keys to disambiguate or <kbd>ctrl</kbd>-<kbd>c</kbd> to cancel.
 
+As a shorthand, you can run `git sw` without any parameters to imply `--interactive`.
+
 ### Seeding with a search term
 
-If you want to narrow down the search before opening the selector, pass an additional argument to `git sw`:
+If you want to narrow down the search before opening the selector, pass an additional argument to `git sw -i`:
 
 ```
-$ git sw foo
+$ git sw -i foo
 Commit: 682abc78cc57bc830ca013520523f4ccbe098fba
 Author: Waleed Khan <me@waleedkhan.name>
 Date:   2021-11-07 11:59:46 -08:00
