@@ -26,9 +26,9 @@ If you want to check out a branch, use `git checkout <branch>`. If you want to m
 For convenience, to move between commits in a stack of commits, you can use `git next` and `git prev`:
 
 * `git next`: move to the this commit's child.
-* `git next X`: move to this commit's Xth descendant commit.
+* `git next <N>`: move to this commit's `N`th descendant commit.
 * `git prev`: move to this commit's parent.
-* `git prev X`: move to this commit's Xth ancestor commit.
+* `git prev <N>`: move to this commit's `N`th ancestor commit.
 
 ## Hiding and showing commits
 
