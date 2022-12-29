@@ -96,7 +96,13 @@ $ git smartlog 'branches()'
 
 In some cases, a commit may appear in the smartlog without a clear reason. In that case, you can refer to this section.
 
-A commit is visible in the smartlog if one of the following conditions applies:
+The exact default revset used by the smartlog is as follows:
+
+```
+((draft() | branches() | @) % main()) | branches() | @
+```
+
+In words, a commit is visible in the smartlog if one of the following conditions applies:
 
 * The commit is currently checked out.
 * A branch is pointing to that commit.
