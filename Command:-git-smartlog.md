@@ -92,15 +92,17 @@ $ git smartlog 'branches()'
 > **Note**
 > Until v0.6.0, the rendered commits always include branches and their ancestors. See [#492](https://github.com/arxanas/git-branchless/issues/492).
 
-## Which commits are visible?
+## Default revset
 
-In some cases, a commit may appear in the smartlog without a clear reason. In that case, you can refer to this section.
-
-The exact default revset used by the smartlog is as follows:
+The default [revset](https://github.com/arxanas/git-branchless/wiki/Reference:-Revsets) used by the smartlog is as follows:
 
 ```
 ((draft() | branches() | @) % main()) | branches() | @
 ```
+
+## Which commits are visible?
+
+In some cases, a commit may appear in the smartlog without a clear reason. The precise logic is defined by the [default revset](#default-revset) above.
 
 In words, a commit is visible in the smartlog if one of the following conditions applies:
 
@@ -121,3 +123,6 @@ Some cases of note:
 * Commits made by you, but *authored* by someone else, will still appear in the smartlog.
   * This can happen e.g. if a coworker sends you a commit that they're working on to check out.
   * See [What is the difference between author and committer in Git?](https://stackoverflow.com/q/6755824).
+
+
+
