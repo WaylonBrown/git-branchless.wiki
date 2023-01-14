@@ -20,7 +20,11 @@
 
 **NOTE**: due to https://github.com/arxanas/git-branchless/issues/127, you must install with the `--locked` flag for `cargo`.
 
-**Step 1 of 3**. Install `git-branchless` with Cargo:
+**Step 1 of 3**. You can install 'git-branchless` via many package managers:
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/git-branchless.svg)](https://repology.org/project/git-branchless/versions)
+
+Otherwise, install `git-branchless` with Cargo:
 
 ```
 $ cargo install --locked git-branchless
