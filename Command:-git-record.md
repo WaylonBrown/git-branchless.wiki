@@ -1,4 +1,12 @@
 <!--ts-->
+   * [Description](#description)
+   * [Committing to a new branch](#committing-to-a-new-branch)
+   * [Committing to a new branchless commit stack](#committing-to-a-new-branchless-commit-stack)
+   * [Inserting the new commit into the current commit stack](#inserting-the-new-commit-into-the-current-commit-stack)
+   * [Interactively selecting changes to commit](#interactively-selecting-changes-to-commit)
+
+<!-- Added by: runner, at: (timestamp removed) -->
+
 <!--te-->
 
 ## Description
