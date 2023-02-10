@@ -19,7 +19,7 @@
 - Otherwise, if there are no staged changes, all unstaged changes will be committed.
   - This is similar to `git commit -a`.
   - This does not include changes to untracked files. You will still need to stage those with `git add`.
-- To commit just a subset of changes (as if you staged them), select the changes interactively (see below).
+- To commit just a subset of changes (as if you staged them), select the changes interactively ([see below](https://github.com/arxanas/git-branchless/wiki/Command:-git-record#interactively-selecting-changes-to-commit)).
   - This is similar to `git commit --interactive`/`git commit --patch`, but with a [TUI](https://en.wikipedia.org/wiki/Text-based_user_interface).
 
 To update the contents of an existing commit, see [`git amend`](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend). To update the message of an existing commit, see [`git reword`](https://github.com/arxanas/git-branchless/wiki/Command:-git-reword).
