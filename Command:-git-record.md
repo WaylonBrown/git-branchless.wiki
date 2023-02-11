@@ -24,6 +24,12 @@
 
 To update the contents of an existing commit, see [`git amend`](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend). To update the message of an existing commit, see [`git reword`](https://github.com/arxanas/git-branchless/wiki/Command:-git-reword).
 
+## Specifying a commit message
+
+When committing, pass the `-m`/`--message` option to specify a commit message on the command-line. If no commit message is provided, your editor is opened to specify a commit message, similar to `git commit`.
+
+This may change in the future, in that `git record` may auto-generate a commit message if you don't provide one.
+
 ## Committing to a new branch
 
 To start a new branch, run `git record` with the `-b`/`--branch` option to create a new branch with the provided name and commit to it. If the branch already exists, an error is produced and the commit is aborted.
