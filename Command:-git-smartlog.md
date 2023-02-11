@@ -13,6 +13,8 @@
 
 ## Description
 
+*New in v0.1.0.*
+
 The *smartlog* is a graphical representation of your commit graph. Unlike `git log --graph`, it's focused around commits you've made, rather than all of the commits in your repository. Here's what it looks like:
 
 <p align="center">
