@@ -14,6 +14,8 @@
 
 ## Description
 
+*New in v0.6.0.*
+
 `git test` is used to run a user-provided command on a given set of commits.
 
 ## Usage
