@@ -14,6 +14,8 @@
 
 ## Description
 
+*New in v0.3.5.*
+
 The `git-move` command is used to move  commits from one place to another in the commit graph. It's helpful when dealing with multiple divergent lines of work, such as in the [Divergent development workflow](https://github.com/arxanas/git-branchless/wiki/Workflow:-divergent-development).
 
 It's intended to be a complete and improved replacement for `git rebase` (but not `git rebase --interactive`). Some of the improvements:
