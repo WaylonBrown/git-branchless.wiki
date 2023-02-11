@@ -13,7 +13,7 @@
 
 ## Description
 
-*New in v0.1.0.*
+*Available since v0.1.0.*
 
 For convenience, `git-branchless` offers a pair of commands to navigate to the next or previous commit in a stack. They're shorthand for running `git checkout` with the commit ID.
 

@@ -13,7 +13,7 @@
 
 ## Description
 
-*New in v0.1.0.*
+*Available since v0.1.0.*
 
 The *smartlog* is a graphical representation of your commit graph. Unlike `git log --graph`, it's focused around commits you've made, rather than all of the commits in your repository. Here's what it looks like:
 
@@ -84,7 +84,7 @@ Branchless commits enable powerful workflows, such as [Divergent development](ht
 
 ## Custom queries
 
-*New in v0.4.0.*
+*Available since v0.4.0.*
 
 `git smartlog` takes an optional argument specifying a [revset expression](https://github.com/arxanas/git-branchless/wiki/Reference:-Revsets) of commits to display. For example, to only display commits which are ancestors of branches, you can run:
 

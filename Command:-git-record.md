@@ -12,7 +12,7 @@
 
 ## Description
 
-*New in v0.4.0.*
+*Available since v0.4.0.*
 
 `git record` is a replacement for `git add` and `git commit`.
 

@@ -14,7 +14,7 @@
 
 ## Description
 
-*New in v0.3.5.*
+*Available since v0.3.5.*
 
 The `git-move` command is used to move  commits from one place to another in the commit graph. It's helpful when dealing with multiple divergent lines of work, such as in the [Divergent development workflow](https://github.com/arxanas/git-branchless/wiki/Workflow:-divergent-development).
 
@@ -142,7 +142,7 @@ It often helps to think of the `-b` option as meaning "branch". The technical me
 
 ## Moving only some commits
 
-*New in v0.4.0.*
+*Available since v0.4.0.*
 
 The `-s`/`--source` options and `-b`/`--base` move entire ranges of commits. Sometimes, you only want to move a few commits without their descendants. You can use the `-x`/`--exact` flag to do this:
 
@@ -179,7 +179,7 @@ You can pass `-x`/`--exact` multiple times to move multiple commits, or you can 
 
 ## Inserting commits
 
-*New in v0.4.0.*
+*Available since v0.4.0.*
 
 To insert a commit in between other commits, you can use the `-I`/`--insert` flag. See [Insert a commit in a stack](https://github.com/arxanas/git-branchless/discussions/478) for details.
 

@@ -9,7 +9,7 @@
 
 ## Description
 
-*New in v0.5.0.*
+*Available since v0.5.0.*
 
 The `git submit` command lets you push a set of branches to a remote all at once. This is useful for workflows involving centralized Git hosting providers, such as GitHub and GitLab, where you must push a branch in order to open a pull request/merge request.
 

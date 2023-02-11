@@ -11,7 +11,7 @@
 
 ## Description
 
-*New in v0.1.0.*
+*Available since v0.1.0.*
 
 The `git hide` command is used to hide commits from the smartlog when you no longer want to see them anymore. It's essentially the same as deleting a branch, except that branches aren't necessary in the branchless workflow.
 

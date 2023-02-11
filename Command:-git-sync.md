@@ -11,7 +11,7 @@
 
 ## Description
 
-*New in v0.3.10.*
+*Available since v0.3.10.*
 
 `git sync` is used to quickly rebase all local branches and commit stacks onto the main branch, without having to check them out individually. It skips any commit stacks which would have merge conflicts unless you pass the `--merge` option.
 

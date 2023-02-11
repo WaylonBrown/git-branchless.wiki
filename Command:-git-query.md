@@ -11,7 +11,7 @@
 
 ## Description
 
-*New in v0.4.0.*
+*Available since v0.4.0.*
 
 `git query` is used to execute queries about the commit graph. You can use the results interactively or as part of your scripts. Since `git query` accepts [revsets](https://github.com/arxanas/git-branchless/wiki/Reference:-Revsets), you can issue more complicated queries than are possible with e.g. `git log`.
 

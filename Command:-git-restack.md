@@ -10,7 +10,7 @@
 
 ## Description
 
-*New in v0.1.0.*
+*Available since v0.1.0.*
 
 `git restack` is a command used to fix abandoned commits.
 

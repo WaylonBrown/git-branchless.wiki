@@ -9,7 +9,7 @@
 
 ## Description
 
-*New in v0.3.8. This command was previously called `git branchless checkout`.*
+*Available since v0.3.8. Renamed from `git branchless checkout` to `git branchless switch` in v0.6.0.*
 
 `git branchless switch` (aliased to `git sw` by default) is a command to interactively search for and check out a commit.
 

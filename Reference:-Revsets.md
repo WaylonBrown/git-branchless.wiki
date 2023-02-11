@@ -41,8 +41,8 @@ The following functions are defined:
 - `children(x)`: all commits which are an immediate child of a commit in `x`.
 - `roots(x)`: all commits in `x` which have no immediate ancestors also in `x`.
 - `heads(x)`: all commits in `x` which have no immediate descendants also in `x`.
-- `main()`: the main branch commit. *(New in v0.6.0.)*
-- `public()`: all public commits, which is to say, all commits on the main branch. This is the same as `ancestors(main())`. *(New in v0.6.0.)*
+- `main()`: the main branch commit. *(Available since v0.6.0.)*
+- `public()`: all public commits, which is to say, all commits on the main branch. This is the same as `ancestors(main())`. *(Available since v0.6.0.)*
 - `draft()`: all [draft commits](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#public-commits).
 - `stack(x)`: all draft commits in the [commit stack](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-stacks) containing `x`.  Without arguments, refers to the current commit stack (ie the one containing `HEAD`).
 - `message(text-pattern)`: all commits whose messages match the specified pattern.
@@ -53,8 +53,8 @@ The following functions are defined:
 - `committer.name(text-pattern)`: all commits whose committer name matches the specified pattern.
 - `committer.email(text-pattern)`: all commits whose committer email matches the specified pattern.
 - `committer.date(date-pattern)`: all commits whose committer email matches the specified pattern.
-- `exactly(x, n)`: all commits in `x`, but only if `x` contains exactly `n` commits. *(New in v0.5.0.)*
-- `current(x)`: the current version of all commits in `x`. *(New in v0.6.0.)*
+- `exactly(x, n)`: all commits in `x`, but only if `x` contains exactly `n` commits. *(Available since v0.5.0.)*
+- `current(x)`: the current version of all commits in `x`. *(Available since v0.6.0.)*
   - Commits in `x` that have been rewritten (for example, by being moved, reworded, amended, restacked, etc) will be resolved to their current version. Commits in `x` that have *not* been rewritten will be included as is.
 
 ## Operators

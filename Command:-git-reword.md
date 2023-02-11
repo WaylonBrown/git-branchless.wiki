@@ -10,7 +10,7 @@
 
 ## Description
 
-*New in v0.3.10.*
+*Available since v0.3.10.*
 
 `git reword` is used to edit commit messages of commits anywhere in your commit graph, without having to check out that commit first. You can specify replacement messages directly on the command line, or you can update or replace messages with the editor of your choice. Think of it as a faster, more focused replacement for the `reword` command available during interactive rebasing (i.e. `git rebase -i`).
 
