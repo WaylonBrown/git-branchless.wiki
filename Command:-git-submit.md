@@ -1,4 +1,10 @@
 <!--ts-->
+   * [Description](#description)
+   * [Usage](#usage)
+   * [Creating a new remote branch](#creating-a-new-remote-branch)
+
+<!-- Added by: runner, at: (timestamp removed) -->
+
 <!--te-->
 
 ## Description
