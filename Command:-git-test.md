@@ -24,15 +24,19 @@ In its most basic form, run `git test run --exec '<command>'`. This will execute
 
 You can run on a different set of commits by specifying a different [revset](https://github.com/arxanas/git-branchless/wiki/Reference:-Revsets). For example: `git test run -x '<command>' draft()`.
 
-## Command aliases
+## Invoking
+
+### Command aliases
 
 You can pass `--command <command>` to run a pre-defined command alias instead of specifying the full command with `--exec`. Define a new alias with `git config branchless.test.alias.<name> <command>`, then run it with `git test run --command <name>`.
 
-## Default command
+### Default command
 
 If neither `--command` nor `--exec` is provided, the `default` command alias is used.
 
-## Running outside the current working copy
+## Execution
+
+### Running outside the current working copy
 
 There are two strategies for running the provided command:
 
@@ -47,19 +51,19 @@ There are two strategies for running the provided command:
 
 You can set the default strategy with `git config branchless.test.strategy <strategy>`.
 
-## Running in parallel
+### Running in parallel
 
 You can pass `--jobs N` to run the command in parallel on different commits. A value of `0` indicates to select the number of jobs to run based on the number of CPUs on the machine. A value greater than one implies the `worktree` strategy.
 
 You can set the default number of jobs with `git config branchless.test.jobs <N>`.
 
-## Caching
+### Caching
 
 Each command invocation is cached using the command and the tree ID of the commit it ran on. If the command would run on a commit with the same tree again, the cached exit code and test output are immediately returned. This means that test commands won't re-run if only the commit message or ancestry have changed, but not the contents of the commit.
 
 To delete cached results for a given commit, run `git test clean <revset>`.
 
-## Showing output
+### Showing output
 
 To show the results of previous test runs, run `git test show -c/-x <command> <revset>`. By default, only the passed/failed status is shown. To show the test output, pass `-v`/`--verbose` or `-vv`/`--verbose --verbose` for more detail.
 
