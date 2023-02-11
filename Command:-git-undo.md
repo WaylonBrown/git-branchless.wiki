@@ -10,6 +10,8 @@
 
 ## Description
 
+*New in v0.1.0.*
+
 `git undo` is an undo command which can undo any operation to the [commit graph](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-graph), such as the following:
 
 - Commits.
