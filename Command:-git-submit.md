@@ -32,7 +32,7 @@ $ git submit @
 Or to submit all of your local branches, run:
 
 ```bash
-$ git submit 'draft() & branches()'
+$ git submit 'draft()'
 ```
 
 ## Creating a new remote branch
