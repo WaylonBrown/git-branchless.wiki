@@ -1,5 +1,6 @@
 <!--ts-->
    * [Description](#description)
+   * [Specifying a commit message](#specifying-a-commit-message)
    * [Committing to a new branch](#committing-to-a-new-branch)
    * [Committing to a new branchless commit stack](#committing-to-a-new-branchless-commit-stack)
    * [Inserting the new commit into the current commit stack](#inserting-the-new-commit-into-the-current-commit-stack)
