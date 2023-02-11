@@ -1,10 +1,10 @@
 <!--ts-->
    * [Description](#description)
-   * [Specifying a commit message](#specifying-a-commit-message)
-   * [Committing to a new branch](#committing-to-a-new-branch)
-   * [Committing to a new branchless commit stack](#committing-to-a-new-branchless-commit-stack)
-   * [Inserting the new commit into the current commit stack](#inserting-the-new-commit-into-the-current-commit-stack)
+   * [Usage](#usage)
    * [Interactively selecting changes to commit](#interactively-selecting-changes-to-commit)
+   * [Committing to a new branch](#committing-to-a-new-branch)
+   * [Committing to a new commit stack with no associated branch](#committing-to-a-new-commit-stack-with-no-associated-branch)
+   * [Inserting the new commit into the current commit stack](#inserting-the-new-commit-into-the-current-commit-stack)
 
 <!-- Added by: runner, at: (timestamp removed) -->
 
