@@ -56,7 +56,7 @@ Date:   2021-11-07 11:59:46 -08:00
 
 You can use the arrow keys to disambiguate or <kbd>ctrl</kbd>-<kbd>c</kbd> to cancel.
 
-As a shorthand, you can run `git sw` without any parameters to imply `--interactive`.
+> *Removed as of v0.7.0*: As a shorthand, you can run `git sw` without any parameters to imply `--interactive`.
 
 ### Seeding with a search term
 
