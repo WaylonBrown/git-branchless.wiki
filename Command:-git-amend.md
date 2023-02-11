@@ -81,3 +81,13 @@ $ git amend  # only updates with `my-file`
 ```
 
 By doing this, `git amend` knows to use the staged changes for the amend, and leaves the unstaged changes in place.
+
+## Forcibly amending without changing children
+
+*Available since v0.7.0.*
+
+Occasionally, you would like to make a change to a commit without rebasing the contents of the children commit. For example, if you run a formatter on your code, the result is likely to conflict with children commits, even though it will remain semantically the same. To amend a given commit while keeping the children commits *exactly the same*, run `git amend` with the `--reparent` option.
+
+Note that this will cause the children commits to appear to "undo" all of the amended changes. You may want to follow up by manually editing the children commits.
+
+See also [`git test fix`](https://github.com/arxanas/git-branchless/wiki/Command:-git-test) to automatically run commands like formatters and linters on a set of commits without risking merge conflicts.
