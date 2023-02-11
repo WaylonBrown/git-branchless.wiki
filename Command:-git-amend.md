@@ -2,6 +2,7 @@
    * [Description](#description)
    * [Usage](#usage)
    * [Amending only some changes](#amending-only-some-changes)
+   * [Forcibly amending without changing children](#forcibly-amending-without-changing-children)
 
 <!-- Added by: runner, at: (timestamp removed) -->
 
