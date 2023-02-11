@@ -7,12 +7,12 @@
     * [Uninstallation](https://github.com/arxanas/git-branchless/wiki/Uninstallation)
   * [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial)
   * Command overview
-    * General: [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog), [`git undo`](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo)
-    * Navigating: [`git sw`](https://github.com/arxanas/git-branchless/wiki/Command:-git-sw), [`git next/prev`](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
-    * Committing: [`git record`](https://github.com/arxanas/git-branchless/wiki/Command:-git-record), [`git amend`](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend), [`git reword`](https://github.com/arxanas/git-branchless/wiki/Command:-git-reword)
-    * Rebasing: [`git move`](https://github.com/arxanas/git-branchless/wiki/Command:-git-move), [`git restack`](https://github.com/arxanas/git-branchless/wiki/Command:-git-restack), [`git hide/unhide`](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide)
-    * Verifying: [`git test`](https://github.com/arxanas/git-branchless/wiki/Command:-git-test), [`git query`](https://github.com/arxanas/git-branchless/wiki/Command:-git-query)
-    * Collaborating: [`git sync`](https://github.com/arxanas/git-branchless/wiki/Command:-git-sync), [`git submit`](https://github.com/arxanas/git-branchless/wiki/Command:-git-submit)
+    * General: [<code>git&nbsp;smartlog</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog), [<code>git&nbsp;undo</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-undo)
+    * Navigating: [<code>git&nbsp;sw</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-sw), [<code>git&nbsp;next/prev</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-next,-git-prev)
+    * Committing: [<code>git&nbsp;record</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-record), [<code>git&nbsp;amend</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend), [<code>git&nbsp;reword</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-reword)
+    * Rebasing: [<code>git&nbsp;move</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-move), [<code>git&nbsp;restack</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-restack), [<code>git&nbsp;hide/unhide</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-hide,-git-unhide)
+    * Verifying: [<code>git&nbsp;test</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-test), [<code>git&nbsp;query</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-query)
+    * Collaborating: [<code>git&nbsp;sync</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-sync), [<code>git&nbsp;submit</code>](https://github.com/arxanas/git-branchless/wiki/Command:-git-submit)
   * Workflows
     * [Stashing](https://github.com/arxanas/git-branchless/wiki/Workflow:-stashing)
     * [Divergent development](https://github.com/arxanas/git-branchless/wiki/Workflow:-divergent-development)
