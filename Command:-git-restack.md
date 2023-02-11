@@ -10,6 +10,8 @@
 
 ## Description
 
+*New in v0.1.0.*
+
 `git restack` is a command used to fix abandoned commits.
 
 Sometimes, when you do a rewrite operation (such as `git commit --amend`), the current commit is updated, but descendant commits are not moved to be based off of the updated current commit. These commits are said to be "abandoned".
