@@ -9,6 +9,8 @@
 
 ## Description
 
+*New in v0.3.8. This command was previously called `git branchless checkout`.*
+
 `git branchless switch` (aliased to `git sw` by default) is a command to interactively search for and check out a commit.
 
 It only works for commits which are visible in your smartlog (see [`git smartlog`](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog)).
