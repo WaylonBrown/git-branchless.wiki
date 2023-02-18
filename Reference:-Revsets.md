@@ -44,7 +44,7 @@ The following functions are defined:
 - `main()`: the main branch commit. *(Available since v0.6.0.)*
 - `public()`: all public commits, which is to say, all commits on the main branch. This is the same as `ancestors(main())`. *(Available since v0.6.0.)*
 - `draft()`: all [draft commits](https://github.com/arxanas/git-branchless/wiki/Command:-git-smartlog#public-commits).
-- `stack(x)`: all draft commits in the [commit stack](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-stacks) containing `x`.  Without arguments, refers to the current commit stack (ie the one containing `HEAD`).
+- `stack([x])`: all draft commits in the [commit stack](https://github.com/arxanas/git-branchless/wiki/Concepts#commit-stacks) containing `x`.  Without arguments, refers to the current commit stack (i.e. the one containing `HEAD`).
 - `message(text-pattern)`: all commits whose messages match the specified pattern.
 - `paths.changed(text-pattern)`: all commits with a changed file path matching the specified pattern.
 - `author.name(text-pattern)`: all commits whose author name matches the specified pattern.
@@ -56,6 +56,9 @@ The following functions are defined:
 - `exactly(x, n)`: all commits in `x`, but only if `x` contains exactly `n` commits. *(Available since v0.5.0.)*
 - `current(x)`: the current version of all commits in `x`. *(Available since v0.6.0.)*
   - Commits in `x` that have been rewritten (for example, by being moved, reworded, amended, restacked, etc) will be resolved to their current version. Commits in `x` that have *not* been rewritten will be included as is.
+- `tests.passed([test-command-pattern])`: all commits whose most recent test run for the specified test command passed. If no test command is specified, refers to the most-recently-run test command. *(Available since v0.7.0.)*
+- `tests.failed([test-command-pattern])`: all commits whose most recent test run for the specified test command failed. If no test command is specified, refers to the most-recently-run test command. *(Available since v0.7.0.)*
+- `tests.fixable([test-command-pattern])`: all commits whose most recent test run for the specified test command wrote output to the working copy, which could be used with `git test fix` to apply the changes. If no test command is specified, refers to the most-recently-run test command. *(Available since v0.7.0.)*
 
 ## Operators
 
@@ -90,6 +93,8 @@ Dates can be either absolute (`2022-01-01`) or relative (`1 month ago`). Date pa
 
 - `before:date`: matches if the date is before `date`.
 - `after:date`: matches if the date is after `date`.
+
+Test command patterns: these are the same as text patterns and match against the full test command as run by [`git test`](https://github.com/arxanas/git-branchless/wiki/Command:-git-test). In particular, test command aliases are not stored in historical test run data, so test command matching is always performed against the fully-expanded test command.
 
 ## Aliases
 
