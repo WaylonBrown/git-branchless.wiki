@@ -77,6 +77,16 @@ If you're encountering strange test failures that only appear in CI, try adding 
   uses: mxschmitt/action-tmate@v3
 ```
 
+### Testing subcommands in isolation
+
+To improve the build feedback loop time, many git-branchless subcommands have been extracted into their own crates (see [*Improving incremental test times in Rust*](https://blog.waleedkhan.name/rust-incremental-test-times/)), so that they can be compiled and run separately. To enable building and testing individual subcommands only, set the `TEST_SEPARATE_COMMAND_BINARIES` environment variable with a list of space-separated subcommand names to invoke as individual executables (instead of via the main `git-branchless` binary):
+
+```sh
+$ TEST_SEPARATE_COMMAND_BINARIES='record' cargo test -p git-branchless-record
+```
+
+Note that this system is hacky and will probably cause mysterious test failures with build artifacts that haven't been properly updated 🙃.
+
 ## Manual testing
 
 ### Global installation
