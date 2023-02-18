@@ -39,7 +39,9 @@ To commit a subset of your unstaged changes, run `git record` with the `-i`/`--i
 
 ## Committing to a new branch
 
-To start a new branch, run `git record` with the `-b`/`--branch` option to create a new branch with the provided name and commit to it. If the branch already exists, an error is produced and the commit is aborted.
+To start a new branch, run `git record` with the `-c`/`--create` option to create a new branch with the provided name and commit to it. If the branch already exists, an error is produced and the commit is aborted.
+
+> *Changed in v0.7.0*: The `-c`/`--create` option used to be called `-b`/`--branch`.
 
 ## Committing to a new commit stack with no associated branch
 
