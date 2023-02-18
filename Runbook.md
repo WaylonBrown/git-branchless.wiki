@@ -5,6 +5,7 @@
       * [Updating tests](#updating-tests)
       * [Running tests in CI](#running-tests-in-ci)
       * [Debugging tests in CI](#debugging-tests-in-ci)
+      * [Testing subcommands in isolation](#testing-subcommands-in-isolation)
    * [Manual testing](#manual-testing)
       * [Global installation](#global-installation)
       * [Local installation](#local-installation)
