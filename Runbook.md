@@ -109,7 +109,7 @@ $ cargo install --locked --git https://github.com/arxanas/git-branchless --branc
 If there's a tagged release candidate you want to test, you can add the `--tag` flag, e.g.:
 
 ```
-cargo install --locked --git https://github.com/arxanas/git-branchless --tag v0.7.0-rc.1 git-branchless
+$ cargo install --locked --git https://github.com/arxanas/git-branchless --tag v0.7.0-rc.1 git-branchless
 ```
 
 Note that if the branch is on a fork of the repository, then you have to specify that repository instead, e.g.:
