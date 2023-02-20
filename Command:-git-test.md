@@ -92,7 +92,7 @@ It can be difficult to apply formatter or linter changes by hand (with e.g. `git
 
 `git test fix` never produces merge conflicts because it fixes each commit in isolation by replacing its the tree OID directly, and leaves descendant commits otherwise unchanged. (You can do the same thing by hand by [calling `git amend` with the `--reparent` option](https://github.com/arxanas/git-branchless/wiki/Command:-git-amend#forcibly-amending-without-changing-children).)
 
-### Fixing in parallel.
+### Fixing in parallel
 
 You can run `git test fix` with the `--jobs` option to run the fix command on each commit in the stack in parallel. This is best for I/O-bound commands such as formatters or for single-threaded commands.
 
