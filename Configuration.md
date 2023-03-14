@@ -53,6 +53,7 @@ git branch -d master
 
 ## Smartlog
 
+
 ### `branchless.commitMetadata.branches`
 
 Type: bool. Default: `true`.
