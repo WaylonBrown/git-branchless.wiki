@@ -56,6 +56,8 @@ git branch -d master
 
 ### `branchless.smartlog.defaultRevset`
 
+*Available since v0.8.0.*
+
 Type: [revset](https://github.com/arxanas/git-branchless/wiki/Reference:-Revsets). Default: `((draft() | branches() | @) % main()) | branches() | @`.
 
 In the smartlog, if no revset is provided, this revset is used by default. This is also used in a few places where the smartlog is printed implicitly, such as after an invocation to `git next`.
