@@ -11,7 +11,7 @@
       * [Showing output](#showing-output)
    * [Fixing formatting and linting issues](#fixing-formatting-and-linting-issues)
       * [Preventing merge conflicts](#preventing-merge-conflicts)
-      * [Fixing in parallel.](#fixing-in-parallel)
+      * [Fixing in parallel](#fixing-in-parallel)
    * [Searching](#searching)
       * [Searching interactively](#searching-interactively)
       * [Caching](#caching-1)
