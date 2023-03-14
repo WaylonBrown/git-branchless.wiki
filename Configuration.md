@@ -3,6 +3,7 @@
    * [Core](#core)
       * [branchless.core.mainBranch](#branchlesscoremainbranch)
    * [Smartlog](#smartlog)
+      * [branchless.smartlog.defaultRevset](#branchlesssmartlogdefaultrevset)
       * [branchless.commitMetadata.branches](#branchlesscommitmetadatabranches)
       * [branchless.commitMetadata.differentialRevision](#branchlesscommitmetadatadifferentialrevision)
       * [branchless.commitMetadata.relativeTime](#branchlesscommitmetadatarelativetime)
