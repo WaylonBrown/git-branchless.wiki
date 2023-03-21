@@ -39,17 +39,12 @@ Denotes the "main" branch for the repository. [Learn more...](https://github.com
 
 _Note_: prior to `git-branchless` v0.3.2, this configuration option was called `branchless.mainBranch`.
 
+_Note_: prior to `git-branchless` v0.6.0, it was possible to use a remote branch as the main branch. [This is no longer supported](https://github.com/arxanas/git-branchless/discussions/595).
+
 _Example_: Github uses `main` as the main branch name for new repositories. To configure `git-branchless` to handle this, you can run
 
 ```
 git config branchless.core.mainBranch main
-```
-
-_Example_: if you don't want to have a remote-tracking `master` branch in your repository at all, and base your work directly off of the remote repository's `master` branch, you can run
-
-```
-git config branchless.core.mainBranch origin/master
-git branch -d master
 ```
 
 ## Smartlog
