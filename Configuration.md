@@ -2,6 +2,8 @@
    * [How to configure](#how-to-configure)
    * [Core](#core)
       * [branchless.core.mainBranch](#branchlesscoremainbranch)
+   * [Revsets](#revsets)
+      * [branchless.revsets.alias.&lt;key&gt;](#branchlessrevsetsaliaskey)
    * [Smartlog](#smartlog)
       * [branchless.smartlog.defaultRevset](#branchlesssmartlogdefaultrevset)
       * [branchless.commitMetadata.branches](#branchlesscommitmetadatabranches)
