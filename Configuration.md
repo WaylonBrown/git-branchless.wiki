@@ -47,6 +47,12 @@ _Example_: Github uses `main` as the main branch name for new repositories. To c
 git config branchless.core.mainBranch main
 ```
 
+## Revsets
+
+### `branchless.revsets.alias.<key>`
+
+See https://github.com/arxanas/git-branchless/wiki/Reference:-Revsets#aliases.
+
 ## Smartlog
 
 ### `branchless.smartlog.defaultRevset`
