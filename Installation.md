@@ -65,6 +65,8 @@ $ echo >> ~/.bashrc "alias git='git-branchless wrap --'"
 
 This will improve the `git undo` experience considerably, as it will be able to group more logically-related events.
 
+If `git checkout -b <TAB>` doesn't show your branch names, you can restore completions by using a script here: https://github.com/arxanas/git-branchless/discussions/217#discussioncomment-4875866
+
 ## Next steps
 
 To learn more about using `git-branchless`, visit the [Tutorial](https://github.com/arxanas/git-branchless/wiki/Tutorial). Or feel free to [start a discussion](https://github.com/arxanas/git-branchless/discussions).
