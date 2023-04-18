@@ -39,7 +39,7 @@ $ git submit 'draft()'
 
 By default, `git submit` does not push branches which haven't been pushed to the remote before. This is to ensure that you don't publish work that's not ready yet, and that you don't clobber an existing branch on the remote with the same name.
 
-To push a new branch to the remote, run `git submit` with the `-c`/`--create` option. (You will have to create the branch first, such as with `git branch <name> <target>` or `git switch --create <name> <target>` or [`git record` with the `--branch` option](https://github.com/arxanas/git-branchless/wiki/Command:-git-record#committing-to-a-new-branch).)
+To push a new branch to the remote, run `git submit` with the `-c`/`--create` option. (You will have to create the branch first, such as with `git branch <name> <target>` or `git switch --create <name> <target>` or [`git record` with the `--create` option](https://github.com/arxanas/git-branchless/wiki/Command:-git-record#committing-to-a-new-branch).)
 
 To specify which remote should be pushed to with `git submit --create`, configure the `remote.pushDefault` option:
 
