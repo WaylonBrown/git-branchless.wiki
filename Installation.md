@@ -18,8 +18,6 @@
 
 ## Installation
 
-**NOTE**: due to https://github.com/arxanas/git-branchless/issues/127, you must install with the `--locked` flag for `cargo`.
-
 **Step 1 of 3**. You can install 'git-branchless` via many package managers:
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/git-branchless.svg)](https://repology.org/project/git-branchless/versions)
@@ -27,10 +25,10 @@
 Otherwise, install `git-branchless` with Cargo:
 
 ```
-$ cargo install --locked git-branchless
+$ cargo install git-branchless
 ```
 
-If you would prefer to install the latest development version, you can instead run `cargo install --locked --git https://github.com/arxanas/git-branchless git-branchless`. For more information on using development versions of `git-branchless`, see [the Runbook](https://github.com/arxanas/git-branchless/wiki/Runbook#manual-testing).
+If you would prefer to install the latest development version, you can instead run `cargo install --git https://github.com/arxanas/git-branchless git-branchless`. For more information on using development versions of `git-branchless`, see [the Runbook](https://github.com/arxanas/git-branchless/wiki/Runbook#manual-testing).
 
 **Step 2 of 3**. Each Git repository needs to be opted into `git-branchless`. To do so, go to the repository and then run `git branchless init`. The output should look similar to this:
 
@@ -77,10 +75,10 @@ It would also be appreciated if you [filled out the user survey](https://github.
 
 ### error: failed to select a requirement libgit2-sys = "..."
 
-Q: Running `cargo install --locked --git https://github.com/arxanas/git-branchless` produces this error message:
+Q: Running `cargo install --git https://github.com/arxanas/git-branchless` produces this error message:
 
 ```
-$ cargo install --locked --git https://github.com/arxanas/git-branchless
+$ cargo install --git https://github.com/arxanas/git-branchless
     Updating git repository `https://github.com/arxanas/git-branchless`
   Installing git-branchless v0.3.12 (https://github.com/arxanas/git-branchless?branch=arxanas/sync#e3ccc646)
     Updating crates.io index
