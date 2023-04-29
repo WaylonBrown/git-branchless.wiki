@@ -1,9 +1,3 @@
-Watch the demo for a quick overview of some of the commands:
-
-<p align="center">
-<a href="https://asciinema.org/a/379281"><img src="https://asciinema.org/a/379281.svg" alt="Demo of git-branchless" /></a>
-</p>
-
 <!--ts-->
    * [Inspecting state](#inspecting-state)
    * [Moving between commits](#moving-between-commits)
@@ -14,6 +8,18 @@ Watch the demo for a quick overview of some of the commands:
 <!-- Added by: runner, at: (timestamp removed) -->
 
 <!--te-->
+
+## Introduction
+
+The following document contains a brief overview of some of the common commands. See also [this user-contributed tutorial](https://github.com/arxanas/git-branchless/discussions/699#discussioncomment-5762715) for a more guided introduction, or check the Workflows in the sidebar.
+
+## Demo
+
+If you prefer an animated introduction, you can watch this screencast for a quick overview of some of the commands:
+
+<p align="center">
+<a href="https://asciinema.org/a/379281"><img src="https://asciinema.org/a/379281.svg" alt="Demo of git-branchless" /></a>
+</p>
 
 ## Inspecting state
 
