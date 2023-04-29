@@ -1,4 +1,6 @@
 <!--ts-->
+   * [Introduction](#introduction)
+   * [Demo](#demo)
    * [Inspecting state](#inspecting-state)
    * [Moving between commits](#moving-between-commits)
    * [Hiding and showing commits](#hiding-and-showing-commits)
