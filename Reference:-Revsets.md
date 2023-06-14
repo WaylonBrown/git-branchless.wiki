@@ -32,10 +32,10 @@ The following functions are defined:
 - `only(x, y)`: all commits which are ancestors of `x`, but not ancestors of `y`.
 - `range(x, y)`: all commits which are both descendants of `x` and ancestors of `y`.
 - `ancestors(x)`: all commits which are ancestors of commits in `x`.
-  - A commit is an "ancestor" of `x` if it `x` or it is a parent of an ancestor of `x`. Note that this definition includes `x` itself in the set of ancestors of `x`.
+  - A commit is an "ancestor" of `x` if it is `x` or it is a parent of an ancestor of `x`. Note that this definition includes `x` itself in the set of ancestors of `x`.
 - `ancestors.nth(x, n)`: the `n`th generation ancestor of `x`, following only the first parents.  Equivalent to `~n`.
 - `descendants(x)`: all commits which are descendants of commits in `x`.
-  - A commit is a "descendant" of `x` if it `x` or it is a child of a descendant of `x`. Note that this definition includes `x` itself in the set of descendants of `x`.
+  - A commit is a "descendant" of `x` if it is `x` or it is a child of a descendant of `x`. Note that this definition includes `x` itself in the set of descendants of `x`.
 - `parents(x)`: all commits which are an immediate parent of a commit in `x`.
 - `parents.nth(x, n)`: the `n`th parent of `x`.  Equivalent to `^n`
 - `children(x)`: all commits which are an immediate child of a commit in `x`.
