@@ -58,6 +58,8 @@ $ git sl
 ● 37364501 6s (arrow) cleanup(smartlog): use dedicated arrow character for the checked out branch
 ```
 
+You can also use a [revset expression](https://github.com/arxanas/git-branchless/wiki/Reference:-Revsets) to specify multiple commits (ex. `git sync 'stack()'` - otherwise all draft commits will be synced.
+
 ## Fetching remote references
 
 By default, `git sync` does *not* update the main branch in the same way that `git pull` would. Thus, `git sync` will be an idempotent local-only operation.
