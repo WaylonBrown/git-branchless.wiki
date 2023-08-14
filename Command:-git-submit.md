@@ -15,7 +15,7 @@
 
 The `git submit` command lets you push a set of branches to a remote all at once. This is useful for workflows involving centralized Git hosting providers, such as GitHub and GitLab, where you must push a branch in order to open a pull request/merge request.
 
-Currently, `git submit` does not create pull requests/merge requests (or equivalent for your Git hosting provider); this may change in the future. See [RFC: `git submit` interface](https://github.com/arxanas/git-branchless/discussions/564) for more discussion.
+`git submit` can create code reviews for some Git hosting providers; see [Forges](#forges).
 
 To update your local work on top of the remote main branch, see [`git sync`](https://github.com/arxanas/git-branchless/wiki/Command:-git-sync). If your own commit was merged into the remote main branch, then `git sync` will automatically clean it up for you locally.
 
