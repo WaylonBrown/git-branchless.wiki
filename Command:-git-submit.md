@@ -48,3 +48,15 @@ $ git config remote.pushDefault origin
 ```
 
 This is particularly useful if your repository has different "pull" and "push" remotes, which is commonly the case when working with repository forks.
+
+## Forges
+
+A "forge" is a Git hosting provider, usually including a code review system. If a forge is selected or detected, `git submit` will also create code reviews associated with the submitted commits as appropriate for the forge.
+
+The default value for the `--forge` option is `branch`, which indicates to push branches without creating any code reviews. It is suitable for any Git hosting provider that lets you push branches.
+
+### Phabricator
+
+You can select the Phabricator forge by passing `--forge phabricator`.
+
+If no `--forge` option is passed and an `.arcconfig` file is present in the repository root, then `git submit` will automatically select `phabricator`. To create code reviews, `git submit` will run `arc diff` on each commit and set the stack dependencies appropriately.
